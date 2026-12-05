@@ -286,10 +286,15 @@ def build_india():
         target = by_title.get(t) or next((p for p in posts if p["title"].rstrip(".…") == t.rstrip(".…")), None)
         if target is None:
             d = datetime.datetime.strptime(op["date"][5:16], "%d %b %Y").date().isoformat()
-            txt = html_to_text(op["html"])
+            txt = html_to_text(op["html"]).split("Publicité")[0]  # over-blog page furniture starts at the first ad slot
+            txt = re.sub(r"[ \t]+\n", "\n", txt)
+            txt = re.sub(r"\n{3,}", "\n\n", txt).strip()
+            txt = txt.replace(" or you can view the videos below", "")  # old Flash videos are gone
+            if not txt and "Panorama" in t:
+                txt = "A panorama from Annapurna Base Camp. The photos from the trek are in the album below."
             target = {"title": t, "date": d, "body": txt}
             posts.append(target)
-        target["images"] = [i["local"] for i in op.get("images", [])]
+        target["images"] = [i["local"] for i in op.get("images", []) if not i["local"].endswith("camera.png")]  # over-blog UI icon, not a photo
         target["videos"] = [s for s in op.get("iframes", [])]
     posts.sort(key=lambda p: p["date"])
     for p in posts:
