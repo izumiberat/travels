@@ -116,12 +116,12 @@ def photo(rel, depth, alt="", caption="", cls=""):
             f'<img src="{r}{t}" alt="{e(alt)}" loading="lazy" decoding="async" width="{w}" height="{h}"></a>')
 
 
-def gallery(rels, depth, alt="", caps=None):
+def gallery(rels, depth, alt="", caps=None, scoped=True):
     if not rels:
         return ""
     caps = caps or [""] * len(rels)
     cls = "g1" if len(rels) == 1 else ("g2" if len(rels) == 2 else "gn")
-    return f'<div class="gal {cls}" data-gallery>' + "".join(photo(x, depth, alt, c) for x, c in zip(rels, caps)) + "</div>"
+    return f'<div class="gal {cls}"{" data-gallery" if scoped else ""}>' + "".join(photo(x, depth, alt, c) for x, c in zip(rels, caps)) + "</div>"
 
 
 def yt(vid, label="Video"):
@@ -206,7 +206,7 @@ def build_zillions(posts):
     for i, p in enumerate(posts):
         prev_p, next_p = (posts[i - 1] if i else None), (posts[i + 1] if i + 1 < len(posts) else None)
         cover = zpath(p["cover"]) if p["cover"] else None
-        hero = f'<div class="post-hero">{photo(cover, 1, p["title"])}</div>' if cover else ""
+        hero = f'<div class="post-hero">{photo(cover, 1, p["title"])}</div>' if cover and p["cover"] not in p["body"] else ""
         nav = pn_nav(prev_p and (prev_p["slug"] + ".html", prev_p["title"]), next_p and (next_p["slug"] + ".html", next_p["title"]))
         body = f"""<article class="post wrap-narrow">
 <p class="crumbs"><a href="./">Zillions of Adventures</a> · {fdate(p['date'])}</p>
@@ -395,11 +395,12 @@ def build_trips():
             sections.append(f"""<section class="step" id="{sid}">
 <header><p class="when">{fdate(s['date'])}{' · ' + e(where) if where else ''}</p><h2>{e(name)}</h2></header>
 {paras(s['text']) if s['text'] else ''}
-{gallery([m['src'] for m in photos], 1, name, [m.get('caption', '') for m in photos])}
+{gallery([m['src'] for m in photos], 1, name, [(name + ' · ' + fdate(s['date'])) + (' · ' + m['caption'] if m.get('caption') else '') for m in photos], scoped=False)}
 {('<div class="videos">' + vids_html + '</div>') if vids else ''}
 </section>""")
-        routes.append({"color": color, "points": [[p[0], p[1], p[2], f"{slug.split('/')[1]}.html{p[3]}"] for p in pts]})
+        routes.append({"color": color, "points": [[p[0], p[1], p[2], f"{slug}.html{p[3]}"] for p in pts]})
         nphotos = sum(1 for s in t["steps"] for m in s["media"] if not m["video"])
+        stops = "".join(f'<li><a href="#s{k + 1}">{e(p[2])}</a> <span>{fdate(t["steps"][k]["date"], True)}</span></li>' for k, p in enumerate([[0, 0, (st["name"] if st["name"] and st["name"] not in ("Unknown Step Name", "Somewhere in the world") else (st["place"] or "On the way"))] for st in t["steps"]]))
         start, end = t["start"][:10], t["end"][:10]
         km = f" · {round(t['km']):,} km".replace(",", " ") if t.get("km") else ""
         body = f"""<section class="j-head wrap">
@@ -409,7 +410,11 @@ def build_trips():
 <p class="lead">{e(TRIP_INTROS.get(tid, t.get('summary') or ''))}</p>
 </section>
 <div class="wrap">{map_block([{'color': color, 'points': pts}], 'Map of the route: ' + title)}</div>
-<div class="timeline wrap-narrow">{''.join(sections)}</div>"""
+<div class="wrap-narrow trip-tools">
+{('<button type="button" class="btn slideshow">View all ' + str(nphotos) + ' photos</button>') if nphotos else ''}
+<details class="stops"><summary>All {len(t['steps'])} stops</summary><ol>{stops}</ol></details>
+</div>
+<div class="timeline wrap-narrow" data-gallery>{''.join(sections)}</div>"""
         write(f"{slug}.html", page(f"{slug}.html", f"{title} · Our travels", body, TRIP_INTROS.get(tid, title), 1,
                                    thumb(t["cover"]) if t.get("cover") else None, map_lib=True))
         out.append({"href": f"{slug}.html", "title": title, "when": f"{fdate(start, True)} – {fdate(end, True)}", "sort": start,

@@ -49,7 +49,8 @@ h1{font-size:clamp(2rem,5vw,3.1rem)}
 .gal.g2{grid-template-columns:1fr 1fr}
 .gal.gn{grid-template-columns:repeat(3,1fr)}
 .gal a.ph{display:block;border-radius:8px;overflow:hidden;background:#e7e2d9}
-.gal.g1 img{width:100%;max-height:620px;object-fit:cover}
+.gal.g1 a.ph{background:transparent}
+.gal.g1 img{width:auto;max-width:100%;max-height:65vh;margin:0 auto;border-radius:8px}
 .gal.g2 img,.gal.gn img{width:100%;aspect-ratio:1;object-fit:cover;transition:opacity .15s}
 .gal a.ph:hover img{opacity:.92}
 .post-hero a.ph{display:block}
@@ -71,7 +72,7 @@ h1{font-size:clamp(2rem,5vw,3.1rem)}
 .pn a{text-decoration:none;color:var(--ink);font-weight:600;background:var(--paper);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow)}
 .pn a span{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
 .pn .next{text-align:right}
-.lb{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:100vw;max-height:100vh;background:transparent}
+.lb{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:100vw;max-height:100vh;background:rgba(8,12,16,.96)}
 .lb::backdrop{background:rgba(8,12,16,.92)}
 .lb figure{margin:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 64px 40px}
 .lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:4px}
@@ -98,3 +99,11 @@ h1{font-size:clamp(2rem,5vw,3.1rem)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.top,.foot,.pn,.map,.video{display:none!important}}
+
+.trip-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;margin-bottom:28px}
+.btn.slideshow{border:0;font:inherit;font-weight:600;cursor:pointer;min-height:44px}
+.stops{flex:1 1 260px;background:var(--paper);border-radius:12px;box-shadow:var(--shadow);padding:0 16px}
+.stops summary{cursor:pointer;padding:11px 0;font-weight:600;min-height:44px}
+.stops ol{margin:0 0 12px;padding-left:22px;max-height:50vh;overflow:auto}
+.stops li{padding:3px 0}
+.stops li span{color:var(--muted);font-size:.85rem}
