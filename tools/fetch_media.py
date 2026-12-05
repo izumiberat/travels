@@ -173,14 +173,21 @@ def fetch_overblog():
             if re.search(r"/album-\d+\.html$", full) and full not in albums:
                 albums[full] = None
     result = []
+    try:  # keep titles already known (over-blog pages don't always expose them cleanly)
+        with open(os.path.join(DATA, "overblog.json"), encoding="utf-8") as f:
+            known = {a["id"]: a["title"] for a in json.load(f)["albums"] if a["title"] != "Album"}
+    except Exception:
+        known = {}
     for aurl in albums:
         try:
             page = get(aurl)
         except Exception as e:
             errors.append(f"{aurl}: {e}")
             continue
-        title = html.unescape(re.search(r"<title>(.*?)</title>", page, re.S).group(1)).split(" - ")[0].strip()
-        title = re.sub(r"^Album\s*-\s*", "", title).replace("z/", "")
+        m = re.search(r'<meta property="og:title" content="([^"]+)"', page) or re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S) \
+            or re.search(r"<title>(.*?)</title>", page, re.S)
+        title = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+        title = re.sub(r"^Album\s*-\s*", "", title).split(" - ")[0].strip()
         pages, imgs = [aurl], []
         for href in parse(page).links:  # album pagination, if any
             full = urllib.parse.urljoin(aurl, href)
@@ -192,6 +199,7 @@ def fetch_overblog():
                 if "image.over-blog.com" in src and "idata" in src and src not in imgs:
                     imgs.append(src)
         slug = safe(re.search(r"album-(\d+)", aurl).group(0))
+        title = known.get(slug, title)
         local = []
         for src in imgs:
             rel = f"overblog/{slug}/{ob_image_name(src)}"
@@ -204,9 +212,10 @@ def fetch_overblog():
     try:
         rss = get(OB + "/rss")
         for item in re.findall(r"<item>(.*?)</item>", rss, re.S):
-            title = html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", re.search(r"<title>(.*?)</title>", item, re.S).group(1))).strip()
-            link = re.search(r"<link>(.*?)</link>", item, re.S).group(1).strip()
-            date = re.search(r"<pubDate>(.*?)</pubDate>", item, re.S).group(1).strip()
+            def tag(name):
+                m = re.search(rf"<{name}>(.*?)</{name}>", item, re.S)
+                return html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))).strip() if m else ""
+            title, link, date = tag("title"), tag("link"), tag("pubDate")
             page = get(link)
             m = re.search(r'<div class="ob-section ob-section-html">(.*?)<div class="ob-share', page, re.S) or \
                 re.search(r'(<div class="ob-text[^"]*">.*?)</article>', page, re.S) or re.search(r"<article.*?</article>", page, re.S)

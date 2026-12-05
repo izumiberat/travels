@@ -389,7 +389,7 @@ def build_trips():
             if s.get("lat") is not None:
                 pts.append([round(s["lat"], 4), round(s["lon"], 4), name, f"#{sid}"])
             photos = [m for m in s["media"] if not m["video"]]
-            vids = [m for m in s["media"] if m["video"]]
+            vids = [m for m in s["media"] if m["video"] and os.path.exists(os.path.join(DOCS, *m["src"].split("/")))]
             vids_html = "".join(f'<video controls preload="none" playsinline {"poster=" + chr(34) + "../" + v["poster"] + chr(34) if v.get("poster") else ""}><source src="../{v["src"]}" type="video/mp4"></video>' for v in vids)
             where = ", ".join(x for x in [s.get("country") or ""] if x)
             sections.append(f"""<section class="step" id="{sid}">
@@ -417,7 +417,7 @@ def build_trips():
 <div class="timeline wrap-narrow" data-gallery>{''.join(sections)}</div>"""
         write(f"{slug}.html", page(f"{slug}.html", f"{title} · Our travels", body, TRIP_INTROS.get(tid, title), 1,
                                    thumb(t["cover"]) if t.get("cover") else None, map_lib=True))
-        out.append({"href": f"{slug}.html", "title": title, "when": f"{fdate(start, True)} – {fdate(end, True)}", "sort": start,
+        out.append({"href": f"{slug}.html", "title": title, "when": fdate(start, True) if fdate(start, True) == fdate(end, True) else f"{fdate(start, True)} – {fdate(end, True)}", "sort": start,
                     "blurb": TRIP_INTROS.get(tid, ""), "cover": t.get("cover"), "count": f"{len(t['steps'])} stops, {nphotos} photos"})
     return out, routes
 
