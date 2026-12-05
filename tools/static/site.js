@@ -52,6 +52,13 @@
     show(); dlg.showModal();
   });
 
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('button.slideshow');
+    if (!b) return;
+    var first = document.querySelector('.timeline a.ph');
+    if (first) first.click();
+  });
+
   // ---------- YouTube: load the player only when asked ----------
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('button.yt');
