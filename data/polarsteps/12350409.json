@@ -1,0 +1,1617 @@
+{
+ "id": 12350409,
+ "name": "Japan and Malaysia",
+ "summary": "Visiting family and friends",
+ "start": "2024-07-06T22:00:00+00:00",
+ "end": "2024-08-22T21:59:59+00:00",
+ "km": 26176.51171875,
+ "cover": "media/polarsteps/12350409/56330021-3E67-4D03-A25E-6CEBA56C7A06_D1AB44D8-076B-40DE-B2F7-C8A432E6DB9D.jpg",
+ "steps": [
+  {
+   "id": 110515577,
+   "date": "2024-07-07T10:00:40+00:00",
+   "name": "Artigat",
+   "place": "Artigat",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.15759168620694,
+   "lon": 1.4350620551030602,
+   "text": "Leaving home for 6 weeks (5 weeks for Izumi). Aly will be looking after our chickens, dog and cat.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/56330021-3E67-4D03-A25E-6CEBA56C7A06_D1AB44D8-076B-40DE-B2F7-C8A432E6DB9D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/476327EF-E412-49CF-AD26-593671CB03A5_3A7C73CD-7ECE-45AF-8122-4931575A40EF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/61C69B5E-1FD5-44F7-A0C8-88CC1D19BEE6_53D46662-B783-4B31-9224-F42B048FE81D.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110515232,
+   "date": "2024-07-07T14:45:20+00:00",
+   "name": "Blagnac",
+   "place": "Blagnac",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.63273692478761,
+   "lon": 1.3728323183694613,
+   "text": "Kazu agreed to play some piano for 1 euro :)",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/C47122FB-D755-4A86-88CC-8422EB7F7188_C61B07A8-328D-457B-844E-03420F85852A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/85574cff-cf11-4f6d-b398-2e875b975c2b_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-2C2780C5-391B-4800-82AA-F5634E1E6032_ED97AF43-6892-4C50-968E-60F27C3E4850.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/623A3C3C-55CB-4D0E-9E92-BDD1F1876DEF_F88E96D1-AF78-46FF-A64E-FE14386758FF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/CC08562F-56AE-48F7-845A-9DA4E8F997D3_74F0063E-30E4-4665-9DEE-89F6AAA18605.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/F95A317B-7C77-4F66-A83D-3A5F80D97363_A69233A9-5A71-47CB-9189-04FA861225D4.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110515040,
+   "date": "2024-07-08T01:30:41+00:00",
+   "name": "Doha",
+   "place": "Doha",
+   "country": "Qatar",
+   "cc": "QA",
+   "lat": 25.285632899999992,
+   "lon": 51.52641620000003,
+   "text": "The drive in the desert was the highlight of the trip. We also enjoyed the fancy hotel with gym and roof swimming pool. The visit to the souk was fun too. Boys were able to bargain about half the price on the tag on one item each they wanted to bring home as a souvenir (ring for Natsuki, small decorative teapot for Manu and a stone necklace for Kazumi. Emma got a scarf and a pearl necklace. I got a magnet to put on the fridge.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/8BFAD750-6D74-4284-82B3-5EC34C761E51_690AFDBE-049F-4B15-ADEE-4CD6363CC8A0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/852D50BC-E314-4E35-AD93-82FFE3823AC2_9AC7E5E0-A7B2-4453-9D5C-112AB9CF2C3D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/EEE36DA9-D905-40FF-9624-EF06ADC23E69_94DE6E87-6284-45AD-90F0-A8A54CC07416.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/9B3EFE24-29E7-40AA-84EE-98A09484AA52_833928CF-E9F3-4299-B89C-EB27B6227E57.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A41DE4F3-C722-4204-8A2C-9232A7397CAC_8F63A8C8-7525-4591-9BEA-39753AE3BB99.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/8E6C367D-F1E7-40E3-97FD-85491D908303_12C3B856-A3CF-49E0-A224-4FA13841879A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/B14A37DF-862D-4DAF-A4FB-70DF81952327_6C333A0B-5015-4516-BFB2-F4540FC68A07.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/41476D7F-F3E4-4D58-9DEF-5E16E68074B7_2F76B0A3-892F-4D0B-A9DE-037231ED0619.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/61331C60-BE3C-4C37-AC15-B0281F19864A_F43149C0-9615-43B4-98FE-4E84227EB81D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BFEB4FFD-D5A5-4B06-89C2-9D1AC894DE7B_2E8AB403-6E05-4C1F-9FFC-69AF7822AC32.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/E1D6DCAD-3E8A-4880-90ED-7A21EE3EAAC3_CDE8A952-7186-4C89-A2A3-0B5C1308958B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/8960A68C-CB1C-4F75-B594-66BC95A4D66A_8495233F-9BE9-45C3-A028-0307601E52E6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6aa26149-5c88-4f42-be7b-b1a4fd45df70_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-DEB9B8A6-396B-44B9-A4D8-A46DEDFA0F14_4129050E-B2AE-4AB7-BA7B-FB3C4275E417.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/CEC747EC-2BF9-4A0C-B62E-4EF24211AB08_98832E0E-EBE3-49FE-A5FB-216657993AC2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/5D357302-431C-437A-B37E-F2A6FE48A853_C42A4B92-3399-42C9-9D39-A2664E4AB15F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/2841B620-5A0F-4B82-A1F2-0C84CC6F844E_AEFB12AB-4333-4104-8024-9803E5064569.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/86606867-5140-41DC-BD20-D7E3507CD6DF_080573D3-B26B-49EA-95D3-5C059C68290F.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110515711,
+   "date": "2024-07-10T07:45:41+00:00",
+   "name": "Singapore",
+   "place": "Singapore",
+   "country": "Singapore",
+   "cc": "SG",
+   "lat": 1.3571069999999774,
+   "lon": 103.8194992,
+   "text": "6 hours stopover in Singapore. We will be back another 2 times.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/D6B2ABCA-959C-48CE-86C4-D248B12D005A_8E1B84CE-B8D5-4656-B67B-A43CC9F32A20.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/880181AD-94EF-4C73-8FE2-450A3FE94D29_DFF14A4A-AEA8-4D2E-B1A1-E0C013B2DBCF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/5698513F-1079-4D3D-9DD9-2FE0C58B74C1_4E3EA953-FD53-4D6E-8112-C8E0C173E001.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/74215D51-1F05-49D2-9839-6EFC46666E62_0CEF5993-1B45-4949-8013-2C247ADF2C3A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/FE8E1A1D-3BF9-4555-B2F6-98EB81CC35DC_5938BE04-3461-414C-B3A4-6BD96E9A6D1C.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110515930,
+   "date": "2024-07-10T21:45:41+00:00",
+   "name": "Narita",
+   "place": "Narita",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.773500363424006,
+   "lon": 140.3879819014379,
+   "text": "Finally arrived to Japan! Had to wait 30 minutes or so to go through immigration at 6:30 am. On our way to our first apartment in Tokyo.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/361BB033-74F2-4623-AFC9-7897E29F4FD5_71417770-0C00-47AA-BB24-843B859EB648.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4A24CD88-1C02-46D9-A4A8-D19871B59CEB_485D28FB-F268-4CC6-AFE1-2DBA4DA64BEE.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110490487,
+   "date": "2024-07-11T09:33:04.181851+00:00",
+   "name": "1st rental in Ushigome-karugazawa",
+   "place": "Shinjuku",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.701009905611734,
+   "lon": 139.73581337175455,
+   "text": "Arrived after 1.5 hours of train and subway. Enjoying the hot bath that we can warm up easily. Boys slept for 12 hours the first night (14 hours for Manu). Kazu and Nuki sharing a bed, Manu on the floor. Enjoying the surrounding combinee stores and nearby street with many restaurants with nice meals in the 800-2000 yen range (5-12 euro, exchange rate in favor of the euro currently).",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/5F0ABB73-8385-4C89-B190-9A09B98DB6C2_B2EA845B-A38C-4BDE-AD49-E1896ABC5197.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/7F537C7D-429D-4C6E-9003-710CA1D28060_D6C6160A-090A-41C7-881C-BD84800938CB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/E99221BF-E97E-40F0-8967-36096C1EE298_6C2D9A7B-B038-4E02-A2CB-07DA7222F542.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/852239ED-2291-44B4-9417-8EAB81D6F350_D3919EEE-CD9D-4F07-A042-0221F972AF23.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BD0747F6-C9C0-4BC4-9241-D08B6793B3A2_EBC44955-6274-459D-A494-424B404B0C0F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/28BDE5E9-EF00-48EF-8231-BFD57F6DB152_BF89FF8F-3D7C-42A7-80B8-83AB552D2E5D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/9DAA7CDF-9445-4D8A-BC5E-9A732B00BABE_0C57A437-9D65-4E54-A058-B206C104FAB0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/5253979D-BB85-4622-9802-6C71EBBF0B63_45EB973D-84D0-4151-A326-6C320E2E630D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/42F7E661-9A8B-418F-86CB-779BA02833AE_36760278-B0EA-47D6-9635-75D7AA0F289A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BD1BFA6D-D8D2-427C-BC91-1F17DC3F8DBD_C67A2990-8CA3-42B6-9DAF-1A0686B09DFE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/13E5121D-6C07-42BD-B086-635B67CF39AA_62DC8E1F-E9F5-46B1-92EB-1BBBF64B524D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/081F2A06-D814-4968-AF26-91817F904C7B_E8EC2446-1CC7-4623-8CAA-9C2A8498274C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4E5F786A-B45A-4F87-8969-4290C933329C_FE11AF95-71C5-4DC5-A7BF-31CF15C03E4D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3DE8EC5A-8340-4178-8DBB-637D58E8E798_EC207098-CC83-4A4D-A520-18AF798875E5.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110647011,
+   "date": "2024-07-12T05:20:01+00:00",
+   "name": "Odaiba Teamlab and robots ",
+   "place": "Koto",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.64889637462122,
+   "lon": 139.7897163172547,
+   "text": "Really enjoyed Teamlab Planet with its interactive digital activities and its orchids.\nWe returned to Odaiba another day to do the Miraikan science museum, and Kawasaki robostage with a VR experience. ",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/ABA43E3C-3E5B-428F-AAE0-DC10405429FA_94F5C296-E8A7-44CB-B011-CD2A65E3869C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/D776DA87-1446-4CF8-B5E8-465D6DF9F5E8_5C42D870-9F98-4E4C-BC5D-F2568D304194.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/D92B3AE9-76C6-4C59-8E61-78BC39D4F2A1_1C9919E8-4074-485A-BA62-DEB0854AF8D9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4083E712-7F8B-4D69-AD02-E135345D9658_ED26DCC5-D3D5-4511-A05C-7A39C472CE5D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3CDF6844-1B80-4475-9ABB-FD79833DF34D_2852B7E3-8964-46E6-8003-A9E6E9B93044.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6BCE1AAB-3E45-4EF8-BF7B-BAC9BAF725D4_9F776A48-4C38-4A63-9E80-0A01843F053F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/1FF4CF60-927E-49CA-9538-73E134E98C51_7E58A102-DD87-491D-B2D9-3224B98C55D1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/7B037464-70BE-47CC-9967-A374F491A80E_0EA2FE80-DACA-4735-BC6D-40E794F9FAF4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/717CAC87-384B-4BBD-BF19-C9B436A254AE_64DE5ED9-C8FC-42E4-9324-03B5D7955BE2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6F154DD4-FA49-4A07-A328-15112C846E2D_781DEDB2-CE24-45E2-BC7F-C7F1750E6534.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/69DC88B8-F460-46DB-976F-EDD49828B607_CA60B42A-D868-4681-BE9A-5540D3114588.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/14DFBA0A-BC96-41AA-AF5D-A019A9D3FE4C_85E3B52F-9AD0-4EB3-B293-E4F46A1985DF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/15b605b5-5113-495f-8ec2-084e17aa9124_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-22611B8A-256A-48EA-A679-CD465A50E9BC_F675F018-0DBF-4883-881E-BD1A46F3066B.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/97C7A4B7-0C4C-4152-9158-C21AE6709965_F619BA31-0975-45BD-8D6E-460A8166F918.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/1B55A00C-6285-4253-B957-C6C08B60D793_C4270366-73F1-4143-8443-B01D7A846E99.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/00740AD1-C952-43B1-827B-83877D88AD9A_345282C5-60B2-4FBD-867B-6CC97970B1B6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6A638992-BBA3-4856-9B20-29921724A1AA_3955F41E-C3A4-423D-9708-B6D18E4311AE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/E943EC0A-E1AF-46B7-B701-BAD05C645981_B02962F2-125F-4BC1-B262-43C71EC43B03.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/17161E67-75C0-4544-899E-EEE7E208C9AA_CF4E635E-5691-4399-B6B6-8A24FE2FB6E2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/0E5569F2-FE67-4A65-8AE2-E3E649C66863_65C96BF5-8F87-4D6D-9848-E30A80DDA9A7.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110807894,
+   "date": "2024-07-13T04:28:33.004375+00:00",
+   "name": "Basketball ",
+   "place": "Tokyo",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.69200068407023,
+   "lon": 139.68989471255026,
+   "text": "Natsuki has been missing playing basketball and after a sleepless night for Natsuki (jetlag likely) and his parents…we headed to a park we knew had basketball hoops. ",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/376EC8C5-D0F7-4779-96A0-923D9D67DA17_CF20E16E-71F8-4348-9D19-BFF128348BD1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/DBA88B57-7B98-46DC-BFC8-F08C8CEADD59_786FC90E-5B83-498D-BBFA-6132CF5110D4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/295947A3-18A5-47C5-9708-4D2B577D4ED8_709B4F77-0E50-45FE-A687-39B62757EFD9.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 110855199,
+   "date": "2024-07-13T10:12:28.677820+00:00",
+   "name": "Matsuri",
+   "place": "Chiyoda",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.69552300447463,
+   "lon": 139.74800857261354,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/11911B3D-CAD1-4594-90BA-EAE7094F9C28_C440D02E-CFC9-44EA-A40B-60F99C700D9F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/536A2FAF-0A67-42E4-A153-E5DBDBDF304B_300A9DA7-81AB-431C-9793-F5DC415EF3D9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/478DFFAD-1E59-45C9-B075-78837FD066F3_C7466D63-936A-4C84-B372-4BFB7FCD72DD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A06086E9-079B-4E9F-81FF-B454FC8841B5_C2F07F5C-A070-4B08-917B-86A666092A20.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/9B8B2311-7F8F-4E16-A91E-666A16627E2D_8728C33E-A65D-4F2E-9014-1EDE801546D8.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 111061004,
+   "date": "2024-07-14T03:09:34.777713+00:00",
+   "name": "Meiji Jingu",
+   "place": "Shibuya",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.67570857945508,
+   "lon": 139.69939414288072,
+   "text": "Dropped our bags in lockers of the train station of our next rental and headed to Meiji Jingu. So refreshing to be surrounded by those beautiful trees in the center of Tokyo. We then went to a basketball ground. Natsuki played for a good 5 hours. He stayed playing while we quickly went to the big Shibuya crossing. Emma, Manu and Kazu took the bus to our 2nd rental. I went back to find Natsuki and went to the apartment. He really enjoyed time passing basketball!",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/7E15A295-2A54-4960-8D91-F23CD8F97F46_79C65E96-9C7F-44CF-8743-14D8849436C2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/043D1621-8684-4B48-B411-ACF961B14140_C2025928-0033-4C05-BEF1-9B3358AC478B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/B0DE926B-1B84-4F08-81C0-C4F3C931891E_BF5866D9-926F-4571-BF4C-ABE6DADA77B4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BCEF242A-B3F7-4E5B-B412-B6C4951DC0F2_BA43A594-F8FA-4D2E-B435-2A87C1E95995.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A670B2C5-C4AE-4ECB-81E2-F455D8D8C0DE_3AE54319-1216-4F3F-91F2-41CE9C3BC1D4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/429242B4-BB1C-4395-BBC5-91AD1EDA837E_77A841B7-3209-472F-9996-14A25425BF3A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/611EAC79-A707-4C48-9EF1-D533DFF06490_A3BE5C07-0EED-4D49-91F0-95EF7F89CA4A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/B240CCC2-5280-4B86-BC25-C25ABA9BC6D5_DC18A9BF-AD1F-474A-BD80-DC5EA74DA1DA.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 111063331,
+   "date": "2024-07-14T13:58:20.218899+00:00",
+   "name": "2nd rental",
+   "place": "Tokyo",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.65294105189913,
+   "lon": 139.7339274380893,
+   "text": "A bit more spacious than our first place. We all have our own beds. In a different part of Tokyo that feels a bit more modern.\nWe have been enjoying taking the bus to go places rather than the train (boys can enjoy some of the view and speaking more freely in the bus as it is in general more noisy). We enjoyed a nearby grilled meat restaurant (you grill your own meat). They now prefer that to the sushi conveyor belt (mostly because of it novelty).",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/718B3186-D66A-4FEF-87C2-9A4067FE61E7_861B9044-2AFF-4F08-B065-D60109E8904C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A589194F-24EE-480E-BC09-FC2B4A39F3C8_D78F444D-7647-4DFE-AEA2-58CB4D54FF15.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/565F78F1-3C23-4254-A7FA-32A6B6BB1597_5ED6B420-D9D4-4FB6-B28A-AC473E833A63.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A455B249-2D60-4626-8265-21D7CCC71C41_561021A4-FFFE-4E55-B6BD-BB3B8B5A91BF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/C18359AD-43A8-4BD3-BAC2-63BDAC25A4DF_10DFBB4E-B877-4024-80D5-2654254E88A9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3552D88A-BD38-4B29-858F-6F527657C0A7_261CB8AA-32CE-48D9-AC8B-E345CA1C1F2A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3A863BD3-4391-4B02-A1EC-5ACF1E0D4CD4_B3EB1EF5-BB24-4968-AFB5-EC8FA1940907.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 111658319,
+   "date": "2024-07-16T05:52:39.582870+00:00",
+   "name": "Adventure park",
+   "place": "Machida-shi",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.519305898331964,
+   "lon": 139.485837606348,
+   "text": "We had the park almost for ourselves under this pretty heavy rain. We had come there last time we came to Japan about 4 years ago. It hasn’t changed. Created 48 years ago we were told, family run for 2 generations now. We loved it and got soaking wet. ",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/364FFE86-25BD-4C19-927E-6EFA48A9F1B0_D787EF7C-77CD-45A7-A26F-2564811719CC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/55CC1A31-C0C7-44C4-B1FE-BFD8D9A10E1A_25FF91ED-38C4-49C6-9605-960EABB3FB60.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/d72268f3-9d52-4609-90e9-3439d1fbe4ad_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-8EFC58CA-A53B-410A-AAE2-B28FA6B12858_C474E5BA-3E3A-4BB2-92A8-A3786CB1A235.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/FA9A6953-5838-4D0B-ACF4-1513BC271682_15DA55F8-4DA0-460F-977C-DBDD46EBF3B6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/179E4B6A-D117-453D-9845-91353A4F2F69_E23AA4E8-4C74-47F8-AFCF-055F8DACBD4B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/C292C545-A991-4AD6-A053-872B7930BA43_844EF7D7-93E3-4100-BE64-EA6AFA779881.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/7a51bad4-0c49-4b3e-9c6e-2dff8e8533a8_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-34AAABDB-766A-47F9-A217-5DA2B0B34A3B_F047E447-4EE5-45D9-B1A4-C11188E3DF17.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/6672A761-D239-4C08-AF9B-31E1E6D48CF8_671981CC-98E5-4C33-82BB-36FD99AAE07B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6B4D6287-1F8C-4987-AEDD-C72394DE022D_DCED8780-B020-4DCD-813A-5264FA9C2011.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BBA07102-2A74-45CD-8B96-C2C20401CE6B_32A697E0-F28C-4E2B-A5E1-41C024991762.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4749E725-72B8-4E57-B340-653E03927FFE_6A3F1A3D-2179-4367-AD2F-F5A25DED0FDE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/52E90DC6-7E4B-428E-8F4A-6759CB7EAEAD_D8BB1259-BF28-4C24-AE41-D21605BADDC8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/DDEB5F55-84CF-439A-B617-569F171EE0B8_66F35F26-3C1D-4D87-9BF2-BB0D20D902D4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BFAE272F-647E-443C-9BD5-4ADFC3647FE7_F95A25A5-D689-430D-AE7D-F4913D6338C3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/2EF2033D-218D-4167-8671-941FECE0BCCB_889F74B5-0934-4FE6-9195-1FE76B711F29.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/8A8492E2-9A3A-4A93-89A4-14D442ADD5AF_068F3276-BE32-449F-82EA-AF0D5B9D015A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/5aa6a846-0f2a-4786-94ff-c047e99c811c_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-DEB31815-A40D-4C75-A1F6-EC177DC3554F_ED688550-8AAC-4432-890F-193FD4C0E38C.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/F3DD56A5-CAE0-4597-82BC-17FABA3032AD_52DE7FE1-44CE-423F-BD00-C4705D6B1037.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/DC7993B4-9218-410F-92E4-9CC8FF307FE8_76DA8A37-9E21-4A07-BD29-BCEBE4D71114.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/1D445BE1-909B-44FE-BEB4-03EAC31ADCF4_4199A71E-D128-4E42-91F2-34CF6C36D201.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/ecb481b9-0b1a-41db-b6cb-729d069d00b4_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-507A3620-971E-4E86-BA80-45CB8EE246ED_944B23D7-C7D3-48C2-9D30-B23BE7ECA772.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/7B9592B2-5F8A-4AD3-A9D9-223683AC8DBD_96FEB192-3ACF-4017-BDB5-6C848FBF08B4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/35c154a2-a80f-40a7-88cc-03af1c4bb9ca_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-DF93DB88-D8C2-4539-937B-5AAE488D2142_4B52603C-E990-459A-A6F3-E8140A16FDFE.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/71211ae5-bfbe-4a81-82d8-7725d2b63e58_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-AB20245E-FE49-4E73-AC1B-2579667353B9_404A4A06-F45D-4750-B3E8-C1A3748BF29D.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/DBDBBAEB-C74E-4F72-8EE6-C737F888668D_92B19214-69DF-4C49-894D-16E7C841ACB8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/28AE71F9-CB52-4296-97B7-3A45085D7B1F_2C1A3DEF-2005-40B2-BAF3-B313D669B1B7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/60FF2446-862D-4305-A8D9-AA398569A23D_30FCC533-682F-4386-8765-9DC52B3BF4E0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/5B8F44B3-4E63-4493-8CDE-30D82AA632CE_602A7BE5-3289-4D28-89E5-73F059B75DD7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/82524581-33D5-41B6-A9AC-58FF5DB39B28_E102C8A9-5EFE-445A-957B-CF03D6ED9505.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/e1648d07-d625-4e36-8333-8a69e3b67d4e_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-542116EC-5F8D-4FAD-ABD3-8182981AF39B_4E1983F0-93D6-45A1-8C5E-616897AE3890.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/a9427d20-9023-4522-bb4f-290d3ba56cfb_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-2632D488-C5C5-40B7-8FC9-B49A288CC707_43CD7D16-DDA0-42D5-84E5-799A19D2B0DA.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/3efd381e-dc78-4b9e-908b-8d78dca3db74_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-D1D3E993-DEC8-4E98-8CFB-50219091C52A_6DCC5187-CFCF-4BF5-81F1-81115D4AFBE1.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/6f17ba3c-0a3f-4235-966f-1d0ed9f4c21c_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-D4A8ACBF-6BA7-4EC1-9B3B-5EF7DF664DA5_B6FD73A3-5B8E-49F0-A498-BD9616A5367E.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/3C754616-9F6A-41D4-BB47-9185A64B617E_A78FA516-2F7B-4EEC-9CA5-760E23A0DFAE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/17790c22-bd01-4107-9cec-772d6eb42786_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-1C4195A5-E353-4AB5-8B0E-D6A7F2446393_6E877528-9085-433E-AA61-A1ABBE72886D.jpg"
+    }
+   ]
+  },
+  {
+   "id": 111643077,
+   "date": "2024-07-17T14:00:33.959372+00:00",
+   "name": "Tokyo",
+   "place": "Minato",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.65709289597744,
+   "lon": 139.7359876340044,
+   "text": "Emma went to an ikebana class (Japanese flower arranging), while Izumi and the boys went to Red Tokyo, a digital arcade",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/912C91BC-C29B-4358-A0ED-12CFD9D402EC_129DD6EF-30B3-4E2F-803B-F04D478538C9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/7AA4DD47-DEDC-4C61-B4FD-8830A02DCDBA_0ABD827D-E8B4-4820-A03D-DE9B60E50891.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 111658321,
+   "date": "2024-07-17T15:22:14.554007+00:00",
+   "name": "Tokyo tower gaming day",
+   "place": "Tokyo",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.658535804645,
+   "lon": 139.74548918552762,
+   "text": "We had a day of gaming at Red Tokyo tower. Some nice VR games and other interactive games that kept the boys moving. Emma went for an ikebana class instead.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/A1523D07-7423-4B04-AD25-4045A0DB953C_4EEC96DE-FADA-4152-A0E3-8A5BE81684FE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6998E94D-54F5-4FAA-AC69-0D94D0569BF4_EAAB5B7C-5649-406C-94AD-AE1C762AF888.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/328226D2-35F8-4355-A5C8-D6055D291BC4_AEF021B6-FF05-4F6E-A085-3CF87FD1DFA7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/FB1A7E26-0A9D-4653-95B7-9787B24542AA_87CDAC70-4047-4F8F-A904-005580A9F1E5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/751CA175-E75D-41D0-8804-36FD2D2DB02C_502BB66B-AF5C-4530-9DE0-AC7AE3D588CE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/2C1463E4-F3FB-40D3-B609-C7EE9E460AE3_EC0184AF-0377-4EAD-84F0-7BAE5CD82F86.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/FD3F6284-5BC1-47EF-8F27-AE3E2712E009_8839A213-5609-4404-8669-A035427FBDFC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/C544FC92-D989-4446-97EB-930155812302_B7C43CE8-45EA-4B6F-82DD-5409E477AA32.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A1104D39-17A8-4511-99AD-6C1D91937704_1AA32DF5-5CD0-4954-A512-454DDDC6AD85.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/C8B278EB-0600-4D0C-BFA3-6902AB6600E1_52511797-EB7E-4BBD-9B5D-92E74C2A21ED.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/27d9d26f-629f-4ee5-8751-f4a1bce11ef7_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-DFDE99F8-B882-4450-9645-38BFD144759D_FA5F18FA-04D3-49BE-9BEE-9412FC86E764.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/823800ea-7f7a-451c-bf0a-a4cce75635b0_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-6C6686C3-C6C5-4B3F-B319-4417E1929718_7B30AB23-8AB4-4B1D-AEE5-D2D938AE5B2D.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/8c1b177e-775a-47d0-ba26-e90d3e0ef0d1_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-D01D4E9A-8A57-432B-BD81-1726E7F5BC7D_CFA7BA53-2044-45C9-B426-10099EF5D54A.jpg"
+    }
+   ]
+  },
+  {
+   "id": 111832209,
+   "date": "2024-07-18T04:30:49+00:00",
+   "name": "Robot serving restaurant",
+   "place": "Tokyo",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.708235026200455,
+   "lon": 139.80856976834286,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/1D0DEE63-8EAF-461B-8808-1EB9B5AC7A25_68610022-0922-426B-9347-776D0B30B4A9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/EE369E41-E9AF-401B-90C5-6AE03A6FE0E9_F20D307D-9AD0-4672-96CE-547C45E91911.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/87dd2f9d-74e2-4a7b-ab81-5ac0be2e6c3d_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-62AC334A-46BB-4BDA-AB62-B0DFE33CFF2B_21D95858-2623-4C70-A5D8-5D71B1CC8F48.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/5804af6f-36f0-4288-acfd-b378e388084e_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-C5B3238E-CDDD-426C-8AB4-30CC2C9A7F2C_8FE98E44-048D-444E-B747-8152D47ED4A6.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/5eeadfb8-6041-4510-9236-09d7e56cfdb4_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-92F60D34-55F5-43A8-A9A4-A9135A962A04_1F12457C-EFAB-47A6-896F-E886B07932E3.jpg"
+    }
+   ]
+  },
+  {
+   "id": 111831569,
+   "date": "2024-07-18T06:30:37+00:00",
+   "name": "Origami Kaikan ",
+   "place": "Bunkyō",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.702944020180546,
+   "lon": 139.76550386272424,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/263EA989-B479-4C5D-972C-C62638483943_ECB937A3-ACF1-408E-842F-5FAAF4BCA334.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4CE4DE88-85C8-4B24-AE47-28FACFE49353_18D5060E-C909-44A9-85F4-4DEC50121CD9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/32C8110A-984B-489E-80E8-E94C665689AD_561DD068-253E-42AB-A68B-4B677FC2F096.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/7D2EBF93-C056-46C1-8268-611C3A8AE70C_63CA7FD1-D35A-48EC-9D2F-7DE85020ED14.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3C9FF6A8-FE50-4B79-973B-A17BD9EAA8A5_0C42D696-48AC-437F-ADA3-831BED9783EE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BB2BF9A2-2606-479A-9D9F-623AD7FFB8DF_54171D28-0A77-401D-B2F5-8B982639350F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/40993A1D-164B-4906-928A-52B287796238_D20DC95B-2DF5-4D37-9E1D-FDF8CC7926B0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/642BF614-6CC4-46C8-94D1-9C051339E66D_AFEF7B2E-3A7C-4EA2-AB9B-CC7D78BF3BB3.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 111830288,
+   "date": "2024-07-18T12:53:01.203507+00:00",
+   "name": "Last apartment in Tokyo",
+   "place": "Sumida",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.71177403797308,
+   "lon": 139.80453375910926,
+   "text": "Located in walking distance from Asakusa and Senjo-ji temple. It got pretty hot during those days. We were able to play some basketball (without a hoop) in the park.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/84A66C95-9B70-407A-836A-65A3FCD1029A_0101BFF6-413D-4694-B1ED-B9624B092535.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/583EE4D4-5B64-4489-BC20-6C41F7D8C083_7D662FB1-883D-49B0-9DDF-EBE39D0B9E52.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A80C0967-C9B0-4BDB-83B7-BD7D28EB49C2_5641F2F6-C202-4C0A-BDCE-FC4440466BD1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/AF96C6B5-9996-46B6-9DFB-58269C6516C7_1F19C48C-F37C-4403-BC0C-D0A60A1B0B00.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/D7C95F83-2BFF-41EF-A447-D655689CC9E8_3C9A9364-D492-4356-A44D-A7AAB0DB9930.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/468C0C4F-131D-4358-88EC-FD27A2CA79C1_63F2B461-DBC7-40CC-AD29-5B5948AF2DC6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/45B6EFCA-3191-4E57-8667-65945BB04623_B51A2336-91DD-494B-8D92-AB56CE6EF2A2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/62FBF67A-8A6C-4FDD-B4C6-C10E0A285C69_6C5F9C20-EA89-408C-87A9-C48214988A62.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/5F6F582A-DD96-4434-B59A-37F944F4F75A_5AAF5AB3-E31B-48AB-BAAF-46BABFD32739.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/52ED0814-60C6-44E8-8D35-9F225D2A5657_81BA52CE-3C9E-43E0-B263-D5BECF8E1C14.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3620A9E7-5FC8-43B5-8DD9-00A0691521BF_2D66ED95-F789-49CB-9CAA-A27317BD20FB.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 112696846,
+   "date": "2024-07-20T01:15:18+00:00",
+   "name": "Tsurukawa - family",
+   "place": "Machida-shi",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.58588610365145,
+   "lon": 139.46704986502903,
+   "text": "This was the main reason we came to Japan: connect with family. We had a lovely time meeting with different family members and also neighbors. I came by myself earlier so that I can stroll in the neighborhood, before Emma and the boys joined me for lunch (boys never really got used to the jetlag and waking up early was not easy). It changed a lot since we last came 5 years ago. My grandparents home was completely renovated from the inside but I didn’t get a chance to visit as no one was there when I visited. ",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/F69DC57F-4273-427A-894F-79FCD6443BB8_3E3B064D-1AED-490D-835A-D0DF73C0F952.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/0E9B3E5D-53A7-44B6-8B39-9A2F67A48220_658DE507-3D84-45E8-A815-F4AB3BDC8DAC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/566481A7-EBBE-464F-AECE-59BDBC90401C_3761B0EA-5E48-40B0-BFE7-305A6D5CF899.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/80C9368F-16EF-4112-8787-3AF93117D77F_A6144A1B-F90A-4048-A7EA-FE1316D9C70C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/B2F491FC-BB7B-4290-8137-747BF1E4CE49_12D5A16A-EB7C-43EA-BD16-7169130E6232.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/567E15AA-0FCF-4151-8260-16E92DBDE002_30EB694B-CAD3-45C4-8C23-66649659BDC8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BD5A6959-46E1-4798-9837-06A7B23E7946_F2EDE657-CB7C-4A12-A113-612C5FCC92ED.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4E2FE1CD-6BD3-4B24-8855-1FC79A2FE4AB_35E951F3-5486-40F3-AFB1-2A52407EB11D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/636D78F0-948B-42F9-964E-575D2B8F239A_01D8AF12-50BF-4C55-A810-EF2B24392345.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/AAF942D0-A8A1-4A50-8BE8-5581F8E75724_EAC6933C-33A3-4DF6-9894-0A4C250BF819.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/F56A192B-8070-4069-B4A3-4B07539C3187_5332F677-0601-4C68-9858-260E141F0432.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3FEE542C-6083-4E17-8C72-7D762D35DC5F_586CD270-6549-4E1C-ABAC-8AD49085F807.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A0AD2CF5-201E-4F46-B1FB-EF8AA0F4D9B1_0AD703E7-F70A-4D52-BE7E-4F163ADE8CF1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A3A39B08-3813-488A-8DD5-8F50FE7DD018_491D1D8C-07D8-432B-B174-A4F9AE29107A.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 112698364,
+   "date": "2024-07-21T04:50:19+00:00",
+   "name": "Narita airport hotel",
+   "place": "Narita",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.79845483868456,
+   "lon": 140.34087989308404,
+   "text": "Having the hotel near the airport made it easy to catch our 8:15 am flight the next day. It also had a gym, swimming pool, and Family Mart on site. Natsuki and I went do some final shopping to get him new shoes (basketball for the new season and regular shoes to go to high school). Our plane had a Pokemon theme.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/2E9B3292-AAA3-4A7D-AF3F-EDAEFE929C01_DA1962C1-8E49-4BC8-936E-9A2063EC423E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/88B328BE-6D5B-4D03-AE0D-AEA391CA769D_C3B3C784-BE37-4B36-924E-27BF6EC596FF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/B4739560-D80A-44A8-8FE7-6A1C3F5FA459_4D500175-6843-46AE-BE65-BA1C0C29BC59.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 112695722,
+   "date": "2024-07-22T08:17:20.126099+00:00",
+   "name": "Singapore in Transit to Malaysia",
+   "place": "Singapore",
+   "country": "Singapore",
+   "cc": "SG",
+   "lat": 1.339510761704163,
+   "lon": 103.9842746204026,
+   "text": "We went to Terminal 4 so that the boys can enjoy the big slide, and some other games. I couldn’t enter the terminal because of a ninja star keyring that Kazu bought in Japan. ",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/D3A278FB-DA59-487D-8F99-DBA0F13B7C81_3A2B2088-6420-48C4-9EB7-127C047D1FDB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/C564E150-DC3C-4CBE-8068-FA414E7E7B23_308CCD65-12F6-4055-8852-D08B5EA0CC56.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/9EEFD559-3B8D-4EC9-A1A6-F3E1E8E1FB5D_9A311E65-2EE5-4CAD-95FC-0545C7CE85E4.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 112901914,
+   "date": "2024-07-22T15:00:15.906804+00:00",
+   "name": "Rain forest",
+   "place": "Kuching",
+   "country": "Malaysia",
+   "cc": "MY",
+   "lat": 1.7565874693974513,
+   "lon": 110.31932045273422,
+   "text": "Arrived late at night in the jungle after an hour drive from the airport. The jungle immediately around the cabins was full of animals. We saw several types of monkey, including proboscis monkeys, walking between the cabin and restaurant. ",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/07CF4E4A-FCE2-4595-B53B-C07E60CFC863_D920315C-2E71-4F51-8D49-440DAA4550D7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/67B54929-441A-4B03-92BE-51A4EE7C9786_FE95AEDB-4EE5-4301-979E-4ED5720F5183.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/3200078A-DA38-44AD-A0F9-5FAF55AE488A_88FD217B-C664-41FD-9ACD-65773B2B789E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/587E2B46-D577-462D-9E13-77D7114BEE60_CF353A18-C1AE-4768-9401-DCE2F5E5D270.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/32570F9E-26E9-4A4F-833E-EDF88FD0F43C_282A6FE5-20A4-4373-84D2-4928DAB7F5B2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/D8A745CA-64F3-4F7B-9C1F-518401A50EF5_C162D156-72A9-45BB-B3F0-C09493E16EAA.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/38113ECC-B1A9-459D-AA76-915AD62C60E0_32B2BC2D-6226-40BE-B392-30432CF852A0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/2CDC1163-919B-4FBB-89FD-C99BD6B4F075_C9A00C23-756D-4BDC-8BE1-142673C5E96B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/0847C6A0-5B72-45AE-8522-9F1F5B4381DA_C49F6B6E-0B0C-490F-8D87-3B743C25CF16.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/AB08F3C9-FB3C-4BEC-952F-26F68D767AEA_74193AC9-CB49-4C6A-8E93-CAF86DBA3A0D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/893e080e-3dc3-4d6b-be2f-33cc5c8994d1_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-7288373A-7B95-4ABE-8255-C363D54E0BAE_EEF4AEE4-965A-42B7-A501-4D83A8D20C1C.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/3277285E-B0E8-4F59-B455-430A668A7ADE_E1402262-102F-43D1-BC92-DCECF3F0B640.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/DA0E90D6-F3AE-44D2-9E25-824A2605940C_DED93B66-2A03-4F8D-8EC9-3F0F837F3347.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/70F47D2A-F81A-4F80-84DB-E76B32CC8411_88BB7E97-D567-496F-8984-E9BB31F0C377.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 113769097,
+   "date": "2024-07-24T06:00:20+00:00",
+   "name": "Kuching city waterfront ",
+   "place": "Kuching",
+   "country": "Malaysia",
+   "cc": "MY",
+   "lat": 1.5584864084616314,
+   "lon": 110.35229506024955,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/6FE43EE0-08A3-4AA5-9A3F-1BE3FC1272C3_F5B3CF79-670D-443C-9754-0FE969E8D8C3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/230B72E9-7B13-4A06-9CB0-9DC93EC6F21E_FD68D016-51C5-4310-8E0E-FE98AA5D11B1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6D0B6D6C-E9A2-4719-BF54-A900DEDA1214_09222756-9FF5-4352-846E-613C41C33B10.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4C2425E0-9C5C-46C4-84F5-1CDA48B6AB48_179F17AF-57C0-43E7-9EF7-FACBB6668016.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/05BD6C47-8895-48B7-85EE-2FA39FBC7F72_55895DA2-ABEB-456B-9826-4EC9B39FC10F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/AA55D6D1-858B-4372-AC26-AA813D43E99A_F8C67E56-E3A2-42EF-8020-503108DE6D33.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/EF4BD2D8-4EB4-45EB-BB8B-82EDF2EC15C3_EF38CC2D-401D-463D-8BCA-0C859459E09E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/dd5a9a81-e1e4-40b9-a935-399fe52db584_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-8AE78E5F-4970-47BD-AA61-7FE413744483_D5242D84-8571-4930-A0D3-CE74816E8749.jpg"
+    },
+    {
+     "src": "media/polarsteps/12350409/F10B3482-169A-4D7F-B796-A430B33FFF39_A7A0E2DA-881C-4A50-BDB8-7FEA8235AF92.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/BAEF0502-E98B-43EE-880E-5F9F1A1988C6_873BA008-14B8-495F-AC86-C48208DCA938.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/1F3CE21A-9D8C-491D-9627-DF548A895A78_64C4E270-CDE0-451D-988E-8A4A2E16AE4F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/D1E041AA-F423-488F-987A-7C9A6D3C6923_0FBFB080-F346-4CF6-B7EC-31D2FDE04FC9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/959F39FF-BC36-4F23-80AD-FD8772C4B424_2203A63C-8ACF-40E3-88F6-2AA29CD16BF3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/0947FDC3-63DE-485F-B711-3D00BDF87430_2145CA26-820F-4117-BDF5-BCD21DA835C6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/9659DB05-3D26-4569-83C4-93BD6D6B16A9_BDEB1802-AE08-4F36-8DA7-B6D562CA73A9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/D58EB1E1-D045-438D-A9DD-C727BAF8171E_E5463D61-BBE0-4F35-ABBB-59AE67845D5B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/811566c0-b6d7-4dc3-98fe-431407fe7179_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/12350409/poster-244F4D92-FE7A-4092-A07C-4DDF99B8F2C4_E09FAAF8-1F6D-4011-8175-67F11E9045C4.jpg"
+    }
+   ]
+  },
+  {
+   "id": 114929521,
+   "date": "2024-07-30T09:40:00+00:00",
+   "name": "Kota Kinabalu",
+   "place": "Kota Kinabalu",
+   "country": "Malaysia",
+   "cc": "MY",
+   "lat": 5.967857820581882,
+   "lon": 116.06622517424691,
+   "text": "One night in KK after getting our rental car at the airport. Indulged ourselves with pizzas after a week of fried rice and noodles in Kuching. Enjoyed the rooftop swimming pool.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/43A22E95-5CB7-48D5-9772-D3DB0FFC6463_F319E925-CB32-4B8E-A15C-D20946C9A5B4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/1B434E91-9A2D-4CD6-85FA-29FDD4907FED_CE880C6B-F421-4E9A-A6E2-A333F8459767.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/12C0436B-31D4-41DB-AB37-E25686274D39_5149D0A7-ECBF-4B42-B86D-D3B35739B15E.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 115481773,
+   "date": "2024-07-31T08:22:00+00:00",
+   "name": "Beach life with no Internet ",
+   "place": "Kg. Pengkalan Peturu",
+   "country": "Malaysia",
+   "cc": "MY",
+   "lat": 6.353825981474961,
+   "lon": 116.318346081179,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/2E155AB6-258C-4E2A-BF50-6F2F5E3D4F0F_DC3DECB9-3B58-496F-8F6D-C55B9D2899E9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/F9190FBF-D077-4766-ADDF-0A9B7B8A6F8E_357591FA-2E65-4D81-975E-2078146CBCF1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/B9847E0E-CCD4-4F73-9380-F4A44C857B3B_82E0CEF2-DA90-4A14-A6FB-2534D0FFD28C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/4E06AD88-DFB6-4DE1-AF5C-C3837DD1AF6E_560A76A5-9929-486B-B428-9A241E8B456A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/50ECA3B2-DCD6-4AA6-B8F6-1C637F27AA93_557EE745-3D14-49E1-B43E-0D8C5F95AE65.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/38EC5603-1132-455A-80FB-769AFDB6AD76_3CA82355-4B33-4C2E-A60F-575EF6A54BAF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A90BD963-CD28-4AF6-B789-FF0C12155370_C73CBED8-23BD-470E-B3B0-CD8D81FD6C56.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/06767FF1-9E3C-43AD-B3DA-40234AC6B4E7_6A516499-9124-4F9B-A3C1-B1587EF7ADB9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/C684A444-4D88-4A8A-897E-C2F9D6F10CC8_CB1C68B2-287D-4528-A138-B91E756C7198.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 115694701,
+   "date": "2024-08-02T09:35:23+00:00",
+   "name": "Finally meeting up with Bridey and Axel",
+   "place": "Kudat",
+   "country": "Malaysia",
+   "cc": "MY",
+   "lat": 7.016569614289162,
+   "lon": 116.73942897703441,
+   "text": "The rental property was on this beautiful beach. We had a nice walk to the tip of Borneo with Bridey and Axel. We also enjoyed some snorkeling. We got bitten quite badly by sand flies but overall enjoyed it very much.",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/A025ECCA-1095-4594-9CFE-FD66F11007FB_245A4192-84B3-4012-A113-EB87A1D1EE6B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/71611C70-C158-4406-8D6D-724426F737E7_B42EDC6C-7420-4FAF-9B04-EC558862813C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/0CAA2BBB-61E2-44F3-A033-3580FF2EDBDC_D6BF6D4E-8E72-46BF-9E15-6AA46170A6B6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/82CB6E38-E0A3-4378-A657-8AECF8F9E5BB_153845E0-4AFB-44E0-856C-BD09C5038889.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/75E20177-606D-4D68-80E7-36B940E15EE3_C362012D-6345-4983-9992-A129BFCA6622.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/62398C6C-9ACC-4441-9824-D145291F98DD_391F78A9-F265-48D6-8EB1-F1A6C97EBCFB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/D0EB3AB1-AFED-442D-AF56-DDB38734D62F_C7D16D33-27C5-41EC-9AEF-B68AD521BD5A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/17D814F1-BF65-4883-94EA-32DFA0AF8126_D4A675EC-A23E-4CEA-8E8A-23E2BB7DD708.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/364FB1C5-F67D-4404-82CD-B6DFAF7E83C2_40AC6886-CE16-4664-B9E4-65313AE82E58.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6F51CF33-B47A-4F2C-9D42-92E418BE8368_C9E1A42F-EAE1-4F88-8EDD-0C90E37AF0EE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/8D96442E-EED0-46CF-97F1-D3EF50639E89_5A721D7F-602E-444A-8BA5-1506C198D029.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/67E43515-5DBF-4D9E-A930-C2432A9E71B4_5A09848F-59D3-4C9F-9BBF-E303856B09B1.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 116887034,
+   "date": "2024-08-05T07:30:00+00:00",
+   "name": "Poring hot spring",
+   "place": "PORING",
+   "country": "Malaysia",
+   "cc": "MY",
+   "lat": 6.045492640807274,
+   "lon": 116.70666572059675,
+   "text": "Enjoyed the hot spring and pool. The treetop canopy walk 200 m above the ground was quite scary. Our host at the Homestay was very friendly and we did some karaoke one of the evenings. Also enjoyed a fish spa on our way to Kota Kinabalu! ",
+   "media": [
+    {
+     "src": "media/polarsteps/12350409/D4CE91D2-D4CC-4FBE-8858-ADA173F05409_3C2B8012-5F8D-4B4B-B917-51113072EC34.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/FFC50FEA-8F26-40E4-883B-F5F720B21D1C_47DADE21-8F86-46C5-871A-F8457BFAAC35.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/E82FF8AD-5803-4202-940D-5E65B80E9128_E622E669-5597-427E-88AE-9967F12C87F3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/090CF5B2-0525-4019-82E7-637520428525_A4309566-70D1-4893-84F3-2EDE1C2097A0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/A45B775B-6566-4673-95CE-2B7ECFB236E8_9DD2DD20-A420-404D-A0DD-41D1E8138D97.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/099D3442-4DBC-4248-8A92-877912198DE9_4DB6C4A2-53C7-4234-86DA-8509ADC3E7A0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/6A0B3BC1-4A6C-4F4F-B163-9B0F576E329D_84A8268B-2C87-4185-829F-FDA40B19B886.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/8DB94FA5-3735-4AE5-8220-F46FE3C74359_A81F7FAD-62F7-4ACE-9C13-57D154705959.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/8464BC49-C71E-40D8-AE67-E629FA1F7868_925E5887-3C39-4938-9662-7F044DB76651.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/20749E36-ABF5-4CC6-BE53-257EFA231129_1E018986-68F4-4DA1-A209-ACA3550405D3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/12350409/2FE54624-7452-48BE-8A76-E0FCDF208887_3C527EE8-528B-42D5-A6CB-77ECF813B787.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}
