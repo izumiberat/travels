@@ -217,7 +217,8 @@ def fetch_overblog():
                 return html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))).strip() if m else ""
             title, link, date = tag("title"), tag("link"), tag("pubDate")
             page = get(link)
-            m = re.search(r'<div class="ob-section ob-section-html">(.*?)<div class="ob-share', page, re.S) or \
+            m = re.search(r'<div class="ob-sections">(.*?)<div class="ob-(?:footer|comment)', page, re.S) or \
+                re.search(r'<div class="ob-section ob-section-html">(.*?)<div class="ob-share', page, re.S) or \
                 re.search(r'(<div class="ob-text[^"]*">.*?)</article>', page, re.S) or re.search(r"<article.*?</article>", page, re.S)
             body = m.group(1) if m and m.groups() else (m.group(0) if m else "")
             local = []
