@@ -1,0 +1,230 @@
+{
+ "id": 4001494,
+ "name": "France summer 2021",
+ "summary": "",
+ "start": "2021-05-14T22:00:00+00:00",
+ "end": "2021-08-15T21:59:59+00:00",
+ "km": 4938.54638671875,
+ "cover": "media/polarsteps/4001494/638ce27c-bc1d-4dff-911d-e35bd47f0529_AD781B69-04F0-444F-9B4B-2129DC3929F8.jpg",
+ "steps": [
+  {
+   "id": 30820975,
+   "date": "2021-05-15T22:00:00+00:00",
+   "name": "La Valette-du-Var",
+   "place": "La Valette-du-Var",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.1378245,
+   "lon": 5.9834654,
+   "text": "Met Pascal, Véronique and Alexandre for a lunch of Paella and a surprise magician visit for Natsuki as an early birthday present. An excellent time. ",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/638ce27c-bc1d-4dff-911d-e35bd47f0529_AD781B69-04F0-444F-9B4B-2129DC3929F8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/bc71565e-41f6-4c76-b0c1-7312b8f6dc12_7DF3EDF4-6BDD-40D0-A863-283ABB54BAE1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/b712e765-172f-4a54-a2ae-f5b3db0f1c01_92485194-804C-4E1C-BD93-13E546A3604B.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30820977,
+   "date": "2021-05-17T22:00:00+00:00",
+   "name": "Graveson",
+   "place": "Graveson",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.8516775,
+   "lon": 4.7729440999999895,
+   "text": "Quick one night stop to see Megumi, Arnaud, Diego and Ines.",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/b399ac08-8c49-4ffe-a79a-e904e262f1ff_2B81DDDC-6334-4C95-993F-E3E2C2A1AD08.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30821024,
+   "date": "2021-05-18T22:00:00+00:00",
+   "name": "Yelloh Village",
+   "place": "Aigues-Mortes",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.56449224861652,
+   "lon": 4.158935574749364,
+   "text": "La Petite Carmague for three nights ",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/068e7c8e-d18c-47b8-94cb-f8bc96267904_EAA40A8C-2F12-46C2-80D3-36FB37591C21.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/1499dc21-84dd-4efb-bb8b-ca41a56f80dd_310BC234-2F21-4D92-907E-B15FB97B5C99.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/3a2317dd-9ad4-4a0c-a31d-db1039084740_CCD42FC4-C7B3-4F04-941B-FEAAD74F913F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/83be9ee4-6142-414e-9847-fd3ddda06839_19624190-B5A9-49F2-93F7-48D1E120E5E4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/0b9df34a-2e9a-4ca5-b122-bb4e4be2653e_A7C5EA5E-4E6A-40AA-8270-3079905D33A3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/70a57955-84ce-4e12-853f-57f0574f1443_1B4DC816-FE57-4457-9433-2CC7339E6E32.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30862262,
+   "date": "2021-05-23T21:11:03.734899+00:00",
+   "name": "Théza",
+   "place": "Théza",
+   "country": "France",
+   "cc": "FR",
+   "lat": 42.63989058976573,
+   "lon": 2.9448489022835838,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/d24a86f1-9705-4e96-8391-cab63518751c_62311661-BB30-472D-B411-A1635A862E4D.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30862268,
+   "date": "2021-05-26T01:11:32.195387+00:00",
+   "name": "Argelès-sur-Mer",
+   "place": "Argelès-sur-Mer",
+   "country": "France",
+   "cc": "FR",
+   "lat": 42.57855330708491,
+   "lon": 3.039526104689411,
+   "text": "Natsuki’s 9th birthday at Camping le Soleil and karting for the first time. ",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/52aadf1e-32a6-4cb6-bd34-18e771d87c19_5DD9540E-8378-43B1-976C-7BD58A96CED8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/d8826809-95d4-4867-9278-cbe49df8236a_892E640C-3963-4F63-8BCE-C0A150C03618.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/220e5396-9055-4802-b5b2-fadca22f479a_E24B12AF-A372-4A14-BF94-78BD3C653CFF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/1175fe1e-08c6-4a28-bed4-1fc817fceee1_7F19FF3D-8579-4BAE-81FB-63DAABE36FF7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/3c536df5-4078-4332-bc21-63b8e43ccb73_191904CE-ED97-4C57-92D9-8C85FBF7FE90.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/9a332788-ff5f-4194-b6d2-bd38d82402b5_82157A72-36DF-4C9A-9521-3A7FE5C7F0EE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/2171810f-a7db-49f8-9ea7-253f8e1a4efe_5C3F5D4D-7EF4-4461-935B-5FDAE51B57FC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/7193cb4e-51f2-40b8-973c-89f850a8c487_B02897C6-BA54-4445-BFE3-6E14CB560770.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30891471,
+   "date": "2021-05-27T16:24:47.157794+00:00",
+   "name": "Perpignan",
+   "place": "Perpignan",
+   "country": "France",
+   "cc": "FR",
+   "lat": 42.67529050179202,
+   "lon": 2.8889540871284054,
+   "text": "Visit to Agile democratic school",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/201bbf51-555b-4a53-8079-208844382cda_853E7CD6-2B76-459F-A343-24C405D45053.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30891475,
+   "date": "2021-05-27T18:53:22.156590+00:00",
+   "name": "Espira-de-l'Agly",
+   "place": "Espira-de-l'Agly",
+   "country": "France",
+   "cc": "FR",
+   "lat": 42.76940735932142,
+   "lon": 2.840432456477204,
+   "text": "Night at the skatepark ",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/9b37dfc8-c0cf-4a08-996d-dcf4baf01955_CDD5AD28-5942-477D-90D8-6F9176F44895.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/4001494/5a35a818-9b55-46b0-9d7a-23c79e24b3b4_F95E225E-7135-469B-A19E-428736A2529C.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 32125283,
+   "date": "2021-07-01T16:28:00.154902+00:00",
+   "name": "Bressols",
+   "place": "Bressols",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.9669758270244,
+   "lon": 1.3420314863337055,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/4001494/1d0be556-c7dd-4321-aa3d-f901b8acd6ea_B8B77685-C13C-4C27-8851-113EB58C4606.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}

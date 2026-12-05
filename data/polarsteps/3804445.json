@@ -1,0 +1,3447 @@
+{
+ "id": 3804445,
+ "name": "Destination Greece and Around",
+ "summary": "On our way to Greece for the winter",
+ "start": "2020-10-12T22:00:00+00:00",
+ "end": "2021-05-14T21:59:59+00:00",
+ "km": 10033.013671875,
+ "cover": "media/polarsteps/3804445/5682c61f-41a7-4759-b910-eabf0302b402_B0F4B027-5F28-4B03-923E-53F819C4B970.jpg",
+ "steps": [
+  {
+   "id": 29250811,
+   "date": "2020-10-13T08:00:00+00:00",
+   "name": "Vigoulet-Auzil",
+   "place": "Vigoulet-Auzil",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.50045577427569,
+   "lon": 1.4573137944234986,
+   "text": "",
+   "media": []
+  },
+  {
+   "id": 29250820,
+   "date": "2020-10-13T19:56:00+00:00",
+   "name": "Olonzac",
+   "place": "Olonzac",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.27421643845924,
+   "lon": 2.7085451259479782,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5682c61f-41a7-4759-b910-eabf0302b402_B0F4B027-5F28-4B03-923E-53F819C4B970.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29250827,
+   "date": "2020-10-15T01:54:38.838688+00:00",
+   "name": "Clermont-l'Hérault",
+   "place": "Clermont-l'Hérault",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.644159000000016,
+   "lon": 3.3875367199999857,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/4082a1f7-e6ab-460b-8637-8fa7a62746bc_FE6AAEDE-7930-443A-ACAA-E8CB5DE22D1D.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29250381,
+   "date": "2020-10-16T07:53:17.677376+00:00",
+   "name": "Beauvoisin",
+   "place": "Beauvoisin",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.646181262818935,
+   "lon": 4.346939000279617,
+   "text": "Stopped for the night and caught up with friends.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/26dd02cc-f6f5-4d08-a7ab-cac2a75342fd_6C87E66E-4F41-4F26-9CDF-6D399F60ECA4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4c4abd1d-eddd-4f63-afa4-84475217a6fe_A75C634C-191D-4E67-A670-77A0CAA05F61.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2535d477-f3e5-4b8c-bd14-462339fde19c_FC7D6472-63F1-4311-8B56-27BB437CEAEC.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29251819,
+   "date": "2020-10-16T10:58:54.818504+00:00",
+   "name": "Arles",
+   "place": "Arles",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.6765122963248,
+   "lon": 4.6298860618209305,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/a54b6add-5001-40b4-8cfb-85cedb418371_E62493DC-782C-4874-9833-E2D928513B4F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/14b17a0b-e9f5-43f5-b9e3-8e00bf991731_89172504-3A6C-4BF1-AC05-6F197E5CAA26.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/88d83b9d-a082-4bb3-b42d-90081683fb14_EDA34331-D38B-4F97-840A-F6F0AEF0D80F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b6404ab7-9447-43c7-ab76-a2dd998629fc_D34F7070-80AD-49E7-8647-484CCEEB930A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8d3ea488-29bb-4e4d-9a9d-7905f7bfe44d_FC953EAE-A8C9-4601-AF17-94631FB6D7F7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3d12e650-cd9a-4baa-bad8-c38bd0643c9a_B86206C6-86F4-4A68-B383-728DE3013EED.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29256226,
+   "date": "2020-10-16T18:25:58.977145+00:00",
+   "name": "Oraison",
+   "place": "Oraison",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.9280072798337,
+   "lon": 5.927550566675799,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/3a1b3203-ff1c-449e-86c6-33883cc98f4f_7B5E7EFB-F6F9-48B1-AC84-4FF065C13E8E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f0785a38-0945-4b9e-bf57-c38f37b3b406_37E45196-DE65-4B25-915E-47125BE63368.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/78022d23-c9b7-49f7-bfee-d193a94f94b5_C4684201-BA9F-4901-9B7D-FCF8431FC9EC.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29272247,
+   "date": "2020-10-18T10:23:55.916637+00:00",
+   "name": "La Bréole",
+   "place": "La Bréole",
+   "country": "France",
+   "cc": "FR",
+   "lat": 44.45778779990542,
+   "lon": 6.291988163142707,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/a42cd6bc-87c6-49d6-8967-eaa90c776773_7A4F6612-F4C5-4053-9C9D-E98ACFB7CA45.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/fb7dbbbd-9043-43b8-bc2d-a1e8c6a916e2_D49683A7-6A58-4664-A656-9AA81A216A79.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/89e437ce-a910-4eec-b7a9-ee70bea0c115_6C20DA44-769C-4749-9DB6-A1D8E28AB024.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a600c142-ba2c-4a61-a35c-6b444fc7c056_500F0687-467D-4421-A777-5442DE70335C.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29282023,
+   "date": "2020-10-19T06:47:49.875271+00:00",
+   "name": "Larche",
+   "place": "Larche",
+   "country": "France",
+   "cc": "FR",
+   "lat": 44.44903075600876,
+   "lon": 6.846697090361458,
+   "text": "Stunning place up in the alps just before the Italian border. Next to our friends and travel buddies for this stretch, Claire, Laurent and their two kids. Very cold though! Everything iced over this morning.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/515a2060-fed8-4d26-8558-cc08368a0125_8E5EB86D-7A31-4A58-A4F3-C2222695C790.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/02e5e3e7-e411-44c7-85dd-8263037b6241_C90CE3D7-D4EF-464D-ACCE-684A0C1E2488.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a17de0a5-6261-48e7-9ffa-07ef4d1983b6_720A5CE8-F809-4740-98B5-A56DB8F0AB43.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/630998ac-2e6a-493e-966d-781621023421_32BF1067-4E6F-47CB-98CC-6868DE062B33.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29288394,
+   "date": "2020-10-19T16:57:32.890778+00:00",
+   "name": "Belveglio",
+   "place": "Belveglio",
+   "country": "Italy",
+   "cc": "IT",
+   "lat": 44.82947266658064,
+   "lon": 8.32996524318791,
+   "text": "Elegant eating of pizza on our first night in Italy.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/59605b4e-ae76-41ad-9433-e2998a1d1c9a_88495843-8927-4127-B3C4-03EB2C017F4B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f3b683b1-4233-4cd6-8a3d-c13dd84160a2_896351DF-AEA1-4DE5-BAC2-EEAFCFE84421.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29299488,
+   "date": "2020-10-20T18:08:45.952551+00:00",
+   "name": "Rubiera",
+   "place": "Rubiera",
+   "country": "Italy",
+   "cc": "IT",
+   "lat": 44.64186951327204,
+   "lon": 10.777138459996191,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/3f229637-fc25-4417-bb39-fbc592974702_9D46B821-9C3C-4DBE-8BC2-C408B1EBCE67.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29305013,
+   "date": "2020-10-21T11:32:57.563404+00:00",
+   "name": "Marotta",
+   "place": "Marotta",
+   "country": "Italy",
+   "cc": "IT",
+   "lat": 43.752804618462676,
+   "lon": 13.168627450013041,
+   "text": "We made it to the Adriatic. Everyone happy to see the sea we need to cross to Greece after so much driving. A local who we watched spear fishing for several hours even gave us his catch (a mullet, we think) for the kids’ dinner! Tomorrow we are taking the ferry from Ancona to Patras, Greece.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/b2053798-2054-47b6-8300-0293baedb34e_DEBCB7D3-4E57-4566-9F8B-E16D9AC3536A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/80591eb4-2b7d-41db-8c02-94d4755f641e_87B80566-5C37-47B9-865E-C8B89A3EBBB3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/bce7a3f6-342f-446e-9e6c-33f0c823c11a_EE369359-4A7C-43C3-957A-8188723E2303.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/75e4cd47-43f4-4a80-a3e2-4f4b8ac3a744_03CD2261-7E0A-4094-AFF8-CE7D796C64F0.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29315279,
+   "date": "2020-10-22T12:38:48.867578+00:00",
+   "name": "Ancona",
+   "place": "Ancona",
+   "country": "Italy",
+   "cc": "IT",
+   "lat": 43.61847185358534,
+   "lon": 13.505092278391233,
+   "text": "Checked in and waiting for the ferry to Patras, Greece.\n\nUpdate: last photo is the view from our campervan in the ferry. We have the “camping on board” option, which allows us to sleep in the van. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/2efdf149-a840-4dbd-babd-509c0db90b87_4E591182-C92C-427F-A516-CDFB4FED1D2D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f1247184-3ecd-4e13-add0-13e864f25f65_82293FFD-4B65-4410-83B0-9F57FA672986.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/73244d10-7b56-4306-9b3d-34e40d5e64dc_893EC0AE-1D46-4475-B379-C4B7AF4F6C8E.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29317257,
+   "date": "2020-10-22T15:41:57.839738+00:00",
+   "name": "Unknown Step Name",
+   "place": "",
+   "country": "",
+   "cc": "00",
+   "lat": 43.570549090199655,
+   "lon": 13.892463423117333,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/fc36cf0a-2dc8-4d53-ba4b-1edac2fa85e1_D3B120E7-3270-4492-9CA5-30AB160E3AD1.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29321302,
+   "date": "2020-10-23T04:55:10.586370+00:00",
+   "name": "Somewhere in the world",
+   "place": "Somewhere in the world",
+   "country": "",
+   "cc": "",
+   "lat": 39.65787364949113,
+   "lon": 19.9880805659094,
+   "text": "Waking up in the campervan on the ferry :)",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/6be0e01d-8ad7-49c7-8cb1-0fc9c802cf6a_BB3CFB89-EBAB-4532-8F48-6D7A2A91C378.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29322517,
+   "date": "2020-10-23T08:58:38.793515+00:00",
+   "name": "Somewhere in the world",
+   "place": "Somewhere in the world",
+   "country": "",
+   "cc": "",
+   "lat": 38.51180586911901,
+   "lon": 20.673072158479453,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/eb30945d-5d34-4e3d-b5d7-3a24ff0a27f1_0A6429B7-38E4-4F5A-AFA1-67ACB8ECA912.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8710074b-6123-4590-bf35-d68ea7352d0c_9E1B2517-C8F7-43AC-B08D-D6E8FC82725B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/af66ea12-15eb-4b62-99fe-96577344669f_DD3240B7-F81F-4FB8-BF70-BCE851B97E10.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29322910,
+   "date": "2020-10-23T09:53:39.652856+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 38.26731852874893,
+   "lon": 21.11951864241775,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/d20d36b5-bca2-4ad5-b8a5-d863ee71439c_7D96F6DA-FC80-4AE6-AE5D-73646B8B56F0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/fa034d4a-e278-465d-ae20-c031b5cdb0ce_06B847E8-28A8-46E5-9F8D-EA5A2089C5FD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/6afe081d-4a18-48af-b79f-124bec1abc50_2468656F-2E29-4061-8975-D9145F49C62C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/15525f1b-2ecf-46f7-b99f-b360879569e5_DB345E91-5B4D-41DD-BAFD-FB1DC17594EA.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29324911,
+   "date": "2020-10-23T14:20:56.441833+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 38.09868267097426,
+   "lon": 21.341974469741512,
+   "text": "Safely in Greece (following mandatory covid tests for whole family including kids at the Greece entry point). Water is warm and crystal clear. Everyone has been in :) An exhausting trip getting here, but we’ve made it!\n\n(Final photo explanation: all three kids playing on the beach, Izumi and I watching from inside...this is a rare and beautiful thing ;))",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/f4f489fe-b50d-47c1-a1ce-230e9e9de37c_4D35A8AA-F79E-4AA6-98A7-8E52300E7EB8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/39e29a02-1dd7-4758-b082-c22b6869a620_FB91F82B-DB5B-40A3-BAA7-6E1600EC26A0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/9e1e5042-1a8b-402c-ada6-f28e9619ae13_CB93DD4C-FAF3-4FE7-8839-B1E2C6215DD7.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29359010,
+   "date": "2020-10-27T10:08:29.776898+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 38.03144067585072,
+   "lon": 21.363866604440222,
+   "text": "Our first meal out in Greece. Delicious pita for the whole family for a total of 10 euros, 2 euros a piece, and a super friendly chef into the bargain. Greece is pretty top so far.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/e9b7bd53-ca03-4755-9c97-65e49f6ca342_ACB9563F-C0B5-4001-BFE2-C9D69CA5157D.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29361264,
+   "date": "2020-10-27T15:35:57.032544+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 38.061134572844225,
+   "lon": 21.32799837525064,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/b0fa7c35-53b4-43d1-9faa-29a2e5d3f54d_5419245C-D1A3-4C8A-B6E1-912EFFBB1954.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29387649,
+   "date": "2020-10-31T15:15:51.845283+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.94568263937876,
+   "lon": 21.21432866681822,
+   "text": "After the sprint down to Greece (just ahead of France’s reconfinement), we are now moving verrry slowly. Another move, another beach. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/ad9c64f4-a447-46b5-8b8a-e4246a1a823e_A714FB7F-DD08-4D54-8914-03C2DBC1C996.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29403709,
+   "date": "2020-11-02T12:53:33.939564+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.890343856990185,
+   "lon": 21.141711250784137,
+   "text": "12 century Kyllini castle, built by Frankish crusaders. A very impressive castle with a few well-curated exhibits. Nice to see some medieval history...most of the rest will be much older.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/f6aca1a9-b927-4484-bcb4-923cfa49de5c_512062E1-D2E2-4E82-AEA9-3E611D104F3C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3b02adc0-4610-4fff-8996-0dd6cfdf5519_0D940747-3513-45DB-953D-384D0A4F01C9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/eeda6018-b3c0-4925-8a6b-b78ae3a2835f_B8F28D94-531C-4DBD-8371-231345749414.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29404120,
+   "date": "2020-11-02T15:00:00.798955+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.755063796223574,
+   "lon": 21.303564125469226,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/f55ac41c-9490-4be5-9a59-0b437944d9bb_28870796-ECBB-4BFE-A4BF-C92C7655F1AE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1e5bb44c-a8a2-45e2-bf64-3fcd1c6da7eb_F5D6EF5E-547E-45CE-98BB-19EB3792889A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/878a47da-8a0f-4597-960c-76612087ab2d_DE613AF5-0531-4F4D-B06E-DEC3DD0F6EE6.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29411003,
+   "date": "2020-11-03T16:07:35.737761+00:00",
+   "name": "Western Greece",
+   "place": "Western Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.64374551440533,
+   "lon": 21.698653912897626,
+   "text": "A beautiful green place inland in preparation for our visit to ancient Olympia tomorrow. Nuki made rock sculptures by the river.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/9b7da788-c7cb-40c3-857b-07c47a95ca4e_9923AA25-11DF-4A21-916B-754F29DEAAA7.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29431494,
+   "date": "2020-11-07T11:53:36.824691+00:00",
+   "name": "Lockdown...",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.353953382250936,
+   "lon": 21.692398145584413,
+   "text": "We got stuck in the sand! Thankfully we had friends around, and a massive German 4x4 truck pulled us out. He got momentarily stuck himself, but all good in the end. We are now settled in for the three weeks of national lockdown. Tons of other vans with kids here. Feels like a summer camp.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/430ad8ee-e845-488e-9441-f2a173131aa0_11690837-FDA2-4EB3-878C-2F1453DF0900.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7751c197-6b56-42c2-abd2-84a65455044a_5F013862-EC25-4053-9F8C-A22E02FFF820.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5ace6707-9f29-428a-8884-50928b8994a1_A7AE1276-E167-449E-A0B3-D79950343994.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2d490f91-aa45-4f0a-a9c8-72d1c1fe1969_43205ADA-BED6-4CBC-949C-3149A7D86AE1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e5d1d635-59bd-4cf3-8562-eb437339fdf6_383B8A0C-26F5-4833-B9E0-F8DA2A2C58F7.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29499997,
+   "date": "2020-11-10T14:45:56.585473+00:00",
+   "name": "Kalo Nero",
+   "place": "Kalo Nero",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.31615696714017,
+   "lon": 21.69302782321324,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/7328ed6e-5c47-43a3-998e-9b6aacd124f1_F6D27D5E-B3EA-4FA7-8377-B7E99B1CD02C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/fcd62b9a-af5a-44cb-ab59-b21d9b53594f_33A4FF33-53A7-4BCD-84CA-092DE8B9FA88.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f1723761-04fa-450e-ab39-0da78639929f_3D2FEA31-CF3E-480B-980F-E2BEBB9C7A49.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29552387,
+   "date": "2020-11-21T16:36:19.824762+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.36346154868825,
+   "lon": 21.688784461980948,
+   "text": "Still on the same beach for lockdown. It’s good, but will also be nice when we can move on again!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/4ca83568-4d9a-40f7-9472-5d5803700301_B31DD254-3F3D-4831-8D98-66BB6D1411C2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/fded915c-6188-44af-9e25-5d65f8d57d2a_D92E8D6E-AADE-40A0-A821-0C4E5D5CA462.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3bf388d0-2aaa-4156-a4d3-60a15b9817ce_2C0F3634-1BAD-4E65-AF3C-68BCD24000A8.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29582245,
+   "date": "2020-11-24T13:47:32.073721+00:00",
+   "name": "Gates of Arcadia",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.1843959591175,
+   "lon": 21.908478819457237,
+   "text": "We decided to move on from the beach where we’ve been locked down for 2+ weeks. The locals were getting frustrated (with some reason ) having so many vans around, so the police were visiting regularly to warn people about having chairs etc out, taking someone to the station almost daily. After another big food stock up, we decided to head inland to the ruins of ancient Messene. The road here led us literally through the Gates of Arcadia (photo with the tilted column). Good to be on the (self-isolating!) road again.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/8d19b9e0-7b4e-4302-b151-28fa1527ac50_80EBCE2B-EAC0-4952-B514-0796E414368C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7a1988e5-03f4-46d7-aaf1-1359769879b1_DAF0F0C6-11D2-497D-92DF-5A96D23539F1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/37bd77ea-2f9a-46f5-87a4-dd47f7aafac4_0F8FBF73-92D6-438A-BA32-E25654EB99D6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e22a7d77-7016-496e-9e6a-71474d303f65_89EEBF1F-A857-449C-8C09-E89F4D0B9B75.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29690587,
+   "date": "2020-11-29T07:38:24.659017+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.178957089073336,
+   "lon": 21.917579970054124,
+   "text": "A storm swept in today so we decided to move on. Kids needed something new as well! The site of ancient Messini was closed for lockdown, but we got some good views from the lovely little cemetery.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/4ce2c59f-6a67-4294-823d-abe1957ac148_6AF5F546-2D3B-46B0-A96D-8240DA095B66.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/39073486-07b0-4cb4-bdf6-e50f1482e2d5_31CD9EB5-DE6C-48E4-AE43-3C82A853F128.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29695124,
+   "date": "2020-11-29T20:37:04.005905+00:00",
+   "name": "Analipsi",
+   "place": "Analipsi",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.0052182811923,
+   "lon": 21.97094541689863,
+   "text": "The kids got to help a local farmer with the olive picking and were given a ride back to the campervan on the tractor sitting on top of all the sacks of olives.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/af0f951f-1410-4547-a098-80494e6374df_8241EA5E-6AF9-4D5E-B3ED-A25CC347240A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/41591a3c-a07c-4218-925e-f3633382471c_FA5D68F1-7BD7-4A2D-AC62-5332AAE6A941.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29708810,
+   "date": "2020-12-02T13:40:00.443284+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.04546656597816,
+   "lon": 22.113386375592285,
+   "text": "Kalamata market, followed by gyros and choose-your-filling donuts. Didn’t feel so much like lockdown today. Welcome respite!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/1bc0a9ef-fec0-418d-a228-9109863e11c6_3F711012-67AD-402A-879F-6C75EB727E2D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5bfdc2b4-d566-44b0-9f03-3034bdef1165_8D400B30-977D-433D-8E5B-4A147E67AB48.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/02163032-c897-4795-89d2-3d3417afdbc4_1E197DF3-2222-4D80-B651-2281E735B657.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29715072,
+   "date": "2020-12-03T18:52:31.256990+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.8427351473964,
+   "lon": 22.261185980933043,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/4671daee-b5a2-46b1-98f3-3da05d653929_53631AEA-7219-4BA5-8657-C242A6D8D1F4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/549072a4-b8d2-4d74-94ee-3e453cc47336_BEB21A78-AE05-4D78-8F95-45F9A2B07C7B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/99d12b10-0a91-4d30-9f3b-0a9deb7c69f9_D83986F1-7E33-4F0D-80F6-A307AD3400BB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/01434b4a-b0f2-4e23-a11a-498404dac5de_76085E8C-5E9E-4564-8C08-9C55781BC49E.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29721355,
+   "date": "2020-12-05T09:43:24.542189+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.6402918810952,
+   "lon": 22.382905204573852,
+   "text": "Baking Christmas cookies thanks to a friend’s oven and Manu’s rain cloud experiment.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/360652b6-c429-4c6c-b482-0dd3d2b8f698_B8CDFCD3-08E0-4243-B664-1C1A9495D98A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/88b3c7c0-cdc2-4876-a686-d97019e30030_4804E278-DA2F-448B-8FCB-F7B132DA15CB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3356feb8-d625-43fc-a2b7-b60b737e9211_94F25E72-F8BE-465E-9438-16E444624A3B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/50bd3eed-90f9-4499-93ab-96b74057ebe9_A176B658-7D37-41EF-8B27-6BDA52E3EA73.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f859b194-19e1-4dbf-b4cf-fd2fd4af4503_B058F91F-1927-4598-BEB5-04CBFCD86EDC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d8a0ac69-fcc2-4474-af73-e6e543490a89_5B96A0BB-5C69-4270-8B67-F14C41D0E661.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29796898,
+   "date": "2020-12-07T18:50:42.177669+00:00",
+   "name": "Kazu’s birthday",
+   "place": "Analipsi",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.005383137913235,
+   "lon": 21.971200609210804,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5044febe-c306-4023-87db-489d62759426_4161BEE4-55A2-4BA8-B06F-83EA094FA73C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/034ee30b-0b2d-4e1a-b46b-50cc21cbc31c_B27C4C8B-476B-489E-8DA5-2C3304CA4CAE.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29766767,
+   "date": "2020-12-14T13:02:24.601177+00:00",
+   "name": "Gialova",
+   "place": "Gialova",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.95719370116482,
+   "lon": 21.68248835556306,
+   "text": "Three explorers off on secret adventures.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/83a9d0d4-a1b2-4c7c-8be3-c3479c4ee1cb_8D4402F0-6A2E-4387-88E9-663E5C979FF4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f1629d0f-1d5a-47d9-8b14-dfc947be7fc4_8666BABC-CE47-49AE-AB6E-9C5AC203052E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a9391768-e01c-4917-b22d-e590c016096c_1EE2D447-8BB3-44A5-B846-BB0A1F88942B.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29786257,
+   "date": "2020-12-18T11:31:36.115995+00:00",
+   "name": "Nuki’s first fish",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.91687668945539,
+   "lon": 21.699489633109,
+   "text": "With the help of a sailing friend of mum and Axel, Natsuki caught his first (mini) fish! And we all enjoyed taking in the Christmas lights — a bit of Xmas spirit amid the lockdown.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5739c9b6-8cd2-4697-9136-b570b17eba58_4711C221-9D92-4746-BBC0-1663B81286AD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a14fb762-6f83-485e-9d2f-72d2dc16be6b_2AFE5DCB-7102-415D-8A94-D6FD5183E8B4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1c5aa6f7-461e-4ec7-b419-d6873d105de3_9C4F1370-9E6C-4668-9491-2D6EB7C09419.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/96eb6675-c597-4800-a235-fe9e108da4e5_859F261C-A334-4857-B1D4-DB5841C06380.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1b80f49d-247e-404e-96f7-6118890d6174_C7F02995-26C2-4356-85D6-303AC3B58AEF.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29793422,
+   "date": "2020-12-20T10:37:33.739163+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.967275556466376,
+   "lon": 21.661010233924564,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/6778fed7-2662-4af8-9a0f-36a7f7e6b838_E1786CD0-6857-4F4E-8CB7-84C2E1289C6C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/81f0bd1f-1cd2-4c57-9a4d-c7bb4cc46914_F1D6AF0E-BBF6-4AE5-814F-55D51454FCAB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e90f5c61-6059-4f12-aa3c-547a6e9a794c_BD0EC336-53C6-4EB9-8416-C8AEACB72D03.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f06cddae-f125-4b36-95d0-b951c84fa85b_8FA060BE-436D-4B2F-9154-6767C3C06EDB.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29799909,
+   "date": "2020-12-21T19:02:46.725688+00:00",
+   "name": "House for Christmas ",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.29511471097899,
+   "lon": 21.734180548819513,
+   "text": "Enjoying the house we’ve rented for a week over Christmas.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/ac4dec70-061d-49ab-bba5-55dbec3d5f98_54E5FF86-DE18-4F20-AD81-05B6D9A00E5E.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29852611,
+   "date": "2020-12-31T06:58:05.189153+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.88318182664478,
+   "lon": 22.234352008302942,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/acb0eeea-66bb-4e62-8b6a-6926ce4852b9_F04F8472-595C-4A2B-BD4C-5BA91C575FDB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0ff68aef-0907-4b3e-95bd-bae7e0d86e9e_42740313-106B-4FBB-8948-CA69F451D43B.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29905361,
+   "date": "2020-12-31T12:02:30.226080+00:00",
+   "name": "New Year’s with friends ",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.8854993284671,
+   "lon": 22.23301139524269,
+   "text": "With our friends Nina, François and their kids for New Year’s.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/cb0e06ed-4948-42cf-a043-9bd871eda78a_7C0127A8-76AC-42FA-8D19-C8C46D1A0F14.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7feafaf4-c3fa-4c88-bf9f-c5656db77cc6_920A52EF-3B18-48B7-A8F1-BD0B7F1A6C25.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/fb47cbd8-ebbf-4151-bf24-2687fc5d71e0_C835AA5D-A4D1-4137-90F2-D0B5D002C092.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d647b49d-3df9-48f7-9771-a0247bad4776_31376948-26A6-415A-BF24-DD51F368FC42.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/14c1ef31-01fa-4c23-9a01-bc1c0ebee7d9_E8BC62E5-137C-4995-BF58-640810919D9A.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29931946,
+   "date": "2021-01-10T15:27:57.819352+00:00",
+   "name": "Shipwreck ",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.788799229889094,
+   "lon": 22.581697614048036,
+   "text": "The shipwreck Dimitros from 1981! After running some Olympic track races, we pretended  to be shipwrecked and made popcorn on the small fire cooker we got for Xmas.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/d01e671d-81ce-4111-9690-c5008fc4e035_0CD38AD9-648B-43F1-B9DB-EEF80E009369.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0f6f43c7-aea1-4bec-9153-8884dee6f208_BB813940-598D-482B-AE3D-C82DA584090A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f762b14d-c3d5-4945-bf7a-7953c0d6a4ca_4194745D-B206-4891-8B36-AD4FA2D58DC8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/89cc4ba1-adf7-49b4-a92a-b582b08d0461_1A5C3D8A-EE03-4212-A599-A879C768007D.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29944362,
+   "date": "2021-01-15T04:51:57.342220+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.80050578511145,
+   "lon": 22.6191006363139,
+   "text": "We are at a lovely tiny port where the (closed) restaurant owner has said we are welcome to stay as long as we want. There’s a calm beach sandy beach and a hill to skateboard down. Good for a few days as we wait out some bad weather.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/a643096e-feac-4ee8-b6ce-0705741e9b12_75E27575-A8C7-4EA6-921A-14181652C054.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/19e57ff3-eec0-40fe-87e5-bd216c023982_5CFBD424-6430-4A14-8E94-9BA84898E519.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29965628,
+   "date": "2021-01-19T07:00:37.894281+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 36.880718655248586,
+   "lon": 22.58315581344149,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5acc44b2-df12-4934-9e2b-14a5e92e4180_69523F92-3F0A-4EB4-8D65-42D0B90D29E6.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29966375,
+   "date": "2021-01-19T11:05:26.806255+00:00",
+   "name": "Peloponnese - found snow!",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.45060713194879,
+   "lon": 22.324472760705792,
+   "text": "Aoife also liked eating the fresh snow.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/2d8e8be9-0f11-4f1c-b1b4-5c832599b334_A6A26218-3974-45CF-8A5B-16D47D437D4A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/6ef5fe2f-6c2a-4a8f-9d52-ba812274b96a_9021080F-A43C-4FA8-9C94-64903EBCE74A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/047d391a-6e58-4ebb-81d6-ac6045bf6fdc_81444E9F-A4D0-4E66-9910-A09D0E4BC54B.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29975657,
+   "date": "2021-01-20T00:06:20.914597+00:00",
+   "name": "Campground stop ",
+   "place": "Municipal Unit of Asini",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.532138309002896,
+   "lon": 22.890369517541906,
+   "text": "Stop for two nights at TRITONii campground to pick up some packages we had sent there (lots of new books) and to make the most of the electricity for our electric heater through two days of cold!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/ca830228-3439-4428-b948-a85e5e6860b9_8D90B59B-5350-4080-953E-6F9B0A5FF507.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29976437,
+   "date": "2021-01-21T15:54:32.498748+00:00",
+   "name": "Caves of Didima",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.469581272935564,
+   "lon": 23.167523686713302,
+   "text": "We arrived just before dusk at the caves of didima, a tunnel leading to a massive sinkhole containing two small 13th-century churches. Very mysterious (slightly creepy with the echo!) Kids loved it. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5418a032-0e4d-4c85-be61-2dc5cd774f4a_C0422E5D-15DB-487B-99BB-B9696F58A1B5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3b284f93-7364-4065-8f7b-18505be77f95_65647A9F-65E4-4BE1-8CFA-C02C3B14D904.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0f18ef61-beb3-4a26-ad72-8c5e6729f14c_BE076B5C-6A8A-4D5D-B2E4-FCD4F40BF7B5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/15bc19f5-cbe4-4034-ba7e-4bbe84a0d9b6_54486510-C314-4AA4-821F-1C0AC3A502D2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4eb5e267-e2ea-41b7-8453-a9a3a1205339_A6C8AFFA-AF41-45B0-9713-8F0EC5AE15CD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/13a9fc8d-628e-401e-be21-8f4c2c84d64b_4E026B85-3287-42FD-B6DD-6409B797DE26.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8d5fe63a-decc-4932-a3e5-04a117bbb132_83AC8A43-FCB8-44C4-85DD-E7670B6B7011.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7793c46f-21b5-4c72-ae52-c8df59faf8f0_C30B8695-0A86-4DFA-9826-81787ABB4D41.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29989028,
+   "date": "2021-01-24T10:08:02.139703+00:00",
+   "name": "A ruined hotel",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.44789306228256,
+   "lon": 23.125238936630428,
+   "text": "A ruined nudist hotel from the 70s. Not quite the Acropolis, but still fun to explore! ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/fa2bad2e-e0a3-412a-af1f-3c64aa9ecc49_45B049EB-3ABF-4B54-ABF2-37E4CBABF196.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/dae00d97-2310-451d-8874-7231dbf12eb6_25F81BC2-FA6A-42C6-94DC-48100212D566.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 29994958,
+   "date": "2021-01-25T10:39:43.567662+00:00",
+   "name": "Neolithic caves",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.41951654015284,
+   "lon": 23.134832307620915,
+   "text": "And a dramatic coastline walk!\n\nEven more dramatically a beautiful yacht washed onto the shore right next to our van. It’s mooring lines must have broken in the strong wind we’ve had. No owners onboard unfortunately, but a local fishing boat and a foreign dinghy turned up for an impressive rescue the next morning. They attached a rope to the bow and took a halyard to pull the boat onto its side while spinning its bow to the bay.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/28c0c3a6-0fcc-4b4b-818a-6701e6c751ed_A7ED23BE-02C1-4471-9B7C-87DB80491F2E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8d985062-37f6-4a9c-a42b-bc5919a263c3_A21D2328-4E33-44E4-87D6-7D5964360E6D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b669dec2-46fe-4b75-b447-083bcc5fb75d_C9C14AD0-E9E2-409C-8697-19135F2775C7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1aad38c7-09b0-4b79-9313-45dba077a9de_4F962639-73D3-44CF-A34E-9FF66FF045AE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ba7454c5-ed90-42fe-a89b-372e8e9993c2_C246F373-FD5E-4EB1-991F-FC30F5F5C8DD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/12dd3ca0-88f9-4a0f-a747-a15551ba6a3a_A78C0FD4-6B91-47EF-8A84-8F8DC153F3C9.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30003249,
+   "date": "2021-01-26T20:59:45.980512+00:00",
+   "name": "Municipal Unit of Kranidi",
+   "place": "Municipal Unit of Kranidi",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.3502790013509,
+   "lon": 23.11171700598741,
+   "text": "A beautiful spot where we saw seals fishing just 100m from our van. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/019b0d6f-20e6-4a2a-a8a1-5cbedaeade87_47BBEC6E-4B8E-4628-89FB-147D1BB1135E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/22171ca3-da22-4240-b229-ff5fb782dfc4_A8B53732-50DB-4231-A0D1-8194ADBE3562.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7fd55cec-b6c6-48e7-b3b6-cd91ba869b96_E9166A1D-5425-458C-B75A-C493486395F4.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30019116,
+   "date": "2021-01-30T06:19:23.990269+00:00",
+   "name": "Natural hot pool",
+   "place": "Attica",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.587220365267775,
+   "lon": 23.398519812694953,
+   "text": "A lovely little hot spring on the beach. Hard to find a slot to get in though as it’s popular with the locals too! But we had it to ourselves last night and this morning. If you look closely at the second picture, you can see Izumi and Nuki playing basketball.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/e5d6570e-8036-4cea-814a-89e568a5d055_560EF8A3-EC27-4B6C-83EF-FCCE8270D81E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/07565999-ae11-49f7-a5fb-ad031f2fd0c1_33A8F45F-860E-4AD8-883E-4108FC382123.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30026610,
+   "date": "2021-01-31T10:10:00.592742+00:00",
+   "name": "Volcano ",
+   "place": "Attica",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.61846573338437,
+   "lon": 23.33605083514943,
+   "text": "Today we climbed up to the crater of the volcano of Kameno Vouno, which erupted in around 300 BC. Amazing how much the rock still looks like lava over 2000 years later. Very dramatic scenery. At the very top is a cave made of what looks like two massive slabs of stone (see photo of Manu inside). Across the bay, we caught sight of Athens.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/30209063-8c88-4a29-803e-a132effebfd4_0ADECDAE-C752-4D13-A97A-41245939FD07.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/50ab6c66-dcca-42f7-9d7f-1a52bcd84a41_C2B80398-3285-4441-A403-52DD22E7B1A8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0b7e3c6e-9cd5-4b2e-b0f3-254207355003_7412E7D6-1BDC-4B77-8B6F-FDF83BE9169D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2519ca8b-c913-4f75-9379-9e56a5dc94b9_DAED45B2-D5A7-48EA-AC67-978BCFA3632A.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30040792,
+   "date": "2021-02-02T10:37:47.742321+00:00",
+   "name": "Peloponnese",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.63697712108369,
+   "lon": 23.157869374321482,
+   "text": "Gyros with friends and underwater ruins. We did swim on the ruins (fun but cold!!), but we lost the photos accidentally. This photo is with a friend’s drone.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/4f1d0719-1bd6-4f53-8f8a-fe2309206ede_26DB1FA5-B083-457D-B668-100ADC9D9939.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b97c16a8-f36f-4a52-87f4-a3369b86faa4_E03B113D-E790-4380-9BC0-7836A3906C5D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e41f0df0-7f7b-4338-9eac-70f77dc62782_3BF92B52-DB02-4C54-9E88-69827D3F8099.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/15840f38-2a44-49c4-a676-331b858068b4_A5945A7A-4F2F-4F08-897C-76EAE8A8173C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b9b665d3-44ee-446c-af83-c183de0bc79b_BBBDBE7D-F770-41A2-8514-616B2ED2C962.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/296e621e-1d83-4eb5-a9fd-6e14f31376d1_DE0DBFF4-1FCF-442E-9780-C3D185E2CABE.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30051764,
+   "date": "2021-02-04T20:05:19.464028+00:00",
+   "name": "Corinth",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.90715029499077,
+   "lon": 22.87859629093478,
+   "text": "A stop at Corinth to buy some warm clothes in preparation for our journey north. The site ancient Corinth was closed of course but we could see a bit from the outside.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/db1ea037-b7cc-49df-b91a-2ac0fe076860_68B9C60C-77BA-4C27-8C66-F274C96A1728.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/298fea87-d447-43bc-9137-c5ce4fb442b9_AB61B0AF-83B9-4E23-A519-30AF5B46B120.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30073961,
+   "date": "2021-02-08T10:44:04.159223+00:00",
+   "name": "Corinth canal",
+   "place": "Municipal Unit of Loutraki - Perachora",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.92692848940888,
+   "lon": 22.99468879544556,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/ef05d379-1b04-4a33-a501-ee860b69563a_A153EBD1-BB68-497E-8A9A-91DCBF55DC96.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30079075,
+   "date": "2021-02-08T12:09:05.999244+00:00",
+   "name": "Mycenae",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.73020042478789,
+   "lon": 22.75443117491556,
+   "text": "The site of Mycenae and Agamemnon’s tomb were closed, of course, but the view from the car park was impressive. We watched videos of the history of the site while looking onto ruins :) And there was one tomb we could walk around.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/3997e652-2473-4591-98ca-d2cbdeea5177_0F4A161E-5400-4098-9BBF-E9AF73BF61D3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b091e201-01b3-40f5-ba59-bde95714bbdf_79E9EA5B-9C86-4902-B5A0-5F15729EF0CE.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30079055,
+   "date": "2021-02-09T18:07:34.875477+00:00",
+   "name": "Nafplion",
+   "place": "Nafplion",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.569073949884014,
+   "lon": 22.801166001471724,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/53441946-2371-493f-a7d9-84622b0bccde_3C1385DF-9EAD-4E1E-B0C6-49DF61071D48.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/c2295d14-671d-4ae3-9bb9-53f68ec46293_CE876CB5-48AC-432F-AAF4-32189856142B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/dc9311e6-eafe-49ea-a9c8-3a7f22e55fc1_AE8302E6-0D77-4F5B-9DC6-9B13A22A4CCC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7a14135f-187b-4983-a767-eef896682911_60756654-A9BC-476C-B987-CAFECD39BFEE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/061e6150-7f03-44d6-be98-4f3fa82be6c9_0FF6D725-EC52-4FDB-8ECF-0A504B95BDEC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3d08a48f-435e-439f-8b14-e09e8cec3ed7_46BBC702-D4F9-4A70-9358-18BCA3526F72.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d9a26bb4-e6bc-4ac4-b5b5-b38a45265c3b_9B86CB19-CB39-4F16-8929-5B70F342C6CD.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30103428,
+   "date": "2021-02-13T20:34:28.273426+00:00",
+   "name": "House break",
+   "place": "Peloponnese",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 37.524554102018506,
+   "lon": 22.731363189493514,
+   "text": "We are sitting out a cold spell for a week in a beautiful traditional house from 1786 with a direct view out to the ocean. A great chance to give everyone a good scrub and haircut and enjoy a real oven. Manu has been busy squeezing oranges from the garden for juice.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/0ab1dc24-b6cc-4ce4-9707-62b30b152b14_66776D8F-E6A9-4FA1-83B5-E33C58BE6566.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/07b090b4-91a4-425f-8ca1-da1e6e9e30fb_8871DBDA-97A6-462D-811F-7FB7A3A59569.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/999d2227-c8bf-4177-8ad1-5c2ee1c9833d_369F502F-A661-4508-B720-8C83511A7324.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/93224762-bac1-4357-969f-b28e796723ba_A4617B5F-5623-4A8C-AAFC-0C6BD6160BF6.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30165621,
+   "date": "2021-02-23T12:16:43.591596+00:00",
+   "name": "Livadeia ",
+   "place": "Central Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 38.43668572846569,
+   "lon": 22.87426418932905,
+   "text": "On our way to Turkey, with a few stops along the way! ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/c8c032cd-0d4b-4841-b696-2a6db0af8ae8_CA2EA019-CB4D-4FEB-BAAE-75CE9E75E4B5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/dd5f42a6-22e6-4c31-a241-7fe5e0fa16e7_4B8CEEBF-D059-41CE-82D9-0452EB6011B5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1d60e086-a049-46cb-b2f2-c34b1993f4b2_B290553E-7C10-450A-8AB5-987C9A3B86C9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5c027986-2a63-4e80-b4b4-dad1f5158748_CBBA0F7C-EBF3-4A7A-A543-8197DAC6DA96.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/30262e88-afa7-4ee5-ab43-666f9da26ad7_A3DF3889-32D9-4FC4-B1E7-FCF497FCBFC8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b9088ae0-0706-4e28-9f95-e9b8e8d7300e_54042AAD-C494-4439-8886-361A9110A1DA.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/222fc805-7838-42b0-9732-5f2607238f26_19A8D04D-C94D-40E4-AAC6-A775298A66EF.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30172572,
+   "date": "2021-02-24T11:46:31.929160+00:00",
+   "name": "Hot river stop",
+   "place": "Central Greece",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 38.79676239698743,
+   "lon": 22.53421726621189,
+   "text": "The hot water was great fun for the kids. Izumi patched holes in the kids’ bike wheels. \n\nBut it’s been a difficult time too as we say goodbye, unexpectedly, to our beautiful, joyful dog, Aoife. She was hit on the road. It’s been very special having her with us for the last two years. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/8a3125a0-2da4-4e91-bf11-79e4e701a08b_EE7162FA-5E49-44C0-BF06-2B1F3FBF788A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/82a11669-d12b-445b-8ff4-a24e111b24f7_C44218B5-7C1D-4C6B-A992-83D277236B53.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7066d9fc-3cb9-4281-80f8-7bbc5f2c8241_AA236D45-320D-4500-B1A2-909458B26707.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30187891,
+   "date": "2021-02-26T13:47:37.718659+00:00",
+   "name": "Neos Panteleimonas",
+   "place": "Neos Panteleimonas",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 40.02748708727101,
+   "lon": 22.588290530147273,
+   "text": "Kazu and Manu decided to bury their crocs as pirate treasure...and then forgot where they buried it. (Learned a valuable lesson in why pirates made maps ;)) An hour later and we’re still looking...",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5ac07d16-5676-43fe-b99c-614ffefd6528_CAFF509E-221D-46C3-BB2C-43B774BDE632.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/9e3c2430-9fc4-478e-9404-008f7644607b_0408DE1A-5226-4C5A-BB0A-B05297387F4F.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30212922,
+   "date": "2021-03-01T15:13:27.623935+00:00",
+   "name": "Nea Kerdylia",
+   "place": "Nea Kerdylia",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 40.78066343830012,
+   "lon": 23.82514651161628,
+   "text": "",
+   "media": []
+  },
+  {
+   "id": 30222912,
+   "date": "2021-03-03T03:56:46.517703+00:00",
+   "name": "Overnight stop before Turkish border",
+   "place": "East Macedonia and Thrace",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 40.90109413404824,
+   "lon": 26.172250146991594,
+   "text": "",
+   "media": []
+  },
+  {
+   "id": 30223892,
+   "date": "2021-03-03T07:32:14.070048+00:00",
+   "name": "East Macedonia and Thrace",
+   "place": "East Macedonia and Thrace",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 40.9490837004111,
+   "lon": 26.225003684096922,
+   "text": "",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/3c8a47db-285e-475a-a620-c1c3739cd610_99E74257-AC1F-4055-B7F7-591046CEE868.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30226030,
+   "date": "2021-03-03T16:17:59.978471+00:00",
+   "name": "East Macedonia and Thrace",
+   "place": "East Macedonia and Thrace",
+   "country": "Greece",
+   "cc": "GR",
+   "lat": 41.50071952835046,
+   "lon": 26.536595439110783,
+   "text": "",
+   "media": []
+  },
+  {
+   "id": 30231230,
+   "date": "2021-03-04T17:08:27.289325+00:00",
+   "name": "Plovdiv",
+   "place": "Plovdiv",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.10982826928137,
+   "lon": 24.710891264982365,
+   "text": "What a crazy 48 hours. After trying to get into Turkey without PCR tests (quarantine in its place), we ended up getting the tests and trying again this morning...only to find that Manu and Kazu’s passports expired last month! Izumi and I feel...sheepish.\n\nGetting new passports in Greece was going to be very complicated and involve returning to Athens. We also didn’t want to let the PCR tests go to waste (won’t be easy to convince the kids to have nose prods again). Instead we tried the Bulgarian border. A kind customs agent let us in even with the expired passports. (Thanks, EU.) So we are in Bulgaria until we can get the passports sorted. Looking forward to some skiing.\n\n",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/e8900af3-6e06-43f7-b33e-1236e11f01f0_06959528-2C02-42A9-964C-BA1EB5B7BD30.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30235001,
+   "date": "2021-03-05T10:00:06.776899+00:00",
+   "name": "Plovdiv ",
+   "place": "Plovdiv",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.148301170036426,
+   "lon": 24.75023046173767,
+   "text": "After all those adventures, we decided to treat ourselves to a night in a hotel in the heart of medieval Plovdiv. So far, we are completely taken by how warm and generous the Bulgarians are. They’re delighted by the kids especially. Now off the explore!\n",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/16c9b8cc-6991-4e5e-92ad-a11486e2780a_392C60B5-F195-4395-ABFB-9197CD36202D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a117581b-fd0b-4143-b3db-e3d87a0bc249_D2C26C72-8636-4374-89AA-FD0433A3B6A9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/64b0d1ed-a145-4481-b5b0-afffd67ee614_C866349B-AA74-4801-B087-FF68E0F1DA2C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a333650e-bf39-4231-9bc3-77868f87d444_EC3ACFC5-19E2-448A-AE2D-82D0F082A34D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a12730f2-f3f6-4977-aff7-b2c5cb48e063_5BADA7D6-6068-4DDF-B9A4-8D7AE8691F36.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3f475a68-91a3-44ae-be48-373ce41cd2fa_FCA424BE-9F57-4B7E-8C2F-AB27B1C84D64.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e2b9bd55-1ddc-4cd1-a31c-1a5b34d0fde4_285BBBCE-F93E-4657-8573-321AC10FD4D1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ed4cf0f5-652a-46d6-b500-f41fbaadadd1_35205C58-97BD-429F-BCC9-0E3B90E44AC6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5c25505e-e031-4953-8f10-ab294e3d4ca3_B859AE00-D1B1-4CDD-B488-FFD032F8075A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a3386e5f-8044-47a8-9d5d-21df7d643517_46CC6DC1-3C68-4B24-A3D9-F3D51A64FF17.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b5e1a225-921a-44d9-bc7d-3a83bbc90cb5_132D6BB2-AF4A-4A6F-B15D-821CC2D113D6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/c3b2d0b7-c8d8-4205-aaad-e852fd56003c_12A871B5-7847-474A-8DB0-02AD36CE1BDF.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30266404,
+   "date": "2021-03-07T14:18:00+00:00",
+   "name": "Manu’s bday and snowy hot pools",
+   "place": "Pazardzhik",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.03121208007028,
+   "lon": 23.966916256164975,
+   "text": "Velingrad thermal pools campground with saunas and steam room for us and a big playroom for the kids. And happy to have Kiwi-Dutch company for Manu’s 7th birthday!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/509d880d-3eef-467e-bffc-91ccef66a660_7685B473-4D5E-4C59-AF5F-990DD283235D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d64b6ffa-9998-48fd-800e-f5efacf77388_11B81C76-9272-4954-AC89-9800A17F6207.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/91e19448-2b22-4a3c-90e5-ff2cca18796e_77A37A80-4B4B-46F9-9994-9202844C39C8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/990718cc-d1ac-48ba-bbb1-ce712fb4c365_E6422160-EB33-49C2-884B-EB23CA9784BB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4c1371bc-5afd-4bc2-a6cf-5e0a8d5b8ad2_F43BB2A0-B403-479C-BDB5-7AE606284F4C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/bc878e0b-f6ed-40bf-a3f6-3a96a11c22ba_2FE911D1-B43E-4FC8-BE8D-F96C7335D290.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ea686631-4b42-4326-9c36-1734dc370d76_D88B409E-75E0-458A-8881-D8EC79DFD792.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30276873,
+   "date": "2021-03-12T17:20:42.019216+00:00",
+   "name": "Snow at Bansko",
+   "place": "Blagoevgrad",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 41.78333140530578,
+   "lon": 23.446235808854,
+   "text": "After five days at the thermal pools campground, we’ve moved to the mountains at Bansko. Absolutely gorgeous parking spot in the mountains right at the ski slope. Just hope our heating functions well enough for the nights!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/6820c5c4-d40b-431a-80fb-47eef2fdd3be_AC1063EF-DFA9-462F-B8AA-5C0CFEA9BAB3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e391a7b5-945b-4923-ab4d-4888b11870ef_CC6F012C-95EF-4B13-92FD-220A6CBEABD0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ab1bbb67-e702-41e1-8898-232528e94f81_7BE4C141-7A73-4EFC-B682-CBEBA9C760FB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2eef7a6b-a4d1-472e-923b-0955037aad00_45B1EF37-D3C3-4C52-B5AF-879505F1EAEE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/aa5042f3-e160-4795-b338-accb22c32e99_97681B28-A32D-4482-90A1-F5B20CD268E4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3aeb06bc-7ba5-4d06-b5a1-46cacd229cc4_6B2B4D15-1320-4941-A4DD-26071D645B1C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8e31760e-a926-47ce-be76-7b528ea7b650_65640F46-10C5-4CC6-AAB8-D6A3B6498886.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/03541f54-bf4e-40b5-837c-ef3d00702f14_0F778593-33E0-48A7-8CBF-E810D5294785.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/15ca88be-8501-4003-ac53-81600608162d_02E6FEE1-701E-4FB5-BD45-FBED009B2DB9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/72bc95c3-cee5-4757-a071-92f51dad903f_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/3804445/poster-4ec1ab06-ca16-49f7-9c5b-75a82bfcd974_3EDA13F7-5A46-4063-AF73-7B4EEF4F40F2.jpg"
+    }
+   ]
+  },
+  {
+   "id": 30283341,
+   "date": "2021-03-13T20:15:12.304220+00:00",
+   "name": "Bansko",
+   "place": "Bansko",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 41.826171106017604,
+   "lon": 23.481411265393305,
+   "text": "Some pretty average ski village restaurant food, but fun to see live music after so many months (a year?) without. Skiing tomorrow !",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5371e224-e99f-4c82-afbe-be3e265e00e6_D42ABDB5-F0FA-4B71-A106-4882B780EFA4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/33234d72-7b04-4835-8157-28754f3d2262_8999B599-FB18-46BB-8C01-B05B94355C19.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/22aa370f-440a-46fb-81ee-67ca67d60436_472CAF73-DF69-4500-A096-122C4AFE499C.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30290628,
+   "date": "2021-03-14T14:41:13.317319+00:00",
+   "name": "Skiing!",
+   "place": "Blagoevgrad",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 41.80907500543839,
+   "lon": 23.464579431654368,
+   "text": "A great day skiing at Bansko! Izumi and I were SO impressed with how all three boys did. Kazu was off flying down the practice slopes with Emma running behind (without skis). And Manu and Nuki managed a 7 km blue slope on their first day ever of skiing. We are leaving for a week in Sofia because there’s a week of rain coming and then we’ll be back to ski more. Lovely slopes and a good bit cheaper than Western European prices.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/7722e438-2529-40a7-bc8c-5a329b5b7ba3_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/3804445/poster-204ab955-b314-4062-8277-510689424c31_99CDFDAF-9669-4A44-8CA7-2629EA350AAA.jpg"
+    },
+    {
+     "src": "media/polarsteps/3804445/1e3c7532-b174-480c-b27f-76b760c90cd3_4518E010-0828-4E5B-9833-43CFD78A524C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/06b5992a-d86c-4abf-b182-315be8465b74_CA34023E-77F1-43B9-8E38-44D351463909.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/df4ee369-adfb-4cd3-a1be-511cef57a6f6_4CB1DF5A-E448-434E-B815-4B1A3D7B6392.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3646cb41-2db9-4e62-b0b0-197efffbe5be_0A8AA972-BA50-485F-94E4-447E226AF333.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30306100,
+   "date": "2021-03-16T12:17:14.169001+00:00",
+   "name": "Sofia",
+   "place": "Sofia",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.68798184810625,
+   "lon": 23.311879478586086,
+   "text": "We’ve rented an apartment in Sofia for a week in the lead up to our passport meeting for the kids. A first stop for the kids...Bulgarian McDonald’s...turns out it’s pretty much the same as McDonald’s everywhere. Really fun to be in a city again, especially one where everything is open!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/f5c736e1-158a-4b85-a9e2-a3afaac0ec42_6069B5E3-295D-4AB2-AEAD-62DFD942AA0B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/80a0687a-877b-4e68-8427-e53254e661d6_A721B76F-3FBF-4DA2-9FC8-36A153C75D31.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/69cf1549-cfe3-4a6f-bd92-500f3c34ccde_5049CC61-C543-4D15-81F1-58F6C69728BD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/6ab88018-ea2e-4efd-a197-224105c4a2d3_0672CBC3-540E-49FC-89F9-4D6A20D38CA3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f61dea98-f3d8-4f1e-ab11-b9fdfcdfdde8_FE7A1703-C794-4C77-A464-14A92D6B9694.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30305975,
+   "date": "2021-03-17T14:03:33.160198+00:00",
+   "name": "Sofia- Muzeiko children’s science museum ",
+   "place": "Sofia",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.65893093942908,
+   "lon": 23.348571391593456,
+   "text": "Really fun, full day at the children’s science museum. Lucky we could be inside as it was snowing most of the day!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/aa22d13b-d68d-4cfa-91ab-5794bd5080ba_0BAE157D-582D-4826-AF0E-0224563CF2D2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5e1936ec-9d84-4b48-9460-3e7a526f7a4a_4F6F29FF-4FC2-408C-85E5-236F8A9F1E1B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/883b534b-9544-40f9-81a0-92546cbc5b33_EB998988-D854-4CFE-9936-890E5DA59815.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/48488a3e-9e56-4a0e-af83-d2ac273376fd_7E318A51-B20C-4B14-BA72-31533C5A9B5B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2ba48697-382c-4a8b-8a23-730c593dd765_D4CEC3A6-3E04-49C0-A99E-13CDD24037F8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/6070c228-a2d5-4914-ae9a-061b814e21f1_C283CF8D-B817-4541-9DFE-8EA876080296.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5ba93f07-7b55-421e-ba1c-bf5809c4bb55_A0DCB498-E4FF-48C2-8B34-DBA78D96C3C0.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30317096,
+   "date": "2021-03-19T07:58:35.898824+00:00",
+   "name": "Museum of Illusions ",
+   "place": "Sofia",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.69744036539335,
+   "lon": 23.321000653082013,
+   "text": "And a restaurant ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/71cfab02-3536-4e39-b4cd-adb1e383b843_95E47552-80AF-47BE-836B-9BD0D08373B6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/9acfc535-eb23-4c33-af40-fbbf2cac2ad2_5188682E-3A64-4563-A6CF-0AB417DD4B6A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/cf6e3fab-e1ca-420e-91b4-cfde6b569d3c_9C5EE7FA-C95B-4068-B623-EBAE91FBC3CB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/03859dd7-024a-4a2c-95f9-628363df6df4_979B079F-071F-46D3-B043-3089A7A001FD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/600b755c-63a5-49c1-96d4-f97b4485e325_0F27A1B6-947D-42BC-B761-55C12EDBED55.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/45372cb3-acf4-4ef2-9092-d622dd0a27e2_00A68479-5D35-4640-8DA3-EE2DC3F0C149.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/774872e8-2113-40e6-b10c-3191f491660e_1B658EFF-BA50-4196-AB98-D27775F7A831.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/56387561-cb39-49ac-a148-557e52faae8c_2B7DA8A6-103E-4F6C-896D-1A29AFED60E1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/973f4142-3e4a-48e3-8080-e146d96b9ed3_643EEB33-7543-4B2D-87C9-C7222B3022FD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1019f671-37cb-417d-a590-3d012fa71bd1_9D9DC726-0DE3-41FF-AABC-FF3A2E957BC8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/53b9c84b-b9e9-4341-99f8-a9da26dfcc7c_97F98804-7AF2-45E8-8500-B9315FB2CA9B.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30321057,
+   "date": "2021-03-20T09:29:56.256056+00:00",
+   "name": "Sofia",
+   "place": "Sofia",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.69649654077353,
+   "lon": 23.331194446294354,
+   "text": "Two museums in one day! The kids almost managed :)",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/b6ffd990-5650-4040-818b-7fb4cb355b0f_B311ED2D-5FBE-47EB-A942-E76FEB17873B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/c087ad94-47a9-456c-9ff0-3c31f6896727_B4C7ABF6-40DF-4C87-BCF8-FE6D23BEAF60.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2902c99f-f555-4b48-af6d-0e875243d0fb_E3CC7FC1-6F8C-413B-BD56-997FC97A7B5C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/c36a6e7a-d9bb-4f27-8876-ec9a6a9bc0b1_B6DFD568-E488-496C-8ECF-243DACEA04A5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b3d2aa8d-e9ec-4175-936d-06f178127fe5_5E18A0F5-6BE1-41FD-B0B5-5FDC4569BFDF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ebc5f7ad-9caa-4532-9ba8-2a4e112c76a1_BC13DFBC-B3B1-4E04-AE76-5995DF24888B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d97f3ba0-4aca-45dc-b3e1-d735eabe82fc_AFC6F6BC-AEC0-4F0E-BA81-02109C111B30.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30351926,
+   "date": "2021-03-23T17:33:34.106724+00:00",
+   "name": "Hot springs",
+   "place": "Blagoevgrad",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 41.457627042738466,
+   "lon": 23.262466941302545,
+   "text": "We left Sofia just as a new lockdown started. It felt good to be back in the van even if it was covered in snow when we returned. To sit out a cold spell, we headed south to these amazing hot (some 70 Celsius) very near the ancient city of Hercalea. \n\nWe also tried to cook eggs in the water. It kind of worked :)",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/f26c432d-7bcf-4c69-ae51-961e7ed5dc60_187ACFE3-07C2-4237-B751-4451D5CF0FE5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2c9e7780-7e59-449b-89bc-99ff7f31845d_9CA17A78-AD48-4C0E-B36D-77F794CC7DDF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ac278bc7-b5b1-4c62-99f1-edd77a0be422_56B26CA1-CE0B-4B4F-96D3-E20F75C19F8B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/bda6dd10-9b18-40e7-9151-312af0d48a0c_DC3CC76C-5566-45D2-AA4E-7C9869BBF525.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2a24b2ca-31c5-4aef-ae4a-696deccd1c17_F4F200D3-8822-45E4-A5A7-5005935E5531.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2ddce3eb-3111-4d34-8435-0d81028550c4_1933A99B-9DCE-47C8-9827-4B5FB7A13716.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1b4488f7-d371-4dca-b008-a0e19a3bd087_A256BBD6-C110-4BB9-AA3B-F6602D9670B7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b3463aa1-66a8-4e87-a1a1-15a1ba1d80cb_E0BA25FE-F7F3-4267-9169-6A6BB53F7439.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4218db55-53ad-464a-9793-284de6cd6b9f_C0D9CFF7-7835-4B92-95CC-8782D16B207E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e95e0812-601e-40ad-ae83-bb6340f2162e_A1C3C06E-D603-483F-996E-35AE7F7CA3F1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1614130f-646e-471a-a28c-75e9b7462102_60E89331-C908-471F-ADB0-D163CB96650F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/aef7ed3c-065d-477e-b850-64d347a89f19_2E0BC296-6018-4940-AA1B-D4787C94428F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b589404c-57ec-4e16-a85e-928140e52834_B607BE6A-3615-462E-80EB-7D511C14FAC5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3e768fa8-82d2-410a-9bdd-63e87b59bbd5_769D3EF8-5E72-4640-9F84-2C77AF5967D3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/c611e709-b289-40c7-9598-f9592430f860_0CDA3AE9-0F8E-4754-A0C5-F587DB135554.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30401181,
+   "date": "2021-03-29T14:29:18.357800+00:00",
+   "name": "Bansko",
+   "place": "Bansko",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 41.82572827213522,
+   "lon": 23.47716011347967,
+   "text": "Four more days of skiing at Bansko. The boys are making rapid progress. Manu, whose now on the red slopes, wants to live somewhere where he can ski every day :)",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/54cfe806-1dc8-462a-8145-d1ca46652276_F129ED95-D9D5-4A8F-AD3C-A3BEDDF35397.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/79853295-0b34-4d69-90f9-ccb6bae93b44_0BA22C5C-EBE6-4857-B443-2DBC32BB8F7F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a16e113d-b36e-47b3-8b11-72ac83ba3ff6_1F3C0B31-A49E-4CD4-8BAF-D504BC4EAEAE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d54cf451-4126-42f4-8158-2103215b8013_F9CC604E-EDA1-4E51-9451-40D43D8D9256.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7411ee94-2e43-46f2-95d5-7947b36d6e41_5577BB9F-69AD-4D23-8AA8-F39A5EA2E6F9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3410d3a9-1852-4725-b7ca-51c6d8dfbc83_BCD57E4B-FA79-41DF-AAD8-B2FEDCCD2159.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30401191,
+   "date": "2021-04-02T12:26:32.956556+00:00",
+   "name": "Kyustendil",
+   "place": "Kyustendil",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.14410462627353,
+   "lon": 23.362020683586312,
+   "text": "An escape to Rila Monastery for a few days as rain is coming, then back to the ski slopes. \n\nUpdate: turns out what was coming was snow ;) Easter egg hunting in the morning and igloo building in the afternoon.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/a8657c76-9745-4a24-b26d-4a81188fe891_00331B00-E7F1-4DB5-86BC-E89AA5BB9CBA.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/43ca14fc-0327-4b5c-ac61-fe9b08e704e3_4CA0A877-A156-4530-B37A-CCD6752955F8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/731cb481-7358-429c-928f-38952e2b7c68_D8F904F9-D0F7-44BA-BCE4-B079349943F7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/aab80493-a116-447e-adb3-fe5ad853339c_DBAFC8DD-1938-42B1-96D2-B950D0D44F6B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a3066583-d1a1-4371-9974-92d92907650c_76379EC0-64CD-4138-9B76-4A288B938CA4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4c147a50-8a42-4512-8db5-f1d85bb18612_2084F8AF-B277-44C5-A565-FE5969A529C4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/14eda2a4-98e0-4bfd-913d-5513a5e3f6c5_4CE5B26D-65A6-46B8-9AEC-7F035C30214F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0d5db710-62b2-4d46-bde0-c6b8fb8a6752_E320130E-A484-42ED-B5F6-B754FDF9D56B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0a35f02a-770d-46fd-aaad-3d99c4af170a_3FCC683D-C8D9-424A-A1DF-2332F4319DAA.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f3cdfc38-debd-4dbf-8942-902e13fb420c_4D170334-40D0-41DC-A2E3-B38E6D7FD218.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30452367,
+   "date": "2021-04-05T18:44:43.166131+00:00",
+   "name": "Pernik",
+   "place": "Pernik",
+   "country": "Bulgaria",
+   "cc": "BG",
+   "lat": 42.61352378315206,
+   "lon": 23.090045033121584,
+   "text": "A really fun three nights at the (not yet officially open) Shisharka campsite, a beautiful and fun eco project by a Bulgarian family. The boys had a chance to build a table from scratch and help lay some road stabilisers. They also loved the (not one but) three flying foxes/zip lines in the garden.\n\nFinally have the passports. Direction Albania.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/4872a6c1-df70-4ed7-89c3-1588498c8333_C35F7440-F5D3-42E3-8CE5-3EDCD9F65011.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7aa01619-20a0-4ab4-bccf-8e56fd82aab4_8BB82D93-81BB-4460-836E-400BEBE8DC73.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1d23b672-c582-4d9d-8235-26f7c3d6cc69_840BE59C-BC3B-4478-A06C-D951BACA338D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b4f89223-83ec-4adb-913b-950d95f05d0e_F488EEBF-4EA9-4A0A-A9FB-76D64F0DA600.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/dcca43cd-8f0b-4325-b381-d2b99a75cdb1_E645CA0E-2742-44FD-A27C-0A73C2CA9103.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f98e383c-0476-4de3-9315-e40876a9c11f_5845F598-2DDC-4EAC-9362-5FF77C80A8C4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4dd316b8-b301-43fc-b433-07e0b9c94764_280ED619-28A9-41BC-9FC3-753B4D570617.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/15769a84-c4b0-416b-89df-5e78bdd5f8fe_492F280A-01BA-4990-898E-6DB2C70FC317.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30475581,
+   "date": "2021-04-12T12:21:20.938447+00:00",
+   "name": "Lake Ohrid",
+   "place": "Ohrid Municipality",
+   "country": "Macedonia",
+   "cc": "MK",
+   "lat": 41.03012431732446,
+   "lon": 20.80552222715014,
+   "text": " Beautiful two-night stop in Macedonia ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/0bc0543e-de53-4685-922e-7d83886cad77_731CAC7E-D95D-4B28-AEE5-21C42BCB0C1B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3664156a-2f43-4fdf-8077-2e844dd7ce4a_D55F71F9-7EA7-400F-ADFB-49C24AB20A8A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/dc39ebce-9d77-4280-802e-fbd9ed8b739e_D73D9336-9A72-4FD8-9027-7EDE621FBF1A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/48552a69-2cb8-45e5-8669-d60d349eae85_CECA8B06-72AE-43FA-A983-775D5A4A9800.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/af6b48a4-5ca2-4396-ab29-dfa1ecc327cc_E9755635-F4FB-4399-9B35-2851D2023C8F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/c002c2d6-58c3-4f42-ad2f-8c01974c822e_4D3D7424-9C66-45A8-99E0-353AB49B9735.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ef238139-2b74-417b-be84-c647eb720ed8_3D10CF73-6D12-464F-A075-5D61334A8CEF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/195d9aa9-2579-4cca-b2ee-b1f440ea7217_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/3804445/poster-271a0814-c8c9-4822-a6f7-7fcbea83b8eb_E110D665-5077-45CA-A296-173F3E0D1DF5.jpg"
+    },
+    {
+     "src": "media/polarsteps/3804445/1db7c057-f72d-4a2f-aec0-e8cda39eaaf1_A752E952-46C5-4E87-8800-370CAC6B68CC.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30482141,
+   "date": "2021-04-13T19:00:15.836569+00:00",
+   "name": "Korçë",
+   "place": "Korçë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.630122203171794,
+   "lon": 20.78348307944828,
+   "text": "Welcome to Albania :) ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/0783b08d-5040-4007-bab4-4ff3adf3d6b8_93743084-E340-467C-B124-2046EC2010E6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8287bdbc-bd5d-44e3-99ac-a1153a47bfd3_44AE3AA6-12F2-4C2D-9D16-0B0AC600CF35.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/fa6b167c-1061-4595-a5d2-3267b5c216dd_6FBBC338-AF1C-40E9-B289-01A50C5AA42B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/c21fefed-7abf-495c-aee5-c81cfdd40f43_6580039A-9B85-4084-BEF7-AD09C55A677A.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30487457,
+   "date": "2021-04-14T12:32:57.333677+00:00",
+   "name": "Kolonjë",
+   "place": "Kolonjë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.44332645918092,
+   "lon": 20.669654692349,
+   "text": "A pretty stop for coffee and a walk. The restaurant owner was very helpful and friendly, as we’ve found the people here to be so far. Foreign vans are clearly rare enough that we draw a lot of attention. Lots of waving, friendly car horns, and staring :)",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/b496333c-1541-4325-9d15-fb3fe5e337eb_0E964C17-A044-44A7-8C57-FE50951488DA.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/dd0222c8-75e4-4049-b23a-a151fd3c8107_CC4B1807-DD5C-4816-807B-4F9AC0B31478.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/9b82ba12-15b4-43a4-bf13-8af0b815d1fe_1E1F3E09-9708-4005-991F-56B93B6B9ADC.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/089a297e-ce65-469e-84c1-cb65a8fdc830_7633D267-5413-4745-8920-E42E4A224F96.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30493743,
+   "date": "2021-04-15T17:15:22.723771+00:00",
+   "name": "Kolonjë",
+   "place": "Kolonjë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.214903637908336,
+   "lon": 20.64613178257774,
+   "text": "Campground and farm Sortira",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/9728c4ce-be9b-4fee-b077-22c277d2ecae_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/3804445/poster-586fdf2b-3002-4a5e-b7a7-3d1d0451d01a_D6914891-27CC-4B45-9FB6-9E1CAF357CDD.jpg"
+    },
+    {
+     "src": "media/polarsteps/3804445/339537a9-8168-41c2-b9b5-29b8d89fdfe5_60FAFB4F-ED53-4DCF-BA64-F12C7B9D9E26.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/18970bb0-ec82-464e-8261-b971b9dc3116_F653BCB7-23D9-4B44-BE1A-2E959D2254C3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2138625d-4c49-4894-8bc0-666102c39b0c_BD891113-9216-4508-85B0-27F18641E0EE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3e62174e-d070-4561-8da2-925565eb408d_D9B5E471-E7CB-4613-9276-C52C804B1E8F.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30509321,
+   "date": "2021-04-18T05:30:06.605103+00:00",
+   "name": "Përmet",
+   "place": "Përmet",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.243346168337915,
+   "lon": 20.430428325072647,
+   "text": "Swimming at a hot (or rather just warm enough to get in) pool.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/d2a9634b-ddbc-44ea-b8fe-82ae8621ae60_9046AC4B-5259-416D-A2D1-960FE167DFD9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1eb27133-cbee-48e7-ae93-a5350cd122dd_1146D03A-D92C-4F10-AFDF-D6888414E2B0.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/265b5dab-91ef-49c6-b9e8-347f6cf01b88_26817E15-6B46-47C9-A2A0-0234949872A4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/95379f43-7963-4d7e-bc7c-086440bef324_F4E03F8B-68D6-430C-B7A5-8E8E362CD7A4.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/70809751-b276-4f26-b87f-9d8c2fcbd5ce_C37F9D82-DBB5-44C2-A709-4284DDAF0D04.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0ab9609e-35e5-4cbc-97b5-1599252f3d79_522B9743-607B-4AF5-A7E9-9E0D31BBBCD1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2cfe26d2-607f-4e77-b821-e3fd3f3685d9_5D21AFE8-23FD-44B0-B060-C023760315B9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/9b6da026-1bd5-4b62-89b9-1f278410efac_5A3173A6-D930-4AF0-98F1-43F8A13BC5E7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/90bbc3d8-3fa8-4389-b425-321470e84c7a_41573B3E-C4BE-4F17-9F46-6F765A9C5F4B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d49962b5-1340-40b4-9739-b5bf3f6dea8c_AA45D99F-7901-4DAC-930A-7AAF65FB2786.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/96ccb2ba-8b78-4462-a096-42db4bf70c77_A0A09F1B-3E59-4DF3-9EAE-1430813731FA.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30518377,
+   "date": "2021-04-19T02:53:48.045127+00:00",
+   "name": "Këlcyrë",
+   "place": "Këlcyrë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.29297362244643,
+   "lon": 20.230667650909957,
+   "text": "A really beautiful, exhilarating rafting trip down the Vjosa river. I’m not sure how many places rafting operators would usually let a family with kids of our ages down those rapids. Some tight turns around rocks! But our guide was terrific. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/2ac55556-78b5-496e-bf2a-b70a4a5609b9_025B2417-0848-40CC-92D3-30D99EFB8E30.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/47ec171a-648b-4866-83b5-3a027e62932b_8538892D-FAA2-4227-98AD-A781760CE769.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0007f628-cef8-4e9d-875d-5a1ef99884ec_79BD84A7-8ECC-492F-BFAA-39921DE4F82A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/36354968-3463-4f13-9a70-18be670481dd_00550B44-8E5F-4BF7-83B7-A4D99FE86F54.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4d938b93-42c6-4ea6-a37b-cab79d4bde3f_0A5A715E-67E9-4B42-83E2-231A825B8346.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/01fb1aa0-e5f2-4841-950d-b5954b0f0a24_BF506F35-144B-4BBB-9281-546372C27D8F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ae0ee46a-ece7-4f57-b7f4-09b45930d33c_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/3804445/poster-a2e4f375-22e2-4091-ab74-3c78ff0d69d6_6ABB7C81-7195-4A49-B40B-0CDAFE09F08C.jpg"
+    },
+    {
+     "src": "media/polarsteps/3804445/43367eac-3432-4e93-80e8-7638423b0952_76178CB4-0EB8-4A79-BD6C-3210424FED22.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30524002,
+   "date": "2021-04-20T08:53:42.725902+00:00",
+   "name": "Finiq",
+   "place": "Finiq",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 39.91938684099413,
+   "lon": 20.185097476260598,
+   "text": "A visit to the Blue Eye spring with its crystal clear, blue water. Only Izumi braved the cold water!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/3a754a8c-cc6c-49da-965f-a571815e6415_98E6B1F5-29B2-4809-8E40-B281F7E8A25D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/54f9cb14-f795-4987-bf25-91b21f5e706b_C56D03D5-9968-4164-B73F-ED4E90ADDD71.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/90d63af6-8de9-4a3e-aefc-102aa1ccabaf_4580F070-AACB-4D3C-867A-0CA8E69998D9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/68579e73-bfcc-4792-82d8-5c665066c9a4_07EB2883-1348-4C2B-9822-AF55BE17B201.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/cb2568cd-bab6-4204-a842-b4c063f8d823_928BEB6D-16E2-4635-ABF2-64B681A190B1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4bb51892-b86b-49f2-b8fa-3d387e219b3e_71D73D8B-C11F-42B5-B1A7-886C06715CC7.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30536211,
+   "date": "2021-04-22T05:14:38.635716+00:00",
+   "name": "Sarandë",
+   "place": "Sarandë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 39.76721529575201,
+   "lon": 19.99323589023749,
+   "text": "The pictures are slightly deceptive here. It’s pretty but with sand that’s been imported to make the beaches picture perfect :) A highlight for the kids was finding a French traveling family with a 9 yo to play with.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/8d232540-fbe2-4009-bbd9-90cf43f17e5f_368B6CDA-9CF7-4F27-82D3-56AD53FF1D42.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4e932cf4-2788-4cb0-bedf-d11c6990f683_C822F29E-AE66-4FB4-BD9A-7280CC426453.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/808698a7-cde1-40a5-aebc-eb629b5e1865_26ACCF0A-FC26-4523-9BD2-C34728BFDC2B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/73b650c2-cd57-4a24-9685-f89483b8d13f_AC2574E3-91AC-4C30-802D-18F3CF6E188C.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30542277,
+   "date": "2021-04-22T10:47:25.136698+00:00",
+   "name": "Butrint ruins",
+   "place": "Konispol",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 39.74410185442243,
+   "lon": 20.018501823158168,
+   "text": "Fun exploration around ruins built and built upon from 600 BC to 1700 AD. It’s a huge site within a lush jungly area. Natsuki thought they were his favorite ruins ever. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/8cea5a21-34af-4949-a16a-c79513e22e65_831CC7AA-F52B-46CD-8DC3-C6FB8ABFA8C9.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/55adddce-4a92-41ce-a9b8-2c0aeb4acf0d_DB7F6799-5682-4DA1-9B03-30A3FD654CE6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/33b2f3ea-3ec8-4173-a600-fac57612f0f0_6948F9CA-7964-4162-A162-6543573E6FE7.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0547a3f9-66bf-479d-8da2-3faa7d596ea9_A004FB6E-4AF3-42D8-8221-F83929BFB80F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b6825998-3f9b-48a5-88c4-bbb4e0a64798_90EE28C7-2A55-4CD5-ABB4-2BD9B6FBD76F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/572834ed-3565-45c3-9e90-50ae36cdc0a2_630A340D-F560-424A-A8B1-CF3ECBB16B3F.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30571522,
+   "date": "2021-04-24T18:26:57.306089+00:00",
+   "name": "Vlorë",
+   "place": "Vlorë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.45390581839608,
+   "lon": 19.48324166511626,
+   "text": "Missing from the photos is the kids’ highlight, the Disney Club and it’s very cool indoor playground with zip lines, trampolines and pedal cars.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/618af962-6e0c-4997-b4ef-bb1baecb1424_19557D26-3A94-4765-B5A2-BFDF7FB6DAEB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/4395c400-06db-4492-b369-6881e3f0356d_3DDBC21A-659A-4188-A1B7-39C4FD6A51DD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b3aeb5c0-8c15-47ce-b639-20a2799d5861_78AA606D-AD49-4237-A038-AB45E662926F.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30571544,
+   "date": "2021-04-25T17:47:32.814911+00:00",
+   "name": "Vlorë",
+   "place": "Vlorë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.51486391345799,
+   "lon": 19.394746300384877,
+   "text": "Lots of fun on the sand dunes. Enjoying the good weather after a few (long) days of rain.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/5b39aec3-e8f8-436c-952a-1e9dfb3c0973_81E5FCEC-67CC-42A0-AB50-5A8E918E9F11.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d7a3ff85-8f2f-42be-9c4d-ac1acd491da9_8272DCE4-81B2-4D71-9214-E8C510D82992.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/cdfd1493-668a-44ae-aa22-b014cd2e1321_F9CABF14-31D6-41DD-9483-0C780657E22A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/bbb66661-ae7f-4788-ab55-b9612c2efe7b_4815D70E-DF74-4069-8B34-545B65AFAED1.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/05f7e334-a9ef-47fd-b1da-1f691ea2b876_87B9CC6F-445A-4B94-9C89-462E86DFD412.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30577355,
+   "date": "2021-04-27T13:11:15.578027+00:00",
+   "name": "Fier",
+   "place": "Fier",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.721392002216994,
+   "lon": 19.469675614661675,
+   "text": "Great ruins and museum at Apollonia (400 bc onward). So much of the site yet to be excavated - amazing to think what might still there. We ended up staying the night in the ruins because the security guards, with true Albanian friendliness, were worried about the noise at night in the parking lot (looks serene but apparently it’s a hangout at night), so they invited us into main area of the ruins. Spectacular to wander around at dusk alone.\n\n\n",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/46460134-3cbf-4850-bc5b-e99e51e92723_66149B8D-F196-4BE4-BE72-25A90817F66B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0221daf7-a896-4239-ae39-8f09100c6c95_382A735E-50B7-490F-92CD-2BCBD180EA9A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/22cf26ea-5835-4cc0-ad17-84a9d8033fcd_DC2B4B2D-CBCC-4080-963D-E46880F52DC5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b5e748de-b7cf-474e-9617-b4a2643f621e_59035188-9BF4-46D6-80F9-A158C72D0C13.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1fd1732b-0a16-4558-a50a-162db10f07d3_22A0C43E-91A2-44CF-B11A-D7D6282D5306.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/05f26a8f-9eed-4c45-ba4f-93f2e802bdc1_5BDE4616-5144-422F-92F2-02559A9168B2.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/857dcbfe-b57b-4f79-928b-f61281e88ff6_5B71D507-867C-4606-8871-9CFBC60AC70A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/3af63e58-2645-4b34-8b0d-519c048db6d8_5ABE2689-8DD9-4245-9411-44D3CAD2030E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d76acf08-c3bb-4cc5-86a6-ad21eaefdfd4_D885F359-E9F3-4703-B127-A5EF4E5BB20D.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/898839ae-e6ad-42c8-a2d5-0b0a95efe764_5B20AD06-A209-44D4-A4FA-CD3A5036897F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/2667f60e-eafd-4045-a7d0-d1c28701e0f0_07BD6257-6139-4CBE-9E40-EFFF3A5447C7.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30599644,
+   "date": "2021-04-28T09:20:22.153890+00:00",
+   "name": "Lushnje",
+   "place": "Lushnje",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 40.82546885815217,
+   "lon": 19.591979545218038,
+   "text": "A fun meet up for all of us with traveling English family Sarah, Simon and their kids at a restaurant/vineyard. Lots of running around for the kids and wine tasting for us.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/56bdf441-73a4-4173-b81f-2a18b0711163_72772104-B528-4D24-B94B-01DD94405839.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/bcea05ce-7ef9-425d-aa31-d43572ef2562_E2F19573-07FD-407C-AC80-8C2D2DC15E36.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/bbb34c39-f6c1-496b-87c5-5a3b2ff21ad4_05C83B4A-1202-4808-87DD-D8D91EA43C4D.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30599676,
+   "date": "2021-04-29T13:38:33.091885+00:00",
+   "name": "Lezhë",
+   "place": "Lezhë",
+   "country": "Albania",
+   "cc": "AL",
+   "lat": 41.899096775017725,
+   "lon": 19.67293023856724,
+   "text": "An excellent final night in Albania at an organic slow food restaurant where we ate in abundance delicious fresh produce from the farm. The boys fed the baby lambs, herded geese, rode the tractor train, and had a final play on some of Albania’s many many communist era bunkers. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/7385dffb-6bca-42d8-a68c-0752f3076bbd_D06A713A-1FC3-4D35-8EF0-497339752D6E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1efc2d87-b6fe-41ac-8003-daa7719ec525_1D16F47A-B062-4FFC-B3EA-B0A011747E93.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/21ec7646-37a8-4b4e-b176-bee3f80df7d2_9025A3BB-8477-4657-8962-A091A62A6EC5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d0b9b212-95fb-4c6a-bae8-714af29d5139_5027D5DE-BE85-4D57-94D6-DF4D2900E7AF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/b23641ea-c313-4ace-beb2-4d711b9cbee1_A25BFD9E-FEA4-48EA-992A-58D3FB748308.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/38dee5f8-e938-4e64-83ab-11a9098835f6_443DF620-3CB1-4355-B447-B685AAD93777.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a0b82a6c-e367-4db5-9710-5d513b187143_425E547B-C6A0-4966-8F68-C812CC6C849C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/882e861f-3915-4812-a459-02e6305bead9_0FB90CD7-1465-43D1-81F0-C8E631E40F99.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f30adb1f-8f39-4d43-b0db-9019cd54e516_9F78D846-6223-4896-9AEE-F966009C69DA.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5e46e0ce-9829-460d-8735-3d8d4778e32d_157D6DE5-FF2B-4D9B-A826-5071F2017047.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30605107,
+   "date": "2021-04-30T13:00:03.798658+00:00",
+   "name": "Ulcinj",
+   "place": "Ulcinj",
+   "country": "Montenegro",
+   "cc": "ME",
+   "lat": 42.01029853688334,
+   "lon": 19.285312381213597,
+   "text": "Quick stop at the playground (it was very hot), and restaurant nearby.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/e646b82a-ff09-402c-9323-73fd9b747dfa_2847CB58-C8AA-4D43-B31F-56F4DD5CB893.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1b1bb742-591a-42d0-b929-caa19acddade_C745C1DC-89CB-4A84-95B8-553638B56847.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7a9a716f-2701-4f57-a3f6-2374c7fd7c75_E8186B13-12CF-4444-804E-283CFFDB5F83.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/47a9c755-422e-478c-848b-2d2aec6e23f1_F19AAFE6-FC3D-4905-ADFB-1C06BF93587A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8d328846-1a47-4d53-8fdb-48411d45da87_1558E7D2-6E18-41B9-9DDC-901B2FDBC665.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30607469,
+   "date": "2021-05-01T14:14:02.115555+00:00",
+   "name": "Budva",
+   "place": "Budva",
+   "country": "Montenegro",
+   "cc": "ME",
+   "lat": 42.201090972129286,
+   "lon": 18.951157979539246,
+   "text": "First day, and a very hot one, followed by a rainy one today in Montenegro. Nice to see less rubbish on the beaches here than in Albania. A boat ride as well :)\n\n",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/a3ba41bb-ae70-4590-af9c-06dc565d37a7_72028C91-B32E-4431-BBF5-B38AFAB34D59.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/68e07b0b-0d36-4f16-ba83-399318f7fad5_C4177C27-C84D-483A-BC3C-B72E3AB9A937.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/76713829-9c2c-4f84-bb0b-8f21eb678846_8C5D94A0-77D0-4FB2-ACE7-F626BC5A26BB.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e7de59db-013f-4049-b7b5-275cf102a7c6_9BD75E2A-9885-4D37-9590-E44E115C175C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/08a5ce8a-ed23-424e-91aa-032f317890ae_C580B0F7-9A99-4754-8AB0-09C965696C86.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/320c68da-324f-4f38-9eac-cd48a9c01ec6_06DE0D1F-658A-4FC7-B6FB-99E4A09141F8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8d29d960-f020-43f2-b9da-bc5abc9ad2ec_AD477445-7711-4D2E-B535-87EF966E9882.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/dd35f46e-c193-47ae-93e6-c2d1ac6495b6_AE77DDF5-A55B-48D6-BC63-7C8D9A1C1BC6.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/0320349c-987c-4f1a-a52a-b64b136ba3b9_D5454390-BEBB-4926-AFAD-E43581E474CB.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30633964,
+   "date": "2021-05-04T05:23:18.150698+00:00",
+   "name": "Bar",
+   "place": "Bar",
+   "country": "Montenegro",
+   "cc": "ME",
+   "lat": 42.25204790280381,
+   "lon": 19.063089719551037,
+   "text": "Stunning views around Lake Skadar but very very narrow cliff roads. Luckily we met only three cars. ",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/49db1726-524d-4e0b-a3cf-8d7a6cadfba2_403768B1-8E94-4A85-B1A8-1825BE63B9DF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8489d8e0-8980-4c91-a50e-34f9f1492b59_F46AF30A-DD03-4188-8636-0E31650E3B3C.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/fc0a48e2-425a-4046-9822-24257fbbe193_BCEF0B39-17D0-456A-8037-0DF20CBC1D1F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/413a47d2-709a-4d57-8f9f-d29a84c3c55c_EF10BD30-690E-4255-B3BF-297ACF8D06D6.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30640847,
+   "date": "2021-05-04T17:21:44.160324+00:00",
+   "name": "Ostrog monastery",
+   "place": "Danilovgrad",
+   "country": "Montenegro",
+   "cc": "ME",
+   "lat": 42.67529380295673,
+   "lon": 19.027809534510578,
+   "text": "We arrived at the very end of the day as the last visitors in the old cave shrine (no photos allowed). Apparently in the day it’s packed, but we had it all to ourselves with a welcoming monk.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/e602d1bb-8dac-41b3-bdd1-138d714799f8_6185F53E-D12C-451E-9C8D-9AD0F937F5C3.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/5c920831-10ad-4550-93e4-8a8a65f82bbe_24238A72-CD65-4978-B5CF-4E7F23A578FF.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d3c24ea2-68ac-4a77-8b21-b88a1af9e82a_1762081E-E0DA-4C74-BFCE-789EF4E67B19.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30643991,
+   "date": "2021-05-05T17:10:43.942419+00:00",
+   "name": "Bosnia transit ",
+   "place": "Maglaj",
+   "country": "Bosnia and Herzegovina",
+   "cc": "BA",
+   "lat": 44.56514542184311,
+   "lon": 18.098534743457126,
+   "text": "The bridge between Montenegro and Bosnia :) and a dinner pause before onward to the Croatian border!",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/eb083336-16be-446b-b8a6-76ef431263ef_F20257FB-5619-43A1-AB36-D528D2AE4797.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f811d817-5f66-4540-a0ac-ce1a90c318cf_01C4B812-6BC5-415A-B5CC-E391458ECB3B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e8ff622d-c0ea-4b42-80f1-0c635465b438_1C9EF064-D9C7-43C3-8697-1B568C2B53D8.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30653685,
+   "date": "2021-05-06T19:24:01.422212+00:00",
+   "name": "Into Slovenia",
+   "place": "Brežice",
+   "country": "Slovenia",
+   "cc": "SI",
+   "lat": 45.89950587793857,
+   "lon": 15.592069906206959,
+   "text": "Enjoying the skate park and free campervan parking after a looong drive.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/12a3756f-1027-439b-a98b-817657fd19b8_F598FB59-8804-402A-9527-4D167898295E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/d9fe9807-3801-4824-a5b3-3f09018def8e_video",
+     "video": true,
+     "caption": "",
+     "poster": "media/polarsteps/3804445/poster-21fbe369-dd68-4907-a7d3-dfd90649c04b_D7AA8873-B275-4A3D-AB5E-2228AD950487.jpg"
+    }
+   ]
+  },
+  {
+   "id": 30678941,
+   "date": "2021-05-08T09:25:40.150405+00:00",
+   "name": "Kostanjevica na Krki",
+   "place": "Kostanjevica na Krki",
+   "country": "Slovenia",
+   "cc": "SI",
+   "lat": 45.84933894006115,
+   "lon": 15.418245720893344,
+   "text": "Manu, Kazu and Izumi visit the castle while Emma has some writing time and Natsuki is on a sleepover. Happiness all round in very pretty Slovenia.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/67274a7e-08cc-4c62-8962-9d225f6f20f6_0E577B4F-F83E-43C1-9524-963C91D75E77.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/ba476ad4-dcb9-4119-afbe-f637dbc7511e_8447DA55-A5C4-42D0-9D7D-388A9308EEB5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/a5298499-a4b1-4864-9f32-316d98af5e73_6E995B94-746C-4EA4-A198-262847368ADD.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8faaa282-ec30-4663-8ce9-ec750a75dc97_861C8F72-956F-4707-8D7F-2D56D03BFBD8.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1a45a579-22f2-4f00-b27c-78b9aa63a3d1_31CAAF1E-3797-42D8-98B8-344ABCC3F7A5.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e8d09ab6-8e3f-456f-a503-9b0d37a658bd_A9E97488-EAAA-4290-988B-C6CDA122C817.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/acf17274-2df0-4ea3-b948-d27e174e7c32_00E07D46-1D76-4BCB-BD25-C84984A8E637.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30690551,
+   "date": "2021-05-09T14:28:27.165025+00:00",
+   "name": "Ig",
+   "place": "Ig",
+   "country": "Slovenia",
+   "cc": "SI",
+   "lat": 45.930049997372365,
+   "lon": 14.5189207984624,
+   "text": "Another few nights in Slovenia parked outside our friends’ Nina and François’s place. They generously lent us their car for the day so we could visit the mountains and lake Bled more easily. It was gorgeous. We all especially loved the gorge, and the kids had fun at Dinopark after.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/dc32a827-3bbf-4ddb-af64-2cc9f5cb4000_E93D261B-70DB-4206-9962-1B6DE859A32B.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/e7148194-b300-452a-b1ba-82cce9bd8d2a_8A189A3E-0D73-43E3-A144-65FE7C2C2827.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/7531507e-222d-4b5e-8071-0ce792e4b05a_B48DE0C3-9119-44F7-B32C-48565E0C4561.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f6c5310e-1261-454a-8ccb-fcd554eb6a9f_5E3ACB2F-24D6-4CB0-AEC7-6AB7BD267B2A.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/1918c3f5-54db-4b32-bd74-8a678fc81099_B50EAE3F-7422-46BA-8862-2EB0E9F59604.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/17079111-204f-4043-a2d2-6862a6eaa3e0_B3F99EF3-163A-42A0-A203-23E9FB489571.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/213e6092-6e5c-43d4-8091-b98a9a1ea94d_5B0552AC-AEDE-4FAB-9CC9-A3C1F193B216.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/bd5b2229-de77-4307-b8bb-c32dd379b188_8481771F-6A53-4108-8210-809A0D2D7A7E.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/22d66adf-5603-4bd0-8e55-84c60a0f5ae2_B5891F63-1363-48DC-B27F-9E50D54B1D0F.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/8a9fda46-c7bf-4ad5-9573-8f6bd5abd319_FF757B8A-4B67-4BE3-B3EB-594FED0709FE.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/154dbfcd-c212-485a-a823-71901cd3b8a7_DB74C564-7277-4C1E-9737-32B8BDCE3E53.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/778e492e-9de6-481e-828a-7f756309d1cf_75484E90-9127-4167-B109-C52B22A07604.jpg",
+     "video": false,
+     "caption": ""
+    },
+    {
+     "src": "media/polarsteps/3804445/f8a15e03-d2a8-4de5-b6e1-6108035757a7_AEE7E995-5A04-45AF-9DB0-6D153A9C4E13.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": 30723236,
+   "date": "2021-05-12T17:42:22.062652+00:00",
+   "name": "Rubiera",
+   "place": "Rubiera",
+   "country": "Italy",
+   "cc": "IT",
+   "lat": 44.64120598469363,
+   "lon": 10.775694756843842,
+   "text": "One night stop in Italy while transiting. Kids enjoyed revisiting a place we’d already been.",
+   "media": []
+  },
+  {
+   "id": 30723225,
+   "date": "2021-05-13T19:50:04.542268+00:00",
+   "name": "Jausiers",
+   "place": "Jausiers",
+   "country": "France",
+   "cc": "FR",
+   "lat": 44.43358808996023,
+   "lon": 6.743176275657204,
+   "text": "En France :) with no officials at the border.",
+   "media": []
+  },
+  {
+   "id": 30744342,
+   "date": "2021-05-14T17:16:58.658517+00:00",
+   "name": "Le Val",
+   "place": "Le Val",
+   "country": "France",
+   "cc": "FR",
+   "lat": 43.437774755278454,
+   "lon": 6.070233693382966,
+   "text": "We are happily back in France for a while, so we will stop updating Polarsteps until our travels further afield start again. A final salute from the astronaut campervan crew.",
+   "media": [
+    {
+     "src": "media/polarsteps/3804445/3515113f-7866-441d-bf4d-584a5c2b3ae1_A8EBEEEA-95D6-4FEC-983E-27E5119EE069.jpg",
+     "video": false,
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}
