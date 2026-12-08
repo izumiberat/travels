@@ -306,10 +306,13 @@ def build_india():
 
     for a in albums:
         a["slug"] = slugify(a["title"])
+        stories = [p for p in posts if a in p["albums"]]
+        back = "".join(f'<p><a class="btn" href="../{p["slug"]}.html">← Read the story: {e(p["title"])}</a></p>' for p in stories)
         body = f"""<section class="wrap">
 <p class="crumbs"><a href="../">Nepal &amp; India 2009–2010</a> · <a href="./">Photo albums</a></p>
 <h1>{e(a['title'])}</h1>
 <p class="lead">{len(a['images'])} photos</p>
+{back}
 {gallery(a['images'], 2, a['title'])}
 </section>"""
         write(f"{base}/albums/{a['slug']}.html", page(f"{base}/albums/{a['slug']}.html", f"{a['title']} · Photo album", body, f"Photo album: {a['title']}", 2, thumb(a["images"][0])))
@@ -330,11 +333,8 @@ def build_india():
                 extra += yt(m.group(1), p["title"])
             elif "dailymotion" in v:
                 extra += f'<div class="video"><iframe src="{e(v)}" title="{e(p["title"])} video" loading="lazy" allowfullscreen></iframe></div>'
-        for a in p["albums"]:
-            show = a["images"][:9]
-            more = len(a["images"]) - len(show)
-            extra += f'<section class="album-peek" aria-label="{e(a["title"])}"><h2>{e(a["title"])}</h2>{gallery(show, 1, a["title"])}' + \
-                     (f'<p><a class="more" href="albums/{a["slug"]}.html">See all {len(a["images"])} photos →</a></p>' if more > 0 else "") + "</section>"
+        for a in p["albums"]:  # the whole album, right in the story (thumbnails load lazily)
+            extra += f'<section class="album-peek" aria-label="{e(a["title"])}"><h2>{e(a["title"])} <small>· {len(a["images"])} photos</small></h2>{gallery(a["images"], 1, a["title"])}</section>'
         nav = pn_nav(prev_p and (prev_p["slug"] + ".html", prev_p["title"]), next_p and (next_p["slug"] + ".html", next_p["title"]))
         body = f"""<article class="post wrap-narrow">
 <p class="crumbs"><a href="./">Nepal &amp; India 2009–2010</a> · {fdate(p['date'])}</p>
