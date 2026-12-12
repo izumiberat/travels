@@ -62,6 +62,8 @@ def fdate(d, short=False):
 
 def page(path, title, body, desc, depth=0, og=None, nav_here=None, map_lib=False):
     r = up(depth)
+    if path == "404.html":
+        r = "/"  # GitHub Pages serves this page at any missing path: links must not be relative
     canon = SITE + "/" + (path[:-10] if path.endswith("index.html") else path)
     og_tag = f'<meta property="og:image" content="{SITE}/{og}">' if og else ""
     maplib = f'<link rel="stylesheet" href="{r}assets/leaflet/leaflet.css"><script defer src="{r}assets/leaflet/leaflet.js"></script>' if map_lib else ""
@@ -78,7 +80,7 @@ def page(path, title, body, desc, depth=0, og=None, nav_here=None, map_lib=False
 <meta property="og:url" content="{canon}">
 {og_tag}
 <meta name="theme-color" content="#1f3b4d">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="{r}assets/site.css">
 {maplib}
 <script defer src="{r}assets/site.js"></script>
