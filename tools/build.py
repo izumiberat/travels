@@ -369,7 +369,7 @@ TRIP_INTROS = {
     3804445: "From home near Toulouse through the Alps and Italy, a lockdown winter on the beaches of the Peloponnese, then Bulgaria’s ski slopes and the Balkans.",
     4001494: "A summer criss-crossing France in the van.",
     4403360: "A short All Saints’ holiday trip to Spain.",
-    12350409: "Summer in Japan and Malaysia.",
+    12350409: "Summer 2024 in Japan and Malaysia, then Kenya and a summer camp in 2026.",
     22559906: "A week in Croatia and Bosnia and Herzegovina.",
 }
 TRIP_TITLES = {3804445: "Greece and the Balkans", 4001494: "France, summer 2021", 4403360: "Spain, All Saints’ 2021",
@@ -384,6 +384,10 @@ def build_trips():
     for n, f in enumerate(sorted(os.listdir(folder))):
         t = json.load(open(os.path.join(folder, f), encoding="utf-8"))
         tid = t["id"]
+        extra = os.path.join(ROOT, "data", "extra_steps", f"{tid}.json")
+        if os.path.exists(extra):  # stops added by hand (e.g. from a Google Photos album), same shape as Polarsteps steps
+            more = json.load(open(extra, encoding="utf-8"))
+            t["steps"] = sorted(t["steps"] + more, key=lambda s: s["date"])
         title = TRIP_TITLES.get(tid, t["name"])
         slug = f"trips/{slugify(title)}"
         color = ROUTE_COLORS[n % len(ROUTE_COLORS)]
