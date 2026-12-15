@@ -23,7 +23,7 @@
   "slug": "artigat",
   "title": "Artigat",
   "data": "artigat.json",
-  "when": "2024 – 2026",
+  "when": "2021 – 2026",
   "sort": "2026-04-01",
   "cover": "media/artigat/artigat-008.jpg",
   "pick": [
@@ -70,8 +70,8 @@
   "slug": "pau",
   "title": "Home in Pau",
   "data": "pau.json",
-  "when": "Since April 2026",
-  "sort": "2026-04-08",
+  "when": "Since Aug 2026",
+  "sort": "2026-08-01",
   "cover": "media/pau/pau-190.jpg",
   "pick": [
    4,
@@ -82,9 +82,6 @@
    107,
    109,
    117,
-   124,
-   125,
-   126,
    139,
    140,
    175,
@@ -112,6 +109,6 @@
    206
   ],
   "blurb": "Where we live now: a house to make ours, a garden, and the Pyrenees close by.",
-  "text": "Where we live now. In spring 2026 we found our house in Pau. Then came months of stripping wallpaper, painting and laying new tiles, a little pond and a trampoline in the garden, and weekends out in the Pyrenees."
+  "text": "Where we live now. We found our house in Pau in the spring and moved in in August 2026. Then came months of stripping wallpaper, painting and laying new tiles, a little pond and a trampoline in the garden, and weekends out in the Pyrenees."
  }
 ]
