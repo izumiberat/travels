@@ -96,6 +96,7 @@ def page(path, title, body, desc, depth=0, og=None, nav_here=None, map_lib=False
 </main>
 <footer class="foot"><div class="wrap">
 <p>Travel journals of Emma, Izumi and the boys, 2009 to today. Words by Emma unless noted.</p>
+<p>A family site by <a href="https://izutech.fr/">IzuTech</a>.</p>
 </div></footer>
 </body>
 </html>
@@ -369,7 +370,7 @@ TRIP_INTROS = {
     3804445: "From home near Toulouse through the Alps and Italy, a lockdown winter on the beaches of the Peloponnese, then Bulgaria’s ski slopes and the Balkans.",
     4001494: "A summer criss-crossing France in the van.",
     4403360: "A short All Saints’ holiday trip to Spain.",
-    12350409: "Summer 2024 in Japan and Malaysia, then Kenya and a summer camp in 2026.",
+    12350409: "Summer in Japan and Malaysia.",
     22559906: "A week in Croatia and Bosnia and Herzegovina.",
 }
 TRIP_TITLES = {3804445: "Greece and the Balkans", 4001494: "France, summer 2021", 4403360: "Spain, All Saints’ 2021",
@@ -384,10 +385,6 @@ def build_trips():
     for n, f in enumerate(sorted(os.listdir(folder))):
         t = json.load(open(os.path.join(folder, f), encoding="utf-8"))
         tid = t["id"]
-        extra = os.path.join(ROOT, "data", "extra_steps", f"{tid}.json")
-        if os.path.exists(extra):  # stops added by hand (e.g. from a Google Photos album), same shape as Polarsteps steps
-            more = json.load(open(extra, encoding="utf-8"))
-            t["steps"] = sorted(t["steps"] + more, key=lambda s: s["date"])
         title = TRIP_TITLES.get(tid, t["name"])
         slug = f"trips/{slugify(title)}"
         color = ROUTE_COLORS[n % len(ROUTE_COLORS)]
@@ -433,6 +430,36 @@ def build_trips():
     return out, routes
 
 
+# ------------------------------------------------------------------ photo albums (from shared Google Photos albums)
+def build_albums():
+    """data/albums.json lists journeys made only of photos: one page each, with a short text and a gallery."""
+    cfg = os.path.join(ROOT, "data", "albums.json")
+    out = []
+    if not os.path.exists(cfg):
+        return out
+    for a in json.load(open(cfg, encoding="utf-8")):
+        photos = json.load(open(os.path.join(ROOT, "data", a["data"]), encoding="utf-8"))["photos"]
+        if a.get("pick"):
+            photos = [photos[i - 1] for i in a["pick"]]
+        photos = [p for p in photos if exists(p["src"])]
+        slug = f"trips/{a['slug']}"
+        body = f"""<section class="j-head wrap">
+<p class="crumbs"><a href="../">All journeys</a></p>
+<h1>{e(a['title'])}</h1>
+<p class="when">{e(a['when'])} · {len(photos)} photos</p>
+<p class="lead">{e(a['blurb'])}</p>
+</section>
+<div class="wrap-narrow trip-tools"><button type="button" class="btn slideshow">View all {len(photos)} photos</button></div>
+<div class="timeline wrap-narrow" data-gallery><section class="step">
+{paras(a['text']) if a.get('text') else ''}
+{gallery([p['src'] for p in photos], 1, a['title'], [a['title'] + ' · ' + a['when']] * len(photos), scoped=False)}
+</section></div>"""
+        write(f"{slug}.html", page(f"{slug}.html", f"{a['title']} · Our travels", body, a["blurb"], 1, thumb(a["cover"])))
+        out.append({"href": f"{slug}.html", "title": a["title"], "when": a["when"], "sort": a["sort"],
+                    "blurb": a["blurb"], "cover": a["cover"], "count": f"{len(photos)} photos"})
+    return out
+
+
 # ------------------------------------------------------------------ home
 def build_home(journeys, routes):
     journeys.sort(key=lambda j: j["sort"], reverse=True)
@@ -470,7 +497,7 @@ def main():
     shutil.copytree(os.path.join(ROOT, "tools", "static", "leaflet"), os.path.join(assets, "leaflet"), dirs_exist_ok=True)
     journeys = [build_zillions(load_zillions()), build_india()]
     trips, routes = build_trips()
-    journeys += trips
+    journeys += trips + build_albums()
     build_home(journeys, routes)
     pages = []
     for d, _, fs in os.walk(DOCS):
