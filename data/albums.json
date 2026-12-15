@@ -1,0 +1,22 @@
+[
+ {
+  "slug": "kenya",
+  "title": "Kenya",
+  "data": "kenya.json",
+  "when": "Feb – Mar 2026",
+  "sort": "2026-02-23",
+  "cover": "media/kenya/kenya-03.jpg",
+  "blurb": "Ten days in Kenya: giraffes, safari drives, the Maasai and the Indian Ocean coast.",
+  "text": "February 2026: ten days in Kenya. Feeding giraffes, safari drives among elephants, lions and cheetahs, a visit with the Maasai, then a few slow days on the Indian Ocean coast."
+ },
+ {
+  "slug": "owatonna-camp",
+  "title": "Owatonna camp",
+  "data": "owatonna.json",
+  "when": "Jul – Aug 2026",
+  "sort": "2026-07-17",
+  "cover": "media/owatonna/owatonna-04.jpg",
+  "blurb": "Three weeks of summer camp: sailing, swimming and new friends.",
+  "text": "Summer 2026: three weeks of summer camp at Owatonna. Sailing, swimming and tubing on the lake, team games, a camp-out in the woods and plenty of new friends."
+ }
+]
