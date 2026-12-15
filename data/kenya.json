@@ -1,0 +1,285 @@
+{
+  "year": 2026,
+  "photos": [
+    {
+      "src": "media/kenya/kenya-01.jpg",
+      "date": "2026-02-23T10:12:44",
+      "lat": null,
+      "lon": null,
+      "w": 3024,
+      "h": 4032
+    },
+    {
+      "src": "media/kenya/kenya-02.jpg",
+      "date": "2026-02-24T11:37:19",
+      "lat": null,
+      "lon": null,
+      "w": 3024,
+      "h": 4032
+    },
+    {
+      "src": "media/kenya/kenya-03.jpg",
+      "date": "2026-02-24T15:54:20",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-04.jpg",
+      "date": "2026-02-25T08:06:12",
+      "lat": null,
+      "lon": null,
+      "w": 3088,
+      "h": 2320
+    },
+    {
+      "src": "media/kenya/kenya-05.jpg",
+      "date": "2026-02-25T15:34:06",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-06.jpg",
+      "date": "2026-02-26T11:52:33Z",
+      "lat": null,
+      "lon": null,
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "src": "media/kenya/kenya-07.jpg",
+      "date": "2026-02-26T17:51:01",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-08.jpg",
+      "date": "2026-02-26T15:03:00Z",
+      "lat": null,
+      "lon": null,
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "src": "media/kenya/kenya-09.jpg",
+      "date": "2026-02-27T16:27:15",
+      "lat": null,
+      "lon": null,
+      "w": 3024,
+      "h": 4032
+    },
+    {
+      "src": "media/kenya/kenya-10.jpg",
+      "date": "2026-02-27T16:34:08",
+      "lat": null,
+      "lon": null,
+      "w": 2000,
+      "h": 1500
+    },
+    {
+      "src": "media/kenya/kenya-11.jpg",
+      "date": "2026-02-27T18:09:55",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-12.jpg",
+      "date": "2026-02-27T18:07:01Z",
+      "lat": null,
+      "lon": null,
+      "w": 1530,
+      "h": 2040
+    },
+    {
+      "src": "media/kenya/kenya-13.jpg",
+      "date": "2026-02-27T18:14:02Z",
+      "lat": null,
+      "lon": null,
+      "w": 1530,
+      "h": 2040
+    },
+    {
+      "src": "media/kenya/kenya-14.jpg",
+      "date": "2026-02-27T18:14:03Z",
+      "lat": null,
+      "lon": null,
+      "w": 1530,
+      "h": 2040
+    },
+    {
+      "src": "media/kenya/kenya-15.jpg",
+      "date": "2026-02-27T18:14:04Z",
+      "lat": null,
+      "lon": null,
+      "w": 1530,
+      "h": 2040
+    },
+    {
+      "src": "media/kenya/kenya-16.jpg",
+      "date": "2026-02-28T15:19:49",
+      "lat": null,
+      "lon": null,
+      "w": 2000,
+      "h": 1500
+    },
+    {
+      "src": "media/kenya/kenya-17.jpg",
+      "date": "2026-02-28T15:19:56",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-18.jpg",
+      "date": "2026-02-28T15:01:02Z",
+      "lat": null,
+      "lon": null,
+      "w": 1200,
+      "h": 1600
+    },
+    {
+      "src": "media/kenya/kenya-19.jpg",
+      "date": "2026-02-28T15:01:53Z",
+      "lat": null,
+      "lon": null,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "src": "media/kenya/kenya-20.jpg",
+      "date": "2026-02-28T15:01:54Z",
+      "lat": null,
+      "lon": null,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "src": "media/kenya/kenya-21.jpg",
+      "date": "2026-02-28T15:01:54Z",
+      "lat": null,
+      "lon": null,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "src": "media/kenya/kenya-22.jpg",
+      "date": "2026-02-28T15:01:55Z",
+      "lat": null,
+      "lon": null,
+      "w": 900,
+      "h": 1600
+    },
+    {
+      "src": "media/kenya/kenya-23.jpg",
+      "date": "2026-02-28T15:06:32Z",
+      "lat": null,
+      "lon": null,
+      "w": 1530,
+      "h": 2040
+    },
+    {
+      "src": "media/kenya/kenya-24.jpg",
+      "date": "2026-02-28T15:06:32Z",
+      "lat": null,
+      "lon": null,
+      "w": 1530,
+      "h": 2040
+    },
+    {
+      "src": "media/kenya/kenya-25.jpg",
+      "date": "2026-02-28T15:06:38Z",
+      "lat": null,
+      "lon": null,
+      "w": 2040,
+      "h": 1530
+    },
+    {
+      "src": "media/kenya/kenya-26.jpg",
+      "date": "2026-02-28T15:06:38Z",
+      "lat": null,
+      "lon": null,
+      "w": 2040,
+      "h": 1530
+    },
+    {
+      "src": "media/kenya/kenya-27.jpg",
+      "date": "2026-02-28T15:08:35Z",
+      "lat": null,
+      "lon": null,
+      "w": 2040,
+      "h": 1530
+    },
+    {
+      "src": "media/kenya/kenya-28.jpg",
+      "date": "2026-02-28T16:08:57Z",
+      "lat": null,
+      "lon": null,
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "src": "media/kenya/kenya-29.jpg",
+      "date": "2026-03-02T16:41:12",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-30.jpg",
+      "date": "2026-03-02T18:10:43",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-31.jpg",
+      "date": "2026-03-02T18:11:12",
+      "lat": null,
+      "lon": null,
+      "w": 3088,
+      "h": 2320
+    },
+    {
+      "src": "media/kenya/kenya-32.jpg",
+      "date": "2026-03-02T15:42:35Z",
+      "lat": null,
+      "lon": null,
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "src": "media/kenya/kenya-33.jpg",
+      "date": "2026-03-02T15:42:36Z",
+      "lat": null,
+      "lon": null,
+      "w": 1600,
+      "h": 1200
+    },
+    {
+      "src": "media/kenya/kenya-34.jpg",
+      "date": "2026-03-04T17:43:50",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    },
+    {
+      "src": "media/kenya/kenya-35.jpg",
+      "date": "2026-03-04T17:43:58",
+      "lat": null,
+      "lon": null,
+      "w": 4032,
+      "h": 3024
+    }
+  ]
+}
