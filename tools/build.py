@@ -96,6 +96,7 @@ def page(path, title, body, desc, depth=0, og=None, nav_here=None, map_lib=False
 </main>
 <footer class="foot"><div class="wrap">
 <p>Travel journals of Emma, Izumi and the boys, 2009 to today. Words by Emma unless noted.</p>
+<p>A family site by <a href="https://izutech.fr/">IzuTech</a>.</p>
 </div></footer>
 </body>
 </html>
