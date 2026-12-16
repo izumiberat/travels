@@ -1,15 +1,22 @@
 /* travels.izutech.fr: photo viewer, YouTube on click, trip maps. No tracking, no external calls except map tiles and YouTube when clicked. */
 (function () {
+  var lang = (document.documentElement.lang || 'en').slice(0, 2);
+  var T = {
+    en: { viewer: 'Photo viewer', prev: 'Previous photo', next: 'Next photo', close: 'Close', video: 'Video' },
+    fr: { viewer: 'Visionneuse de photos', prev: 'Photo précédente', next: 'Photo suivante', close: 'Fermer', video: 'Vidéo' },
+    ja: { viewer: '写真ビューア', prev: '前の写真', next: '次の写真', close: '閉じる', video: '動画' }
+  }[lang] || null;
+  if (!T) T = { viewer: 'Photo viewer', prev: 'Previous photo', next: 'Next photo', close: 'Close', video: 'Video' };
   // ---------- Photo viewer ----------
   var dlg, img, cap, count, items = [], idx = 0, lastFocus;
   function build() {
     dlg = document.createElement('dialog');
     dlg.className = 'lb';
-    dlg.setAttribute('aria-label', 'Photo viewer');
+    dlg.setAttribute('aria-label', T.viewer);
     dlg.innerHTML = '<figure><img alt=""><figcaption></figcaption></figure>' +
-      '<button type="button" class="lb-btn lb-prev" aria-label="Previous photo">‹</button>' +
-      '<button type="button" class="lb-btn lb-next" aria-label="Next photo">›</button>' +
-      '<button type="button" class="lb-btn lb-close" aria-label="Close">×</button><p class="lb-count" aria-live="polite"></p>';
+      '<button type="button" class="lb-btn lb-prev" aria-label="' + T.prev + '">‹</button>' +
+      '<button type="button" class="lb-btn lb-next" aria-label="' + T.next + '">›</button>' +
+      '<button type="button" class="lb-btn lb-close" aria-label="' + T.close + '">×</button><p class="lb-count" aria-live="polite"></p>';
     document.body.appendChild(dlg);
     img = dlg.querySelector('img'); cap = dlg.querySelector('figcaption'); count = dlg.querySelector('.lb-count');
     dlg.querySelector('.lb-prev').onclick = function () { go(-1); };
@@ -65,7 +72,7 @@
     if (!b) return;
     var f = document.createElement('iframe');
     f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&rel=0';
-    f.title = b.getAttribute('aria-label') || 'Video';
+    f.title = b.getAttribute('aria-label') || T.video;
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     f.allowFullscreen = true;
     b.parentNode.replaceChild(f, b);
