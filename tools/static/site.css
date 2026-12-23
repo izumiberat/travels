@@ -28,6 +28,14 @@ h1{font-size:clamp(2rem,5vw,3.1rem)}
 .hero{padding:48px 20px 20px}
 .lead{font-size:1.15rem;color:var(--muted);max-width:700px}
 .sec{font-size:1.5rem;margin:28px 0 16px}
+.sec-note{color:var(--muted);margin:-10px 0 16px}
+.places summary{cursor:pointer;display:inline-block;padding:11px 0;font-weight:600;min-height:44px}
+.places summary::after{content:" ▾"}
+.places[open] summary::after{content:" ▴"}
+.places summary::-webkit-details-marker{display:none}
+.places ul{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:2px 22px}
+.places li{padding:4px 0}
+.places a{display:inline-block;padding:4px 2px}
 .crumbs{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .crumbs a{color:var(--muted)}
 .when{font-size:.85rem;color:var(--muted);margin:0 0 4px;text-transform:uppercase;letter-spacing:.06em;font-weight:600}

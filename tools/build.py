@@ -32,9 +32,12 @@ UI = {
     "foot1": {"en": "Travel journals of Emma, Izumi and the boys, 2009 to today. Words by Emma unless noted.",
               "fr": "Les carnets de voyage d’Emma, d’Izumi et des garçons, de 2009 à aujourd’hui. Textes d’Emma sauf mention contraire.",
               "ja": "エマ、泉、そして息子たちの旅日記（2009年〜現在）。特に記載のない文章はエマによるものです。"},
-    "foot2": {"en": "A family site by <a href=\"https://izutech.fr/\">IzuTech</a>.",
-              "fr": "Un site de famille, réalisé par <a href=\"https://izutech.fr/\">IzuTech</a>.",
-              "ja": "<a href=\"https://izutech.fr/\">IzuTech</a> による家族のサイトです。"},
+    "foot2": {"en": "Izumi, in Pau · <a href=\"mailto:contact@izutech.fr\">Write to me</a> · <a href=\"https://recipe.izutech.fr/\">My recipes (in French)</a> · <a href=\"https://inspirations.izutech.fr/en.html\">What helped me</a> · <a href=\"https://izutech.fr/\">izutech.fr</a>",
+              "fr": "Izumi, à Pau · <a href=\"mailto:contact@izutech.fr\">M’écrire</a> · <a href=\"https://recipe.izutech.fr/\">Mes recettes</a> · <a href=\"https://inspirations.izutech.fr/\">Ce qui m’a aidé</a> · <a href=\"https://izutech.fr/\">izutech.fr</a>",
+              "ja": "Izumi（フランス・ポー在住） · <a href=\"mailto:contact@izutech.fr\">メールを送る</a> · <a href=\"https://recipe.izutech.fr/\">レシピ（フランス語）</a> · <a href=\"https://inspirations.izutech.fr/ja.html\">助けになったもの</a> · <a href=\"https://izutech.fr/\">izutech.fr</a>"},
+    "home_sec": {"en": "Home", "fr": "Chez nous", "ja": "わが家"},
+    "by_country": {"en": "Find a country", "fr": "Trouver un pays", "ja": "国から探す"},
+    "newest": {"en": "Newest first.", "fr": "Du plus récent au plus ancien.", "ja": "新しい順に並んでいます。"},
     "tr_note": {"en": "", "fr": "Les textes ont été traduits de l’anglais.", "ja": "文章は英語から翻訳しています。"},
     "prev": {"en": "← Previous", "fr": "← Précédent", "ja": "← 前へ"},
     "next": {"en": "Next →", "fr": "Suivant →", "ja": "次へ →"},
@@ -103,6 +106,30 @@ COUNTRIES = {
            "Bosnia and Herzegovina": "ボスニア・ヘルツェゴビナ", "Macedonia": "マケドニア", "Slovenia": "スロベニア", "Spain": "スペイン",
            "Croatia": "クロアチア", "Albania": "アルバニア", "Greece": "ギリシャ", "Qatar": "カタール", "France": "フランス", "Bulgaria": "ブルガリア"},
 }
+# "Find a country" on the home page: names in EN / FR / JA, then (years, page). Add a line when a journey opens a new country.
+Z, I, G = "zillions-of-adventures/", "nepal-india-2009/", "trips/greece-and-the-balkans.html"
+PLACES = [
+    (("Albania", "Albanie", "アルバニア"), [("2021", G)]),
+    (("Bosnia and Herzegovina", "Bosnie-Herzégovine", "ボスニア・ヘルツェゴビナ"), [("2021", G), ("2025", "trips/croatia-and-bosnia.html")]),
+    (("Bulgaria", "Bulgarie", "ブルガリア"), [("2021", G)]),
+    (("Croatia", "Croatie", "クロアチア"), [("2025", "trips/croatia-and-bosnia.html")]),
+    (("France", "France", "フランス"), [("2019", Z + "france-in-the-van-aug-oct-2019.html"), ("2020", Z + "southern-france-june-2020.html"), ("2021", "trips/france-summer-2021.html")]),
+    (("Greece", "Grèce", "ギリシャ"), [("2020–2021", G)]),
+    (("India", "Inde", "インド"), [("2009", I)]),
+    (("Italy", "Italie", "イタリア"), [("2020", G)]),
+    (("Japan", "Japon", "日本"), [("2009–2010", I), ("2019", Z + "tokyo-japan-march-2019.html"), ("2024", "trips/japan-and-malaysia.html")]),
+    (("Kenya", "Kenya", "ケニア"), [("2026", "trips/kenya.html")]),
+    (("Malaysia", "Malaisie", "マレーシア"), [("2019", Z + "penang-malaysia-january-2019.html"), ("2024", "trips/japan-and-malaysia.html")]),
+    (("Montenegro", "Monténégro", "モンテネグロ"), [("2021", G)]),
+    (("Nepal", "Népal", "ネパール"), [("2009", I)]),
+    (("New Zealand", "Nouvelle-Zélande", "ニュージーランド"), [("2019", Z + "aotearoa-new-zealand-february-march-2019.html")]),
+    (("Norway", "Norvège", "ノルウェー"), [("2020", Z + "norway-to-greece-july-to-dec-2020.html")]),
+    (("Portugal", "Portugal", "ポルトガル"), [("2020", Z + "spain-portugal-back-to-france-jan-may-2020.html")]),
+    (("Spain", "Espagne", "スペイン"), [("2019", Z + "spain-nov-dec-2019.html"), ("2020", Z + "spain-portugal-back-to-france-jan-may-2020.html"), ("2021", "trips/spain-all-saints-2021.html")]),
+    (("Thailand", "Thaïlande", "タイ"), [("2018", Z + "chiang-mai-thailand-nov-2018.html"), ("2019", Z + "thailand-again-january-2019.html")]),
+    (("United States (New York)", "États-Unis (New York)", "アメリカ（ニューヨーク）"), [("2010", I)]),
+    (("Vietnam", "Vietnam", "ベトナム"), [("2018", Z + "hoi-an-vietnam-dec-2018.html")]),
+]
 FR_MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 FR_SHORT = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 
@@ -589,9 +616,9 @@ def build_india():
 TRIP_INTROS = {
     3804445: "From home near Toulouse through the Alps and Italy, a lockdown winter on the beaches of the Peloponnese, then Bulgaria’s ski slopes and the Balkans.",
     4001494: "A summer criss-crossing France in the van.",
-    4403360: "A short All Saints’ holiday trip to Spain.",
-    12350409: "Summer in Japan and Malaysia.",
-    22559906: "A week in Croatia and Bosnia and Herzegovina.",
+    4403360: "A few days in Spain over the All Saints’ holiday.",
+    12350409: "A summer in Japan and Malaysia.",
+    22559906: "A week in Croatia, and in Bosnia and Herzegovina.",
 }
 TRIP_TITLES = {3804445: "Greece and the Balkans", 4001494: "France, summer 2021", 4403360: "Spain, All Saints’ 2021",
                12350409: "Japan and Malaysia", 22559906: "Croatia and Bosnia"}
@@ -637,7 +664,7 @@ def build_trips():
 </section>""")
         routes.append({"color": color, "points": [[p[0], p[1], p[2], f"{slug}.html{p[3]}"] for p in pts]})
         nphotos = sum(1 for s in t["steps"] for m in s["media"] if not m["video"])
-        stops = "".join(f'<li><a href="#s{k + 1}">{e(n)}</a> <span>{fdate(t["steps"][k]["date"], True)}</span></li>' for k, n in enumerate(names))
+        stops = "".join(f'<li><a href="#s{k + 1}">{e(n)}</a> <span>{fdate(t["steps"][k]["date"], names.count(n) == 1)}</span></li>' for k, n in enumerate(names))
         start, end = t["start"][:10], t["end"][:10]
         km = f" · {round(t['km']):,} km".replace(",", " ") if t.get("km") else ""
         body = f"""<section class="j-head wrap">
@@ -687,6 +714,7 @@ def build_albums():
 </section></div>"""
         write(f"{slug}.html", page(f"{slug}.html", f"{a['title']} · {T('site')}", body, a["blurb"], 1, thumb(a["cover"])))
         out.append({"href": f"{slug}.html", "title": a["title"], "when": a["when"], "sort": a["sort"],
+                    "home": a.get("home", False),
                     "blurb": a["blurb"], "cover": a["cover"], "count": T("n_photos", n=len(photos))})
     return out
 
@@ -694,7 +722,7 @@ def build_albums():
 # ------------------------------------------------------------------ home
 def build_home(journeys, routes):
     journeys.sort(key=lambda j: j["sort"], reverse=True)
-    cards = ""
+    cards = {True: "", False: ""}  # places we live(d) in, then journeys
     for j in journeys:
         img = ""
         if j.get("cover"):
@@ -703,15 +731,25 @@ def build_home(journeys, routes):
             img = f'<img src="{up(0)}{t}" alt="" loading="lazy" decoding="async" width="{w}" height="{h}">'
         else:
             img = '<div class="noimg" aria-hidden="true"></div>'
-        cards += f"""<li class="jcard"><a href="{j['href']}">{img}<div class="card-b">
+        cards[bool(j.get("home"))] += f"""<li class="jcard"><a href="{j['href']}">{img}<div class="card-b">
 <p class="when">{e(j['when'])} · {e(j['count'])}</p><h2>{e(j['title'])}</h2><p>{e(j['blurb'])}</p></div></a></li>"""
     m = map_block(routes, T("all_map"), "clamp(300px,55vh,560px)") if routes else ""
+    li = LANGS.index(LANG)
+    for _, links in PLACES:
+        for _, href in links:
+            if not os.path.exists(os.path.join(DOCS, *href.split("/"))):
+                WARNINGS.append(f"PLACES: missing page {href}")
+    places = f'<details class="places wrap"><summary>{T("by_country")}</summary><ul>' + "".join(
+        f'<li><strong>{e(n[li])}</strong> ' + " · ".join(f'<a href="{h}" aria-label="{e(n[li])} {y}">{y}</a>' for y, h in links) + "</li>"
+        for n, links in sorted(PLACES, key=lambda p: p[0][li].replace("É", "E").replace("é", "e") if LANG != "ja" else "")) + "</ul></details>"
     hero_img = next((j["cover"] for j in journeys if j.get("cover")), None)
     body = f"""<section class="hero wrap">
 <h1>{T("site")}</h1>
 <p class="lead">{T("home_lead")}</p>
 </section>
-<section class="wrap" id="journeys" aria-labelledby="j-t"><h2 id="j-t" class="sec">{T("journeys")}</h2><ol class="jcards">{cards}</ol></section>
+{places}
+{('<section class="wrap" id="home" aria-labelledby="h-t"><h2 id="h-t" class="sec">' + T("home_sec") + '</h2><ol class="jcards">' + cards[True] + '</ol></section>') if cards[True] else ''}
+<section class="wrap" id="journeys" aria-labelledby="j-t"><h2 id="j-t" class="sec">{T("journeys")}</h2><p class="sec-note">{T("newest")}</p><ol class="jcards">{cards[False]}</ol></section>
 {('<section class="wrap" aria-labelledby="m-t"><h2 id="m-t" class="sec">' + T("map") + '</h2>' + m + '</section>') if m else ''}"""
     write("index.html", page("index.html", T("home_title"), body, T("home_desc"), 0,
                              thumb(hero_img, 900) if hero_img else None, map_lib=bool(routes)))
