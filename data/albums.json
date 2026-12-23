@@ -21,6 +21,7 @@
  },
  {
   "slug": "artigat",
+  "home": true,
   "title": "Artigat",
   "data": "artigat.json",
   "when": "2021 – 2026",
@@ -68,6 +69,7 @@
  },
  {
   "slug": "pau",
+  "home": true,
   "title": "Home in Pau",
   "data": "pau.json",
   "when": "Since Aug 2026",
