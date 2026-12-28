@@ -1,0 +1,45 @@
+{
+ "year": 2007,
+ "photos": [
+  {
+   "src": "media/homes-trips/budapest-01.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/budapest-02.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/budapest-03.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/budapest-04.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/budapest-05.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/budapest-06.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/budapest-07.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/budapest-08.jpg",
+   "w": 1400,
+   "h": 1050
+  }
+ ]
+}

@@ -122,7 +122,7 @@
   "sort": "2010-08-25",
   "cover": "media/overblog/album-1732930/New-York-2010_New-York-2010_One-day-walk-in-NY-02.jpg",
   "blurb": "Nearly six years in Manhattan, near Columbia University.",
-  "text": "We arrived in New York at the end of August 2010 and settled into a little apartment in Manhattan, near Columbia University, where Emma was starting her PhD. We stayed until June 2016. These photos are from our first autumn and winter: bike rides along the Hudson, Central Park in its autumn colours, two kittens, and a lot of snow."
+  "text": "We arrived in New York at the end of August 2010 and settled into a little apartment in Manhattan, near Columbia University, where Emma was starting her PhD. We stayed until June 2016. Most of these photos are from our first autumn and winter: bike rides along the Hudson, Central Park in its autumn colours, two kittens, and a lot of snow. The last ones are from the later years, with the boys."
  },
  {
   "slug": "panama",
@@ -133,5 +133,169 @@
   "cover": "media/overblog/album-1798147/Panama-2010_Panama-Beach-05.jpg",
   "blurb": "Islands, hammocks and jungle rivers, far from the New York winter.",
   "text": "January 2011: from snowy New York to Panama. A boat out to the islands, hammocks above the bay, quiet beaches, then walks through the jungle, with rivers to wade across and a waterfall."
+ },
+ {
+  "slug": "leiden",
+  "home": true,
+  "title": "Home in Leiden",
+  "data": "leiden.json",
+  "when": "Jul 2006 – Jul 2007",
+  "sort": "2006-07-01",
+  "cover": "media/homes-trips/leiden-09.jpg",
+  "blurb": "Our year in the Netherlands: canals, bikes and tulips.",
+  "text": "We lived in Leiden, in the Netherlands, from July 2006 to the end of July 2007. Everything happened by bike: along the canals, out to the windmills, and in April through the tulip fields, red as far as you could see."
+ },
+ {
+  "slug": "york",
+  "home": true,
+  "title": "Home in York",
+  "data": "york.json",
+  "when": "Jan – Sep 2008",
+  "sort": "2008-01-24",
+  "cover": "media/homes-trips/york-12.jpg",
+  "blurb": "Eight months in the north of England, with the Minster and a vegetable patch.",
+  "text": "We lived in York, in the north of England, from January to September 2008. The Minster above the rooftops, the old city walls, ruined abbeys, blossom along the river, and a vegetable patch that we dug and planted ourselves."
+ },
+ {
+  "slug": "auckland",
+  "home": true,
+  "title": "Home in Auckland",
+  "data": "auckland.json",
+  "when": "Oct 2008 – Jul 2009",
+  "sort": "2008-10-15",
+  "cover": "media/homes-trips/auckland-07.jpg",
+  "blurb": "Nine months in New Zealand, with a beach never far away.",
+  "text": "We lived in Auckland, New Zealand, from October 2008 to July 2009. At weekends we went exploring: up to the lighthouse at Cape Reinga, wild beaches, islands in the gulf with their rare birds, steaming hot springs, and even a little snow in winter."
+ },
+ {
+  "slug": "sankt-augustin",
+  "home": true,
+  "title": "Home in Sankt Augustin",
+  "data": "sankt-augustin.json",
+  "when": "Autumn 2016 – Oct 2018",
+  "sort": "2016-09-20",
+  "cover": "media/homes-trips/germany-07.jpg",
+  "blurb": "Two years in Germany, near Bonn and the Rhine.",
+  "text": "From autumn 2016 to October 2018 we lived in Sankt Augustin, in Germany, near Bonn. Bike rides to the Rhine with the children in the trailer, walks in the forest, the Christmas market in Bonn, and proper snowy winters."
+ },
+ {
+  "slug": "budapest",
+  "title": "Budapest",
+  "data": "budapest.json",
+  "when": "Jan 2007",
+  "sort": "2007-01-20",
+  "cover": "media/homes-trips/budapest-08.jpg",
+  "blurb": "A winter weekend on the Danube.",
+  "text": "January 2007: a winter weekend in Budapest. The gilded staircase of the opera house, the bridges over the Danube, people bathing outdoors in the middle of winter, and the castle lit up at night."
+ },
+ {
+  "slug": "bruges-and-ghent",
+  "title": "Bruges and Ghent",
+  "data": "bruges-and-ghent.json",
+  "when": "Mar – Apr 2007",
+  "sort": "2007-03-31",
+  "cover": "media/homes-trips/belgium-01.jpg",
+  "blurb": "A sunny spring weekend in Belgium.",
+  "text": "A sunny weekend in Belgium at the turn of March and April 2007. The market square in Bruges, a boat ride past the old houses of Ghent, and a very serious look at the cake counter."
+ },
+ {
+  "slug": "prague",
+  "title": "Prague",
+  "data": "prague.json",
+  "when": "Apr 2007",
+  "sort": "2007-04-26",
+  "cover": "media/homes-trips/prague-07.jpg",
+  "blurb": "Four spring days between the castle and the Charles Bridge.",
+  "text": "April 2007: a few warm spring days in Prague. The old town square, the astronomical clock, an evening at the opera, the Charles Bridge, and the castle glowing above the river at night."
+ },
+ {
+  "slug": "bali",
+  "title": "Bali",
+  "data": "bali.json",
+  "when": "May 2007",
+  "sort": "2007-05-15",
+  "cover": "media/homes-trips/bali-01.jpg",
+  "blurb": "Temples, beaches and sunsets.",
+  "text": "May 2007: two weeks in Bali. A temple on the water, fresh coconuts by the roadside, market stalls full of flower offerings, a small island with white sand, and sunsets that turned the whole sky red."
+ },
+ {
+  "slug": "routeburn-track",
+  "title": "The Routeburn Track",
+  "data": "routeburn-track.json",
+  "when": "Dec 2007",
+  "sort": "2007-12-27",
+  "cover": "media/homes-trips/routeburn-08.jpg",
+  "blurb": "Walking over the Southern Alps in New Zealand.",
+  "text": "The last days of December 2007, on the South Island of New Zealand. We walked the Routeburn Track with everything on our backs, over the mountains, past lakes and waterfalls, and finished with the still waters of Milford Sound."
+ },
+ {
+  "slug": "ireland",
+  "title": "Ireland",
+  "data": "ireland.json",
+  "when": "Jun 2008",
+  "sort": "2008-06-01",
+  "cover": "media/homes-trips/ireland-12.jpg",
+  "blurb": "A week with a tent, from Glendalough to the far west.",
+  "text": "June 2008: a week in Ireland with a car and a tent. The round tower at Glendalough, cliffs dropping straight into the Atlantic, the lakes of Connemara, villages painted in every colour, and a boat out to the Skellig Islands to see the puffins."
+ },
+ {
+  "slug": "china",
+  "title": "China",
+  "data": "china.json",
+  "when": "Sep – Oct 2008",
+  "sort": "2008-09-24",
+  "cover": "media/homes-trips/china-10.jpg",
+  "blurb": "Shanghai, Beijing and Lijiang, on our way to New Zealand.",
+  "text": "Autumn 2008, between York and Auckland: about two weeks in China. The busy lanes of Shanghai, an old town built on canals, temples and lantern-lit streets in Beijing, then the mountain air of Lijiang, where we rode bikes towards the snowy peaks."
+ },
+ {
+  "slug": "melbourne",
+  "title": "Melbourne and the Great Ocean Road",
+  "data": "melbourne.json",
+  "when": "Apr 2009",
+  "sort": "2009-04-17",
+  "cover": "media/homes-trips/melbourne-05.jpg",
+  "blurb": "A long weekend in Australia, with a koala.",
+  "text": "April 2009: a long weekend across the sea from Auckland. A little of Melbourne, then the Great Ocean Road: empty beaches, a koala in its tree, and the Twelve Apostles standing in the waves."
+ },
+ {
+  "slug": "siena-and-greek-islands",
+  "title": "Siena and the Greek islands",
+  "data": "siena-and-greek-islands.json",
+  "when": "Jul – Aug 2015",
+  "sort": "2015-07-24",
+  "cover": "media/homes-trips/italygreece-07.jpg",
+  "blurb": "Ice cream in Tuscany, then a boat between the islands.",
+  "text": "Summer 2015: ice cream and the great square of Siena, then on to Greece and a catamaran between the islands. White cliffs, sea caves, windmills at sunset, and two small boys very proud of their life jackets."
+ },
+ {
+  "slug": "saint-lucia",
+  "title": "Saint Lucia",
+  "data": "saint-lucia.json",
+  "when": "Oct – Nov 2015",
+  "sort": "2015-10-30",
+  "cover": "media/homes-trips/saintlucia-07.jpg",
+  "blurb": "A few warm days in the Caribbean.",
+  "text": "A few days in the Caribbean at the end of October 2015. Palm trees, sandcastles, a hammock in the garden and a swimming pool right by the sea."
+ },
+ {
+  "slug": "new-zealand-christmas-2015",
+  "title": "A New Zealand Christmas",
+  "data": "new-zealand-christmas-2015.json",
+  "when": "Dec 2015 – Jan 2016",
+  "sort": "2015-12-23",
+  "cover": "media/homes-trips/nz2016-05.jpg",
+  "blurb": "Christmas in summer, back in New Zealand with the boys.",
+  "text": "Christmas in the middle of summer: we went back to New Zealand at the end of 2015, this time with the boys. The beach on Christmas Day, a lighthouse with a slide, green hills down to the sea, and fish swimming overhead."
+ },
+ {
+  "slug": "morocco",
+  "title": "Morocco",
+  "data": "morocco.json",
+  "when": "Dec 2017 – Jan 2018",
+  "sort": "2017-12-29",
+  "cover": "media/homes-trips/morocco-03.jpg",
+  "blurb": "New Year with camels, oranges and a little snow.",
+  "text": "New Year 2018 in Morocco. Camels on the beach at Essaouira, rocks to climb at sunset, oranges picked straight from the tree, the lanes of Marrakech, and up in the Atlas mountains just enough snow for a very small snowman."
  }
 ]
