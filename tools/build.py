@@ -124,10 +124,11 @@ PLACES = [
     (("Nepal", "Népal", "ネパール"), [("2009", I)]),
     (("New Zealand", "Nouvelle-Zélande", "ニュージーランド"), [("2019", Z + "aotearoa-new-zealand-february-march-2019.html")]),
     (("Norway", "Norvège", "ノルウェー"), [("2020", Z + "norway-to-greece-july-to-dec-2020.html")]),
+    (("Panama", "Panama", "パナマ"), [("2011", "trips/panama.html")]),
     (("Portugal", "Portugal", "ポルトガル"), [("2020", Z + "spain-portugal-back-to-france-jan-may-2020.html")]),
     (("Spain", "Espagne", "スペイン"), [("2019", Z + "spain-nov-dec-2019.html"), ("2020", Z + "spain-portugal-back-to-france-jan-may-2020.html"), ("2021", "trips/spain-all-saints-2021.html")]),
     (("Thailand", "Thaïlande", "タイ"), [("2018", Z + "chiang-mai-thailand-nov-2018.html"), ("2019", Z + "thailand-again-january-2019.html")]),
-    (("United States (New York)", "États-Unis (New York)", "アメリカ（ニューヨーク）"), [("2010", I)]),
+    (("United States (New York)", "États-Unis (New York)", "アメリカ（ニューヨーク）"), [("2010", I), ("2010–2016", "trips/new-york.html")]),
     (("Vietnam", "Vietnam", "ベトナム"), [("2018", Z + "hoi-an-vietnam-dec-2018.html")]),
 ]
 FR_MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]

@@ -112,5 +112,26 @@
   ],
   "blurb": "Where we live now: a house to make ours, a garden, and the Pyrenees close by.",
   "text": "Where we live now. We found our house in Pau in the spring and moved in in August 2026. Then came months of stripping wallpaper, painting and laying new tiles, a little pond and a trampoline in the garden, and weekends out in the Pyrenees."
+ },
+ {
+  "slug": "new-york",
+  "home": true,
+  "title": "Home in New York",
+  "data": "new-york.json",
+  "when": "Aug 2010 – Jun 2016",
+  "sort": "2010-08-25",
+  "cover": "media/overblog/album-1732930/New-York-2010_New-York-2010_One-day-walk-in-NY-02.jpg",
+  "blurb": "Nearly six years in Manhattan, near Columbia University.",
+  "text": "We arrived in New York at the end of August 2010 and settled into a little apartment in Manhattan, near Columbia University, where Emma was starting her PhD. We stayed until June 2016. These photos are from our first autumn and winter: bike rides along the Hudson, Central Park in its autumn colours, two kittens, and a lot of snow."
+ },
+ {
+  "slug": "panama",
+  "title": "Panama",
+  "data": "panama.json",
+  "when": "Jan 2011",
+  "sort": "2011-01-07",
+  "cover": "media/overblog/album-1798147/Panama-2010_Panama-Beach-05.jpg",
+  "blurb": "Islands, hammocks and jungle rivers, far from the New York winter.",
+  "text": "January 2011: from snowy New York to Panama. A boat out to the islands, hammocks above the bay, quiet beaches, then walks through the jungle, with rivers to wade across and a waterfall."
  }
 ]
