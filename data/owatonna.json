@@ -2,6 +2,14 @@
  "year": 2026,
  "photos": [
   {
+   "src": "media/owatonna/owatonna-01.jpg",
+   "date": "2026-07-17T18:11:27",
+   "lat": null,
+   "lon": null,
+   "w": 799,
+   "h": 533
+  },
+  {
    "src": "media/owatonna/owatonna-04.jpg",
    "date": "2026-07-21T10:02:38Z",
    "lat": null,
@@ -12,6 +20,14 @@
   {
    "src": "media/owatonna/owatonna-10.jpg",
    "date": "2026-07-25T23:58:02Z",
+   "lat": null,
+   "lon": null,
+   "w": 1280,
+   "h": 854
+  },
+  {
+   "src": "media/owatonna/owatonna-11.jpg",
+   "date": "2026-07-25T23:58:20Z",
    "lat": null,
    "lon": null,
    "w": 1280,
@@ -48,6 +64,14 @@
    "lon": null,
    "w": 1152,
    "h": 2048
+  },
+  {
+   "src": "media/owatonna/owatonna-29.jpg",
+   "date": "2026-08-01T06:00:47Z",
+   "lat": null,
+   "lon": null,
+   "w": 800,
+   "h": 600
   },
   {
    "src": "media/owatonna/owatonna-33.jpg",
