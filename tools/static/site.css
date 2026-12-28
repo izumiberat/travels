@@ -50,6 +50,7 @@ h1{font-size:clamp(2rem,5vw,3.1rem)}
 .cards{list-style:none;padding:0;margin:0 0 48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .card img,.card .noimg{aspect-ratio:4/3;width:100%;object-fit:cover}
 .card h2{font-size:1.1rem;margin:2px 0 0}
+.cards.row4{grid-template-columns:repeat(4,1fr)}
 .j-head{padding:32px 20px 18px}
 .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600}
 .map{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:0 0 36px;background:#dfe7ea;z-index:1}
@@ -103,7 +104,7 @@ h1{font-size:clamp(2rem,5vw,3.1rem)}
  body{font-size:16px}
  .top nav a{padding:10px 8px}
  .jcards{grid-template-columns:1fr}
- .cards{grid-template-columns:1fr 1fr;gap:12px}
+ .cards,.cards.row4{grid-template-columns:1fr 1fr;gap:12px}
  .card-b{padding:10px 12px 14px}
  .card h2{font-size:1rem}
  .gal.gn{grid-template-columns:1fr 1fr}

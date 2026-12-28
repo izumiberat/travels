@@ -1,0 +1,55 @@
+{
+ "year": 2007,
+ "photos": [
+  {
+   "src": "media/homes-trips/routeburn-01.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/routeburn-02.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/routeburn-03.jpg",
+   "w": 684,
+   "h": 512
+  },
+  {
+   "src": "media/homes-trips/routeburn-04.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/routeburn-06.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/routeburn-07.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/routeburn-08.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/routeburn-09.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/routeburn-10.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/routeburn-11.jpg",
+   "w": 1400,
+   "h": 1050
+  }
+ ]
+}

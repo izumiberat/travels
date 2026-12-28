@@ -1,0 +1,50 @@
+{
+ "year": 2007,
+ "photos": [
+  {
+   "src": "media/homes-trips/prague-01.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/prague-02.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/prague-03.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/prague-04.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/prague-05.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/prague-07.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/prague-08.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/prague-09.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/prague-10.jpg",
+   "w": 1400,
+   "h": 1050
+  }
+ ]
+}

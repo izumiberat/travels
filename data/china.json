@@ -1,0 +1,70 @@
+{
+ "year": 2008,
+ "photos": [
+  {
+   "src": "media/homes-trips/china-01.jpg",
+   "w": 640,
+   "h": 480
+  },
+  {
+   "src": "media/homes-trips/china-02.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-03.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-04.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-05.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/china-06.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-07.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-08.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/china-09.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-10.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-11.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-12.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/china-13.jpg",
+   "w": 1400,
+   "h": 1050
+  }
+ ]
+}

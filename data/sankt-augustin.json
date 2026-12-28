@@ -1,0 +1,55 @@
+{
+ "year": 2016,
+ "photos": [
+  {
+   "src": "media/homes-trips/germany-01.jpg",
+   "w": 1400,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/germany-03.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/germany-04.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/germany-05.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/germany-06.jpg",
+   "w": 1050,
+   "h": 1400
+  },
+  {
+   "src": "media/homes-trips/germany-07.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/germany-08.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/germany-09.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/germany-10.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/germany-12.jpg",
+   "w": 1400,
+   "h": 1050
+  }
+ ]
+}

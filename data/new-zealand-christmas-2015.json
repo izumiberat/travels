@@ -1,0 +1,40 @@
+{
+ "year": 2015,
+ "photos": [
+  {
+   "src": "media/homes-trips/nz2016-01.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/nz2016-02.jpg",
+   "w": 1400,
+   "h": 929
+  },
+  {
+   "src": "media/homes-trips/nz2016-03.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/nz2016-05.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/nz2016-06.jpg",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "media/homes-trips/nz2016-07.jpg",
+   "w": 1400,
+   "h": 929
+  },
+  {
+   "src": "media/homes-trips/nz2016-08.jpg",
+   "w": 1050,
+   "h": 1400
+  }
+ ]
+}
