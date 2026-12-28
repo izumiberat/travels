@@ -35,7 +35,10 @@ UI = {
     "foot2": {"en": "Izumi, in Pau · <a href=\"mailto:contact@izutech.fr\">Write to me</a> · <a href=\"https://recipe.izutech.fr/en/\">My recipes</a> · <a href=\"https://inspirations.izutech.fr/en.html\">What helped me</a> · <a href=\"https://izutech.fr/?lang=en\">izutech.fr</a>",
               "fr": "Izumi, à Pau · <a href=\"mailto:contact@izutech.fr\">M’écrire</a> · <a href=\"https://recipe.izutech.fr/\">Mes recettes</a> · <a href=\"https://inspirations.izutech.fr/\">Ce qui m’a aidé</a> · <a href=\"https://izutech.fr/\">izutech.fr</a>",
               "ja": "Izumi（フランス・ポー在住） · <a href=\"mailto:contact@izutech.fr\">メールを送る</a> · <a href=\"https://recipe.izutech.fr/ja/\">レシピ</a> · <a href=\"https://inspirations.izutech.fr/ja.html\">助けになったもの</a> · <a href=\"https://izutech.fr/?lang=ja\">izutech.fr</a>"},
-    "home_sec": {"en": "Home", "fr": "Chez nous", "ja": "わが家"},
+    "home_sec": {"en": "Where we’ve lived", "fr": "Où nous avons vécu", "ja": "暮らしてきた町"},
+    "start_here": {"en": "Start here", "fr": "Par où commencer", "ja": "まずはここから"},
+    "start_note": {"en": "Four of our favourite stories.", "fr": "Quatre de nos récits préférés.", "ja": "お気に入りの記事を4つ。"},
+    "more_places": {"en": "More places", "fr": "Autres lieux", "ja": "ほかの場所"},
     "by_country": {"en": "Find a country", "fr": "Trouver un pays", "ja": "国から探す"},
     "newest": {"en": "Newest first.", "fr": "Du plus récent au plus ancien.", "ja": "新しい順に並んでいます。"},
     "tr_note": {"en": "", "fr": "Les textes ont été traduits de l’anglais.", "ja": "文章は英語から翻訳しています。"},
@@ -87,9 +90,9 @@ UI = {
     "i_blurb": {"en": "Volunteering in Kashmir, Himalayan treks, a Japanese winter, then New York.",
                 "fr": "Bénévolat au Cachemire, treks dans l’Himalaya, un hiver au Japon, puis New York.",
                 "ja": "カシミールでのボランティア、ヒマラヤのトレッキング、日本の冬、そしてニューヨークへ。"},
-    "i_lead": {"en": "Emma and Izumi’s first big trip together: a month volunteering at the Hope Disability Centre in Kashmir, Ladakh, Rajasthan and Varanasi, treks in Nepal up to Everest, a winter in Japan, then a new life in New York. July 2009 to October 2010.",
-               "fr": "Le premier grand voyage d’Emma et Izumi ensemble : un mois de bénévolat au Hope Disability Centre au Cachemire, le Ladakh, le Rajasthan et Varanasi, des treks au Népal jusqu’à l’Everest, un hiver au Japon, puis une nouvelle vie à New York. De juillet 2009 à octobre 2010.",
-               "ja": "エマと泉にとって初めての二人の大きな旅。カシミールの障がい者施設「Hope Disability Centre」で1か月のボランティア、ラダック、ラジャスタン、バラナシ、エベレストまでのネパールのトレッキング、日本での冬、そしてニューヨークでの新生活。2009年7月〜2010年10月。"},
+    "i_lead": {"en": "Emma and Izumi’s big trip before the boys: a month volunteering at the Hope Disability Centre in Kashmir, Ladakh, Rajasthan and Varanasi, treks in Nepal up to Everest, a winter in Japan, then a new life in New York. July 2009 to October 2010.",
+               "fr": "Le grand voyage d’Emma et Izumi avant les garçons : un mois de bénévolat au Hope Disability Centre au Cachemire, le Ladakh, le Rajasthan et Varanasi, des treks au Népal jusqu’à l’Everest, un hiver au Japon, puis une nouvelle vie à New York. De juillet 2009 à octobre 2010.",
+               "ja": "息子たちが生まれる前の、エマと泉の大きな旅。カシミールの障がい者施設「Hope Disability Centre」で1か月のボランティア、ラダック、ラジャスタン、バラナシ、エベレストまでのネパールのトレッキング、日本での冬、そしてニューヨークでの新生活。2009年7月〜2010年10月。"},
     "i_index_title": {"en": "Nepal & India, Japan and New York, 2009–2010", "fr": "Népal et Inde, Japon et New York, 2009–2010", "ja": "ネパールとインド、日本、ニューヨーク（2009〜2010年）"},
     "i_desc": {"en": "Travel journal from Kashmir, Ladakh, Rajasthan, Nepal, Japan and New York, 2009–2010.",
                "fr": "Carnet de voyage : Cachemire, Ladakh, Rajasthan, Népal, Japon et New York, 2009–2010.",
@@ -481,12 +484,32 @@ def build_zillions(posts):
 <h1>{T("z_title")}</h1>
 <p class="lead">{T("z_lead")}</p>
 </section>
-<section class="wrap"><ol class="cards">{cards}</ol></section>"""
+<section class="wrap"><ol class="cards">{cards}</ol></section>
+{PN_SLOT}"""
     write(f"{base}/index.html", page(f"{base}/index.html", T("z_index_title"), body, T("z_desc"), 1,
                                      thumb(zpath(posts[0]["cover"])) if posts[0]["cover"] else None))
     return {"href": f"{base}/", "title": T("z_title"), "when": T("z_when"),
             "sort": "2018-10-27", "blurb": T("z_blurb"),
-            "cover": zpath(posts[-1]["cover"]), "count": T("n_stories", n=len(posts))}
+            "cover": zpath(posts[-1]["cover"]), "count": T("n_stories", n=len(posts)),
+            "stories": {f"{base}/{p['slug']}.html": (p["title"], fdate(p["date"]), zpath(p["cover"]) if p["cover"] else None) for p in posts}}
+
+
+PN_SLOT = "<!--journey-nav-->"
+
+
+def link_journeys(journeys):
+    """Previous / next links, by date, at the end of every journey page and (separately) of every home page."""
+    for is_home in (False, True):
+        chain = sorted((j for j in journeys if bool(j.get("home")) == is_home), key=lambda j: j["sort"])
+        for i, j in enumerate(chain):
+            near = [("../" + k["href"], k["title"]) if k else None for k in (chain[i - 1] if i else None, chain[i + 1] if i + 1 < len(chain) else None)]
+            path = j["href"] + ("index.html" if j["href"].endswith("/") else "")
+            full = os.path.join(DOCS, *(lang_prefix() + path).split("/"))
+            with open(full, encoding="utf-8") as f:
+                text = f.read()
+            if PN_SLOT not in text:
+                WARNINGS.append(f"no place for previous/next links in {path}")
+            write(path, text.replace(PN_SLOT, f'<div class="wrap-narrow">{pn_nav(*near, T("more_places") if is_home else T("journeys"))}</div>'))
 
 
 def post_card(href, title, when, cover, depth):
@@ -500,10 +523,10 @@ def post_card(href, title, when, cover, depth):
     return f'<li class="card"><a href="{href}">{img}<div class="card-b"><p class="when">{e(when)}</p><h2>{e(title)}</h2></div></a></li>'
 
 
-def pn_nav(prev_t, next_t):
+def pn_nav(prev_t, next_t, label=None):
     a = f'<a href="{prev_t[0]}" rel="prev"><span>{T("prev")}</span>{e(prev_t[1])}</a>' if prev_t else "<span></span>"
     b = f'<a href="{next_t[0]}" rel="next" class="next"><span>{T("next")}</span>{e(next_t[1])}</a>' if next_t else "<span></span>"
-    return f'<nav class="pn" aria-label="{T("more_stories")}">{a}{b}</nav>'
+    return f'<nav class="pn" aria-label="{label or T("more_stories")}">{a}{b}</nav>'
 
 
 # ------------------------------------------------------------------ Nepal & India 2009-2010 (over-blog)
@@ -516,6 +539,14 @@ INDIA_ALBUMS = {
     "From the top of Everest to the heart of Tokyo...(well, not quite but close!)": ["Everest", "Bridget"],
     "Life in Japan": ["Japan"], "In New York": ["New York 2010", "Central Park"], "Maki and Marlo": ["Maki"],
 }
+# card and sharing picture for stories without photos of their own, or that would repeat another card: (album, photo number)
+INDIA_COVERS = {
+    "nearly-on-our-way": ("Hope Centre", 14), "love-for-sale-free-for-you": ("Hope Centre", 27), "15-august-chaos": ("Hope Centre", 23),
+    "rajasthan-and-gujarat": ("Golden Temple", 2), "vipassana-10-day-course": ("Nepal 4", 8),
+    "kite-fighting-in-kathmandu": ("Nepal 4", 16), "rafting-canyoning-and-trekking": ("Annapurna", 30),
+}
+# "Start here" row on the home page
+FAVOURITES = [Z + "a-tour-of-our-van-home.html", Z + "hoi-an-vietnam-dec-2018.html", I + "arrived-at-the-hope-centre.html", Z + "norway-to-greece-july-to-dec-2020.html"]
 
 
 def slugify(s):
@@ -560,6 +591,9 @@ def build_india():
         p["albums"] = [a for a in albums if any(k.lower() in a["title"].lower() for k in keys)]
         imgs = p.get("images") or []
         p["cover"] = imgs[0] if imgs else (p["albums"][0]["images"][0] if p["albums"] else None)
+        if p["slug"] in INDIA_COVERS:
+            name, n = INDIA_COVERS[p["slug"]]
+            p["cover"] = next(a["images"][n - 1] for a in albums if name in a["title"])
     # translations: URLs and album matching stay on the English titles; pages show the translated ones
     for p in posts:
         tpl, segs = text_segments(p["body"])
@@ -569,7 +603,8 @@ def build_india():
         a["slug"] = slugify(a["title"])
         a["title"] = t
 
-    for a in albums:
+    for i, a in enumerate(albums):
+        near = [(b["slug"] + ".html", b["title"]) if b else None for b in (albums[i - 1] if i else None, albums[i + 1] if i + 1 < len(albums) else None)]
         stories = [p for p in posts if a in p["albums"]]
         back = "".join(f'<p><a class="btn" href="../{p["slug"]}.html">{e(T("read_story", t=p["title"]))}</a></p>' for p in stories)
         body = f"""<section class="wrap">
@@ -578,6 +613,7 @@ def build_india():
 <p class="lead">{T("n_photos", n=len(a['images']))}</p>
 {back}
 {gallery(a['images'], 2, a['title'])}
+{pn_nav(*near, T("albums"))}
 </section>"""
         write(f"{base}/albums/{a['slug']}.html", page(f"{base}/albums/{a['slug']}.html", f"{a['title']} · {T('album')}", body, T("album_desc", t=a['title']), 2, thumb(a["images"][0])))
     if albums:
@@ -617,12 +653,14 @@ def build_india():
 <p class="lead">{T("i_lead")}</p>
 {alb}
 </section>
-<section class="wrap"><ol class="cards">{cards}</ol></section>"""
-    cover = next((p["cover"] for p in posts if p["cover"]), None)
+<section class="wrap"><ol class="cards">{cards}</ol></section>
+{PN_SLOT}"""
+    cover = next((p["cover"] for p in posts if p["cover"] and p["slug"] not in INDIA_COVERS), None)
     write(f"{base}/index.html", page(f"{base}/index.html", T("i_index_title"), body, T("i_desc"), 1, thumb(cover) if cover else None))
     return {"href": f"{base}/", "title": T("i_title"), "when": T("i_when"), "sort": "2009-07-24",
             "blurb": T("i_blurb"), "cover": cover,
-            "count": T("n_stories", n=len(posts)) + (", " + T("n_photos", n=sum(len(a['images']) for a in albums)) if albums else "")}
+            "count": T("n_stories", n=len(posts)) + (", " + T("n_photos", n=sum(len(a['images']) for a in albums)) if albums else ""),
+            "stories": {f"{base}/{p['slug']}.html": (p["title"], fdate(p["date"]), p["cover"]) for p in posts}}
 
 
 # ------------------------------------------------------------------ Polarsteps trips
@@ -691,7 +729,8 @@ def build_trips():
 {('<button type="button" class="btn slideshow">' + T("view_all", n=nphotos) + '</button>') if nphotos else ''}
 <details class="stops"><summary>{T("all_stops", n=len(t['steps']))}</summary><ol>{stops}</ol></details>
 </div>
-<div class="timeline wrap-narrow" data-gallery>{''.join(sections)}</div>"""
+<div class="timeline wrap-narrow" data-gallery>{''.join(sections)}</div>
+{PN_SLOT}"""
         write(f"{slug}.html", page(f"{slug}.html", f"{title} · {T('site')}", body, intro or title, 1,
                                    thumb(t["cover"]) if t.get("cover") else None, map_lib=True))
         out.append({"href": f"{slug}.html", "title": title, "when": fdate(start, True) if fdate(start, True) == fdate(end, True) else f"{fdate(start, True)} – {fdate(end, True)}", "sort": start,
@@ -724,7 +763,8 @@ def build_albums():
 <div class="timeline wrap-narrow" data-gallery><section class="step">
 {paras(a['text']) if a.get('text') else ''}
 {gallery([p['src'] for p in photos], 1, a['title'], [a['title'] + ' · ' + a['when']] * len(photos), scoped=False)}
-</section></div>"""
+</section></div>
+{PN_SLOT}"""
         write(f"{slug}.html", page(f"{slug}.html", f"{a['title']} · {T('site')}", body, a["blurb"], 1, thumb(a["cover"])))
         out.append({"href": f"{slug}.html", "title": a["title"], "when": a["when"], "sort": a["sort"],
                     "home": a.get("home", False),
@@ -737,6 +777,9 @@ def build_home(journeys, routes):
     journeys.sort(key=lambda j: j["sort"], reverse=True)
     cards = {True: "", False: ""}  # places we live(d) in, then journeys
     for j in journeys:
+        if j.get("home"):  # compact card: the journeys are the heart of the page
+            cards[True] += post_card(j["href"], j["title"], j["when"], j["cover"], 0)
+            continue
         img = ""
         if j.get("cover"):
             t = thumb(j["cover"], 900)
@@ -744,7 +787,7 @@ def build_home(journeys, routes):
             img = f'<img src="{up(0)}{t}" alt="" loading="lazy" decoding="async" width="{w}" height="{h}">'
         else:
             img = '<div class="noimg" aria-hidden="true"></div>'
-        cards[bool(j.get("home"))] += f"""<li class="jcard"><a href="{j['href']}">{img}<div class="card-b">
+        cards[False] += f"""<li class="jcard"><a href="{j['href']}">{img}<div class="card-b">
 <p class="when">{e(j['when'])} · {e(j['count'])}</p><h2>{e(j['title'])}</h2><p>{e(j['blurb'])}</p></div></a></li>"""
     m = map_block(routes, T("all_map"), "clamp(300px,55vh,560px)") if routes else ""
     li = LANGS.index(LANG)
@@ -755,14 +798,17 @@ def build_home(journeys, routes):
     places = f'<details class="places wrap"><summary>{T("by_country")}</summary><ul>' + "".join(
         f'<li><strong>{e(n[li])}</strong> ' + " · ".join(f'<a href="{h}" aria-label="{e(n[li])} {y}">{y}</a>' for y, h in links) + "</li>"
         for n, links in sorted(PLACES, key=lambda p: p[0][li].replace("É", "E").replace("é", "e") if LANG != "ja" else "")) + "</ul></details>"
+    stories = {k: v for j in journeys for k, v in j.get("stories", {}).items()}
+    start = "".join(post_card(h, *stories[h], 0) for h in FAVOURITES)
     hero_img = next((j["cover"] for j in journeys if j.get("cover")), None)
     body = f"""<section class="hero wrap">
 <h1>{T("site")}</h1>
 <p class="lead">{T("home_lead")}</p>
 </section>
 {places}
-{('<section class="wrap" id="home" aria-labelledby="h-t"><h2 id="h-t" class="sec">' + T("home_sec") + '</h2><ol class="jcards">' + cards[True] + '</ol></section>') if cards[True] else ''}
+<section class="wrap" id="start" aria-labelledby="s-t"><h2 id="s-t" class="sec">{T("start_here")}</h2><p class="sec-note">{T("start_note")}</p><ol class="cards row4">{start}</ol></section>
 <section class="wrap" id="journeys" aria-labelledby="j-t"><h2 id="j-t" class="sec">{T("journeys")}</h2><p class="sec-note">{T("newest")}</p><ol class="jcards">{cards[False]}</ol></section>
+{('<section class="wrap" id="home" aria-labelledby="h-t"><h2 id="h-t" class="sec">' + T("home_sec") + '</h2><ol class="cards row4">' + cards[True] + '</ol></section>') if cards[True] else ''}
 {('<section class="wrap" aria-labelledby="m-t"><h2 id="m-t" class="sec">' + T("map") + '</h2>' + m + '</section>') if m else ''}"""
     write("index.html", page("index.html", T("home_title"), body, T("home_desc"), 0,
                              thumb(hero_img, 900) if hero_img else None, map_lib=bool(routes)))
@@ -785,6 +831,7 @@ def main():
         journeys = [build_zillions(load_zillions()), build_india()]
         trips, routes = build_trips()
         journeys += trips + build_albums()
+        link_journeys(journeys)
         build_home(journeys, routes)
     LANG = "en"
     pages = []
